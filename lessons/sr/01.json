@@ -1,0 +1,114 @@
+{
+  "exercises": [
+    {
+      "type": "learn",
+      "words": [
+        { "word": "zdravo", "meaning": "salut" },
+        { "word": "hvala", "meaning": "mulțumesc", "note": "„H” se aude clar, ca în „hartă”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „zdravo”?",
+      "options": ["salut", "mulțumesc"],
+      "answer": "salut"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „mulțumesc”?",
+      "options": ["hvala", "zdravo"],
+      "answer": "hvala"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "da", "meaning": "da", "note": "La fel ca în română." },
+        { "word": "ne", "meaning": "nu" },
+        { "word": "molim", "meaning": "vă rog, te rog" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „molim”?",
+      "options": ["vă rog", "mulțumesc", "nu"],
+      "answer": "vă rog"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["zdravo", "salut"],
+        ["hvala", "mulțumesc"],
+        ["molim", "vă rog"],
+        ["ne", "nu"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Nu, mulțumesc.”",
+      "words": ["Ne,", "hvala."],
+      "extraWords": ["Da,"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "voda", "meaning": "apă" },
+        { "word": "hleb", "meaning": "pâine" },
+        { "word": "kafa", "meaning": "cafea" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „hleb”?",
+      "options": ["pâine", "apă", "cafea"],
+      "answer": "pâine"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „apă”?",
+      "options": ["voda", "kafa", "hleb"],
+      "answer": "voda"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Pâine, vă rog.”",
+      "words": ["Hleb,", "molim."],
+      "extraWords": ["hvala."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "doviđenja", "meaning": "la revedere", "note": "„Đ” se citește aproape ca „gi” din „Giurgiu”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „la revedere”?",
+      "options": ["doviđenja", "hvala", "molim"],
+      "answer": "doviđenja"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["voda", "apă"],
+        ["hleb", "pâine"],
+        ["kafa", "cafea"],
+        ["doviđenja", "la revedere"],
+        ["hvala", "mulțumesc"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „vă rog”?",
+      "options": ["molim", "hvala", "zdravo"],
+      "answer": "molim"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Da, vă rog.”",
+      "words": ["Da,", "molim."],
+      "extraWords": ["Ne,"]
+    }
+  ]
+}

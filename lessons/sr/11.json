@@ -1,0 +1,151 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește numerele",
+      "pairs": [
+        ["jedan", "1"],
+        ["četiri", "4"],
+        ["pet", "5"],
+        ["osam", "8"],
+        ["deset", "10"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "jedanaest", "meaning": "11" },
+        { "word": "dvanaest", "meaning": "12", "note": "„-naest” e ca „-sprezece” în română." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce număr este „dvanaest”?",
+      "options": ["12", "11", "2"],
+      "answer": "12"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „11”?",
+      "options": ["jedanaest", "dvanaest", "jedan"],
+      "answer": "jedanaest"
+    },
+    {
+      "type": "learn",
+      "question": "„Sat” se schimbă după număr",
+      "words": [
+        { "word": "jedan sat", "meaning": "ora unu" },
+        { "word": "dva sata", "meaning": "ora două", "note": "La fel la trei și patru: „tri sata”, „četiri sata”." },
+        { "word": "pet sati", "meaning": "ora cinci", "note": "De la cinci în sus: „sati”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „ora trei”?",
+      "options": ["tri sata", "tri sati", "tri sat"],
+      "answer": "tri sata"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „ora unsprezece”?",
+      "options": ["jedanaest sati", "jedanaest sata", "jedanaest sat"],
+      "answer": "jedanaest sati"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Acum este ora patru.”",
+      "words": ["Sada", "je", "četiri", "sata."],
+      "extraWords": ["sati."]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește orele",
+      "pairs": [
+        ["jedan sat", "ora 1"],
+        ["dva sata", "ora 2"],
+        ["sedam sati", "ora 7"],
+        ["dvanaest sati", "ora 12"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Voz polazi u pet sati.", "meaning": "Trenul pleacă la ora cinci.", "note": "„U” înseamnă aici „la”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „u tri sata”?",
+      "options": ["la ora trei", "acum este ora trei", "la ora patru"],
+      "answer": "la ora trei"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Trenul pleacă la ora opt.”",
+      "words": ["Voz", "polazi", "u", "osam", "sati."],
+      "extraWords": ["sata."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "pola tri", "meaning": "două și jumătate", "note": "„Pola” înseamnă „jumătate”. Se numără spre ora care vine: 2:30." },
+        { "word": "pola osam", "meaning": "șapte și jumătate", "note": "Adică 7:30." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce oră este „pola tri”?",
+      "options": ["2:30", "3:30", "3:00"],
+      "answer": "2:30"
+    },
+    {
+      "type": "choice",
+      "question": "Ce oră este „pola dvanaest”?",
+      "options": ["11:30", "12:30", "12:00"],
+      "answer": "11:30"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Acum este șapte și jumătate.”",
+      "words": ["Sada", "je", "pola", "osam."],
+      "extraWords": ["sedam."]
+    },
+    {
+      "type": "learn",
+      "question": "Cum saluți după oră",
+      "words": [
+        { "word": "Dobro jutro", "meaning": "Bună dimineața" },
+        { "word": "Dobar dan", "meaning": "Bună ziua" },
+        { "word": "Dobro veče", "meaning": "Bună seara" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Este ora opt seara. Cum saluți?",
+      "options": ["Dobro veče", "Dobro jutro", "Dobar dan"],
+      "answer": "Dobro veče"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește saluturile",
+      "pairs": [
+        ["dobro jutro", "bună dimineața"],
+        ["dobar dan", "bună ziua"],
+        ["dobro veče", "bună seara"],
+        ["doviđenja", "la revedere"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Întrebi când pleacă autobuzul și auzi: „U pola deset.” La ce oră pleacă?",
+      "options": ["9:30", "10:30", "10:00"],
+      "answer": "9:30"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Bună ziua, cât este ceasul?”",
+      "words": ["Dobar", "dan,", "koliko", "je", "sati?"],
+      "extraWords": ["sata?"]
+    }
+  ]
+}

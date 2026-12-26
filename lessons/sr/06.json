@@ -1,0 +1,142 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["majka", "mamă"],
+        ["brat", "frate"],
+        ["račun", "nota de plată"],
+        ["koliko košta", "cât costă"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "grad", "meaning": "oraș" },
+        { "word": "ulica", "meaning": "stradă", "note": "Seamănă cu „uliță”." },
+        { "word": "hotel", "meaning": "hotel" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „ulica”?",
+      "options": ["stradă", "oraș", "hotel"],
+      "answer": "stradă"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „oraș”?",
+      "options": ["grad", "ulica", "hotel"],
+      "answer": "grad"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "gde", "meaning": "unde" },
+        { "word": "Gde je hotel?", "meaning": "Unde este hotelul?", "note": "În sârbă nu există articol: „hotel” înseamnă și „hotel”, și „hotelul”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Gde je ulica?”",
+      "options": ["Unde este strada?", "Unde este hotelul?", "Cât costă?"],
+      "answer": "Unde este strada?"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Unde este hotelul?”",
+      "words": ["Gde", "je", "hotel?"],
+      "extraWords": ["ulica?"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "stanica", "meaning": "stație" },
+        { "word": "toalet", "meaning": "toaletă" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cauți toaleta. Ce întrebi?",
+      "options": ["Gde je toalet?", "Gde je stanica?", "Gde je hotel?"],
+      "answer": "Gde je toalet?"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Unde este stația?”",
+      "words": ["Gde", "je", "stanica?"],
+      "extraWords": ["toalet?"]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["gde", "unde"],
+        ["grad", "oraș"],
+        ["ulica", "stradă"],
+        ["stanica", "stație"],
+        ["toalet", "toaletă"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "levo", "meaning": "la stânga" },
+        { "word": "desno", "meaning": "la dreapta" },
+        { "word": "pravo", "meaning": "drept înainte" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „desno”?",
+      "options": ["la dreapta", "la stânga", "drept înainte"],
+      "answer": "la dreapta"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „la stânga”?",
+      "options": ["levo", "desno", "pravo"],
+      "answer": "levo"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește direcțiile",
+      "pairs": [
+        ["levo", "la stânga"],
+        ["desno", "la dreapta"],
+        ["pravo", "drept înainte"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Izvinite", "meaning": "Scuzați-mă", "note": "Așa te adresezi politicos cuiva pe stradă." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Vrei să întrebi ceva un trecător. Cum începi?",
+      "options": ["Izvinite", "Doviđenja", "Hvala"],
+      "answer": "Izvinite"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Scuzați-mă, unde este hotelul?”",
+      "words": ["Izvinite,", "gde", "je", "hotel?"],
+      "extraWords": ["stanica?"]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Stanica je levo”?",
+      "options": ["Stația este la stânga", "Stația este la dreapta", "Hotelul este la stânga"],
+      "answer": "Stația este la stânga"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Hotelul este la dreapta.”",
+      "words": ["Hotel", "je", "desno."],
+      "extraWords": ["levo."]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["izvinite", "scuzați-mă"],
+        ["gde", "unde"],
+        ["danas", "azi"],
+        ["sutra", "mâine"],
+        ["molim", "vă rog"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "soba", "meaning": "cameră" },
+        { "word": "ključ", "meaning": "cheie", "note": "„Lj” se citește aproape ca „li” din „liană”." },
+        { "word": "pasoš", "meaning": "pașaport" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „ključ”?",
+      "options": ["cheie", "cameră", "pașaport"],
+      "answer": "cheie"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „cameră”?",
+      "options": ["soba", "ključ", "pasoš"],
+      "answer": "soba"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Želim sobu.", "meaning": "Doresc o cameră.", "note": "soba → sobu, la fel ca kafa → kafu" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Cere la recepție: „Doresc o cameră, vă rog.”",
+      "words": ["Želim", "sobu,", "molim."],
+      "extraWords": ["soba,"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "rezervacija", "meaning": "rezervare" },
+        { "word": "Imam rezervaciju.", "meaning": "Am o rezervare.", "note": "rezervacija → rezervaciju" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „Am o rezervare”?",
+      "options": ["Imam rezervaciju", "Želim sobu", "Imam sestru"],
+      "answer": "Imam rezervaciju"
+    },
+    {
+      "type": "order",
+      "question": "Spune la recepție: „Am o rezervare.”",
+      "words": ["Imam", "rezervaciju."],
+      "extraWords": ["rezervacija."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Izvolite.", "meaning": "Poftiți.", "note": "Se spune când oferi ceva sau când servești pe cineva." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Recepționerul îți dă cheia și spune „Izvolite”. Ce înseamnă?",
+      "options": ["Poftiți", "La revedere", "Scuzați-mă"],
+      "answer": "Poftiți"
+    },
+    {
+      "type": "order",
+      "question": "Arată pașaportul: „Acesta este pașaportul meu.”",
+      "words": ["Ovo", "je", "moj", "pasoš."],
+      "extraWords": ["moja"]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele de la hotel",
+      "pairs": [
+        ["soba", "cameră"],
+        ["ključ", "cheie"],
+        ["pasoš", "pașaport"],
+        ["rezervacija", "rezervare"],
+        ["izvolite", "poftiți"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "noć", "meaning": "noapte", "note": "„Ć” se citește ca un „ci” mai moale." },
+        { "word": "dve noći", "meaning": "două nopți", "note": "„Noć” este feminin, deci „dve”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „dve noći”?",
+      "options": ["două nopți", "două cafele", "o noapte"],
+      "answer": "două nopți"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Želim sobu za dve noći.", "meaning": "Doresc o cameră pentru două nopți.", "note": "„Za” înseamnă „pentru”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Cere la recepție: „Doresc o cameră pentru două nopți.”",
+      "words": ["Želim", "sobu", "za", "dve", "noći."],
+      "extraWords": ["soba"]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Gde je moj ključ?”",
+      "options": ["Unde este cheia mea?", "Unde este pașaportul meu?", "Unde este camera mea?"],
+      "answer": "Unde este cheia mea?"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Unde este camera mea?”",
+      "words": ["Gde", "je", "moja", "soba?"],
+      "extraWords": ["moj"]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["noć", "noapte"],
+        ["za", "pentru"],
+        ["ključ", "cheie"],
+        ["pasoš", "pașaport"],
+        ["soba", "cameră"]
+      ]
+    }
+  ]
+}

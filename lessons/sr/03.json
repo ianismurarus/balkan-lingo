@@ -1,0 +1,139 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["voda", "apă"],
+        ["kafa", "cafea"],
+        ["hleb", "pâine"],
+        ["molim", "vă rog"],
+        ["hvala", "mulțumesc"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "čaj", "meaning": "ceai", "note": "„Č” se citește ca în „ceai”." },
+        { "word": "mleko", "meaning": "lapte" },
+        { "word": "sok", "meaning": "suc" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „mleko”?",
+      "options": ["lapte", "suc", "ceai"],
+      "answer": "lapte"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „ceai”?",
+      "options": ["čaj", "sok", "mleko"],
+      "answer": "čaj"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește băuturile",
+      "pairs": [
+        ["čaj", "ceai"],
+        ["mleko", "lapte"],
+        ["sok", "suc"],
+        ["kafa", "cafea"],
+        ["voda", "apă"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "želim", "meaning": "doresc", "note": "„Ž” se citește ca „j” din „joc”." },
+        { "word": "Želim čaj.", "meaning": "Doresc un ceai." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Želim sok”?",
+      "options": ["Doresc un suc", "Doresc un ceai", "Doresc lapte"],
+      "answer": "Doresc un suc"
+    },
+    {
+      "type": "order",
+      "question": "Comandă: „Doresc un ceai, vă rog.”",
+      "words": ["Želim", "čaj,", "molim."],
+      "extraWords": ["sok,"]
+    },
+    {
+      "type": "learn",
+      "question": "Când ceri ceva, „-a” de la final devine „-u”",
+      "words": [
+        { "word": "Želim kafu.", "meaning": "Doresc o cafea.", "note": "kafa → kafu" },
+        { "word": "Želim vodu.", "meaning": "Doresc apă.", "note": "voda → vodu" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „Doresc o cafea”?",
+      "options": ["Želim kafu", "Želim kafa", "Želim vodu"],
+      "answer": "Želim kafu"
+    },
+    {
+      "type": "order",
+      "question": "Comandă: „Doresc apă, vă rog.”",
+      "words": ["Želim", "vodu,", "molim."],
+      "extraWords": ["voda,"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "kafa sa mlekom", "meaning": "cafea cu lapte", "note": "„Sa” înseamnă „cu”. După el, „mleko” devine „mlekom”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „čaj sa mlekom”?",
+      "options": ["ceai cu lapte", "cafea cu lapte", "suc"],
+      "answer": "ceai cu lapte"
+    },
+    {
+      "type": "order",
+      "question": "Comandă: „Doresc o cafea cu lapte.”",
+      "words": ["Želim", "kafu", "sa", "mlekom."],
+      "extraWords": ["kafa"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "račun", "meaning": "nota de plată" },
+        { "word": "Račun, molim.", "meaning": "Nota, vă rog.", "note": "Așa ceri nota când vrei să plătești." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „račun”?",
+      "options": ["nota de plată", "lapte", "pâine"],
+      "answer": "nota de plată"
+    },
+    {
+      "type": "choice",
+      "question": "Ai terminat cafeaua și vrei să plătești. Ce spui?",
+      "options": ["Račun, molim.", "Hleb, molim.", "Drago mi je."],
+      "answer": "Račun, molim."
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["račun", "nota de plată"],
+        ["želim", "doresc"],
+        ["sa mlekom", "cu lapte"],
+        ["sok", "suc"],
+        ["čaj", "ceai"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Cere nota: „Nota, vă rog.”",
+      "words": ["Račun,", "molim."],
+      "extraWords": ["hvala."]
+    }
+  ]
+}

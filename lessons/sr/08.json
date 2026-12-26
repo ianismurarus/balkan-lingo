@@ -1,0 +1,165 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Saluturi și politețe",
+      "pairs": [
+        ["zdravo", "salut"],
+        ["hvala", "mulțumesc"],
+        ["molim", "vă rog"],
+        ["izvinite", "scuzați-mă"],
+        ["doviđenja", "la revedere"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Kako si?” Ce răspunzi?",
+      "options": ["Dobro sam, hvala.", "Zovem se Ana.", "Ja sam iz Rumunije."],
+      "answer": "Dobro sam, hvala."
+    },
+    {
+      "type": "order",
+      "question": "Prezintă-te: „Mă numesc Ana.”",
+      "words": ["Zovem", "se", "Ana."],
+      "extraWords": ["sam"]
+    },
+    {
+      "type": "order",
+      "question": "Spune de unde ești: „Eu sunt din România.”",
+      "words": ["Ja", "sam", "iz", "Rumunije."],
+      "extraWords": ["Ti"]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Drago mi je”?",
+      "options": ["Îmi pare bine", "Ce mai faci?", "Sunt bine"],
+      "answer": "Îmi pare bine"
+    },
+    {
+      "type": "match",
+      "question": "Familia",
+      "pairs": [
+        ["majka", "mamă"],
+        ["otac", "tată"],
+        ["brat", "frate"],
+        ["sestra", "soră"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Prezint-o: „Aceasta este mama mea.”",
+      "words": ["Ovo", "je", "moja", "majka."],
+      "extraWords": ["moj"]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „Am un frate”?",
+      "options": ["Imam brata", "Imam brat", "Imam sestru"],
+      "answer": "Imam brata"
+    },
+    {
+      "type": "match",
+      "question": "La cafenea",
+      "pairs": [
+        ["čaj", "ceai"],
+        ["mleko", "lapte"],
+        ["sok", "suc"],
+        ["hleb", "pâine"],
+        ["voda", "apă"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „Doresc apă”?",
+      "options": ["Želim vodu", "Želim voda", "Želim kafu"],
+      "answer": "Želim vodu"
+    },
+    {
+      "type": "order",
+      "question": "Comandă: „Doresc un ceai cu lapte.”",
+      "words": ["Želim", "čaj", "sa", "mlekom."],
+      "extraWords": ["mleko."]
+    },
+    {
+      "type": "order",
+      "question": "Comandă: „Două cafele, vă rog.”",
+      "words": ["Dve", "kafe,", "molim."],
+      "extraWords": ["Dva"]
+    },
+    {
+      "type": "choice",
+      "question": "Vrei să plătești. Ce spui?",
+      "options": ["Račun, molim.", "Kako si?", "Gde je hotel?"],
+      "answer": "Račun, molim."
+    },
+    {
+      "type": "match",
+      "question": "Numere",
+      "pairs": [
+        ["dva", "2"],
+        ["četiri", "4"],
+        ["sedam", "7"],
+        ["devet", "9"],
+        ["deset", "10"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cât fac „pet” și „tri” împreună?",
+      "options": ["osam", "sedam", "devet"],
+      "answer": "osam"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cât costă sucul?”",
+      "words": ["Koliko", "košta", "sok?"],
+      "extraWords": ["Gde"]
+    },
+    {
+      "type": "match",
+      "question": "În oraș",
+      "pairs": [
+        ["ulica", "stradă"],
+        ["stanica", "stație"],
+        ["levo", "la stânga"],
+        ["desno", "la dreapta"],
+        ["pravo", "drept înainte"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Scuzați-mă, unde este toaleta?”",
+      "words": ["Izvinite,", "gde", "je", "toalet?"],
+      "extraWords": ["hotel?"]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Hotel je desno”?",
+      "options": ["Hotelul este la dreapta", "Hotelul este la stânga", "Stația este la dreapta"],
+      "answer": "Hotelul este la dreapta"
+    },
+    {
+      "type": "match",
+      "question": "Zilele săptămânii",
+      "pairs": [
+        ["ponedeljak", "luni"],
+        ["sreda", "miercuri"],
+        ["četvrtak", "joi"],
+        ["petak", "vineri"],
+        ["nedelja", "duminică"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Mâine este marți.”",
+      "words": ["Sutra", "je", "utorak."],
+      "extraWords": ["Danas"]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Koliko je sati?” Ce răspunzi?",
+      "options": ["Sada je deset sati.", "Danas je subota.", "Imam sestru."],
+      "answer": "Sada je deset sati."
+    }
+  ]
+}

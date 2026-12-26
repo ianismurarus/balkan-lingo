@@ -1,0 +1,129 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["zdravo", "salut"],
+        ["hvala", "mulțumesc"],
+        ["molim", "vă rog"],
+        ["doviđenja", "la revedere"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Kako si?", "meaning": "Ce mai faci?" },
+        { "word": "Dobro sam.", "meaning": "Sunt bine.", "note": "„Dobro” înseamnă „bine”, iar „sam” înseamnă „sunt”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Kako si?”",
+      "options": ["Ce mai faci?", "Sunt bine.", "La revedere."],
+      "answer": "Ce mai faci?"
+    },
+    {
+      "type": "order",
+      "question": "Răspunde: „Sunt bine, mulțumesc.”",
+      "words": ["Dobro", "sam,", "hvala."],
+      "extraWords": ["molim."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "ja sam", "meaning": "eu sunt" },
+        { "word": "ti si", "meaning": "tu ești" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „Eu sunt Ana”?",
+      "options": ["Ja sam Ana", "Ti si Ana"],
+      "answer": "Ja sam Ana"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Ti si Marko”?",
+      "options": ["Tu ești Marko", "Eu sunt Marko"],
+      "answer": "Tu ești Marko"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Eu sunt Ana.”",
+      "words": ["Ja", "sam", "Ana."],
+      "extraWords": ["si"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Kako se zoveš?", "meaning": "Cum te numești?", "note": "„Š” se citește „ș”." },
+        { "word": "Zovem se Ana.", "meaning": "Mă numesc Ana." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Kako se zoveš?”",
+      "options": ["Cum te numești?", "Ce mai faci?", "Mă numesc Ana."],
+      "answer": "Cum te numești?"
+    },
+    {
+      "type": "order",
+      "question": "Prezintă-te: „Mă numesc Ana.”",
+      "words": ["Zovem", "se", "Ana."],
+      "extraWords": ["zoveš"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Drago mi je.", "meaning": "Îmi pare bine.", "note": "Se spune când faci cunoștință cu cineva." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Tocmai ai făcut cunoștință cu cineva. Ce spui?",
+      "options": ["Drago mi je.", "Dobro sam.", "Doviđenja."],
+      "answer": "Drago mi je."
+    },
+    {
+      "type": "match",
+      "question": "Potrivește expresiile",
+      "pairs": [
+        ["ja sam", "eu sunt"],
+        ["ti si", "tu ești"],
+        ["zovem se", "mă numesc"],
+        ["drago mi je", "îmi pare bine"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ja sam iz Rumunije.", "meaning": "Eu sunt din România.", "note": "„Iz” înseamnă „din”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „iz Rumunije”?",
+      "options": ["din România", "eu sunt", "îmi pare bine"],
+      "answer": "din România"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Eu sunt din România.”",
+      "words": ["Ja", "sam", "iz", "Rumunije."],
+      "extraWords": ["si"]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Kako se zoveš?” Ce răspunzi?",
+      "options": ["Zovem se Ana.", "Dobro sam, hvala.", "Ja sam iz Rumunije."],
+      "answer": "Zovem se Ana."
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cum te numești?”",
+      "words": ["Kako", "se", "zoveš?"],
+      "extraWords": ["zovem"]
+    }
+  ]
+}

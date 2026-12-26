@@ -1,0 +1,148 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["soba", "cameră"],
+        ["noć", "noapte"],
+        ["stanica", "stație"],
+        ["desno", "la dreapta"],
+        ["izvolite", "poftiți"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "autobus", "meaning": "autobuz" },
+        { "word": "voz", "meaning": "tren" },
+        { "word": "taksi", "meaning": "taxi" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „voz”?",
+      "options": ["tren", "autobuz", "taxi"],
+      "answer": "tren"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „autobuz”?",
+      "options": ["autobus", "voz", "taksi"],
+      "answer": "autobus"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "karta", "meaning": "bilet" },
+        { "word": "Želim kartu.", "meaning": "Doresc un bilet.", "note": "karta → kartu" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „Doresc un bilet”?",
+      "options": ["Želim kartu", "Želim karta", "Želim sobu"],
+      "answer": "Želim kartu"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Želim kartu za Beograd.", "meaning": "Doresc un bilet spre Belgrad.", "note": "Aici „za” înseamnă „spre”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Cumpără un bilet: „Doresc un bilet spre Belgrad.”",
+      "words": ["Želim", "kartu", "za", "Beograd."],
+      "extraWords": ["karta"]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Koliko košta karta?”",
+      "options": ["Cât costă biletul?", "Unde este biletul?", "Cât costă camera?"],
+      "answer": "Cât costă biletul?"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cât costă biletul?”",
+      "words": ["Koliko", "košta", "karta?"],
+      "extraWords": ["kartu?"]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["voz", "tren"],
+        ["autobus", "autobuz"],
+        ["karta", "bilet"],
+        ["za", "pentru, spre"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "kada", "meaning": "când" },
+        { "word": "Kada polazi voz?", "meaning": "Când pleacă trenul?", "note": "„Polazi” înseamnă „pleacă”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Kada polazi autobus?”",
+      "options": ["Când pleacă autobuzul?", "Unde este autobuzul?", "Când pleacă trenul?"],
+      "answer": "Când pleacă autobuzul?"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Când pleacă trenul?”",
+      "words": ["Kada", "polazi", "voz?"],
+      "extraWords": ["Gde"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Voz polazi sutra.", "meaning": "Trenul pleacă mâine." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Autobus polazi danas”?",
+      "options": ["Autobuzul pleacă azi", "Autobuzul pleacă mâine", "Trenul pleacă azi"],
+      "answer": "Autobuzul pleacă azi"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Trenul pleacă mâine.”",
+      "words": ["Voz", "polazi", "sutra."],
+      "extraWords": ["danas."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "aerodrom", "meaning": "aeroport" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Trebuie să ajungi la avion. Ce întrebi?",
+      "options": ["Gde je aerodrom?", "Gde je toalet?", "Gde je moja soba?"],
+      "answer": "Gde je aerodrom?"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Scuzați-mă, unde este aeroportul?”",
+      "words": ["Izvinite,", "gde", "je", "aerodrom?"],
+      "extraWords": ["stanica?"]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["kada", "când"],
+        ["polazi", "pleacă"],
+        ["aerodrom", "aeroport"],
+        ["voz", "tren"],
+        ["karta", "bilet"]
+      ]
+    }
+  ]
+}

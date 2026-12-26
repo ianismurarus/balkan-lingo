@@ -1,0 +1,137 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește expresiile",
+      "pairs": [
+        ["ja sam", "eu sunt"],
+        ["zovem se", "mă numesc"],
+        ["drago mi je", "îmi pare bine"],
+        ["iz Rumunije", "din România"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "majka", "meaning": "mamă" },
+        { "word": "otac", "meaning": "tată", "note": "„C” se citește mereu „ț”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „otac”?",
+      "options": ["tată", "mamă"],
+      "answer": "tată"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „mamă”?",
+      "options": ["majka", "otac"],
+      "answer": "majka"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "brat", "meaning": "frate" },
+        { "word": "sestra", "meaning": "soră" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „brat”?",
+      "options": ["frate", "soră", "tată"],
+      "answer": "frate"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește membrii familiei",
+      "pairs": [
+        ["majka", "mamă"],
+        ["otac", "tată"],
+        ["brat", "frate"],
+        ["sestra", "soră"]
+      ]
+    },
+    {
+      "type": "learn",
+      "question": "Cum spui „meu” și „mea”",
+      "words": [
+        { "word": "moj brat", "meaning": "fratele meu", "note": "„Moj” la masculin." },
+        { "word": "moja sestra", "meaning": "sora mea", "note": "„Moja” la feminin." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „mama mea”?",
+      "options": ["moja majka", "moj majka", "moj otac"],
+      "answer": "moja majka"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „moj otac”?",
+      "options": ["tatăl meu", "fratele meu", "mama mea"],
+      "answer": "tatăl meu"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ovo je moj brat.", "meaning": "Acesta este fratele meu.", "note": "„Ovo je” înseamnă și „acesta este”, și „aceasta este”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Prezintă-l: „Acesta este tatăl meu.”",
+      "words": ["Ovo", "je", "moj", "otac."],
+      "extraWords": ["moja"]
+    },
+    {
+      "type": "order",
+      "question": "Prezint-o: „Aceasta este sora mea.”",
+      "words": ["Ovo", "je", "moja", "sestra."],
+      "extraWords": ["moj"]
+    },
+    {
+      "type": "learn",
+      "question": "„Imam” înseamnă „am”",
+      "words": [
+        { "word": "Imam brata.", "meaning": "Am un frate.", "note": "brat → brata" },
+        { "word": "Imam sestru.", "meaning": "Am o soră.", "note": "sestra → sestru, la fel ca kafa → kafu" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Imam brata”?",
+      "options": ["Am un frate", "Am o soră", "Acesta este fratele meu"],
+      "answer": "Am un frate"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „Am o soră”?",
+      "options": ["Imam sestru", "Imam sestra", "Imam brata"],
+      "answer": "Imam sestru"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["imam", "am"],
+        ["moja majka", "mama mea"],
+        ["moj otac", "tatăl meu"],
+        ["sestra", "soră"],
+        ["brat", "frate"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva îți arată o fotografie: „Ovo je moja majka.” Cine este în fotografie?",
+      "options": ["mama", "sora", "tatăl"],
+      "answer": "mama"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Am un frate.”",
+      "words": ["Imam", "brata."],
+      "extraWords": ["sestru."]
+    }
+  ]
+}

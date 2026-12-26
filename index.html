@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Balkan Lingo</title>
+<meta name="description" content="Balkan languages, step by step. Limbi balcanice, pas cu pas.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Balkan Lingo">
+<meta name="theme-color" content="#eef3f6" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101d2b" media="(prefers-color-scheme:dark)">
+<style>
+:root{--bg:#eef3f6;--card:#fff;--ink:#14283d;--line:#c3d1dc;--accent:#8c1c3a;--on:#fff;--ok:#17705a;--bad:#a8460c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101d2b;--card:#1a2c40;--ink:#eaf1f7;--line:#38516a;--accent:#f08aa0;--on:#20040c;--ok:#6fd3b5;--bad:#ffb27a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101d2b;--card:#1a2c40;--ink:#eaf1f7;--line:#38516a;--accent:#f08aa0;--on:#20040c;--ok:#6fd3b5;--bad:#ffb27a;color-scheme:dark}
+body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:17px/1.45 system-ui,sans-serif}
+main{max-width:26rem;box-sizing:border-box;min-height:calc(100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));margin:auto;padding:20px 20px 0;display:flex;flex-direction:column}
+#app{flex:1;padding-bottom:20px}
+.kilim{height:120px;margin:-20px calc(50% - 50vw) 26px;background:url(kilim.svg) center/auto 100% repeat-x}
+.kilim[hidden]{display:none}
+.end .kilim{width:100%;height:90px;margin:0 0 30px;border-radius:4px}
+.lead{margin:0 0 26px;font-size:1.1rem}
+.ask{margin:0 0 16px}.ask span{display:block}
+.pick{display:grid;grid-template-columns:7.2rem 1fr;align-items:center;gap:0 14px;text-align:left;padding:14px 16px}
+.pick b{grid-row:span 2;font:700 1.9rem/1.2 Georgia,serif;color:var(--accent)}
+.pick span{font-weight:600;align-self:end}
+.pick small{align-self:start}
+.pick:disabled{opacity:1;background:none;border:2px dashed var(--line);color:color-mix(in srgb,var(--ink) 66%,var(--bg))}
+.pick:disabled b{color:inherit}
+.talk{padding:16px;font-size:1.15rem;font-weight:600}
+.foot-link{display:inline-block;margin-top:18px;padding:8px 0}
+.course{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.course a{padding:8px 0;font-size:.95rem}
+h1{font:700 2.2rem Georgia,serif;margin:0 0 8px;color:var(--accent)}
+h2{font-size:1.3rem;line-height:1.3;text-wrap:pretty}
+progress{width:100%;height:10px;accent-color:var(--accent)}
+.g{display:grid;gap:10px}.two{grid-template-columns:1fr 1fr}
+button{font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-bottom-width:5px;border-radius:12px;padding:12px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--accent)}
+button.sel{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,var(--card))}
+button.ok{border-color:var(--ok);color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--card))}
+button.bad{border-color:var(--bad);color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--card))}
+button:disabled{opacity:.55;cursor:default}
+button.ok:disabled,button.bad:disabled{opacity:1}
+.choice .ok::after{content:" ✓"}.choice .bad::after{content:" ✕"}
+.main{background:var(--accent);color:var(--on);border-color:var(--accent);font-weight:600}
+#act{display:grid;gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips button{padding:10px 16px}
+.chips button:disabled{opacity:.25}
+#line{align-content:flex-start;min-height:116px;border-bottom:2px solid var(--line);margin-bottom:18px;padding-bottom:10px}
+#line button:disabled{opacity:1}
+#foot{position:sticky;bottom:0;margin:0 -20px;padding:14px 20px 20px;background:var(--bg)}
+#bar[hidden]~#foot{position:static}
+#msg{margin:0}#msg:not(:empty){margin-bottom:12px}
+#msg b,#msg span,#msg small{display:block}
+#msg b{font-size:1.15rem}
+#foot.good,#foot.wrong{border-radius:16px 16px 0 0}
+#foot.good{--tone:var(--ok)}#foot.wrong{--tone:var(--bad)}
+#foot.good,#foot.wrong{background:color-mix(in srgb,var(--tone) 16%,var(--bg))}
+#foot.good b,#foot.wrong b{color:var(--tone)}
+#foot.good .main,#foot.wrong .main{background:var(--tone);border-color:var(--tone)}
+a{color:var(--accent)}
+#bar{display:flex;align-items:center;gap:14px}
+#bar[hidden]{display:none}
+#back{flex:none;padding:10px 0;text-decoration:none;font-weight:600}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.resume{display:block;text-decoration:none;background:var(--accent);color:var(--on);border-radius:12px;padding:14px 16px;margin-bottom:18px}
+.resume b{display:block;font-size:1.35rem}
+.resume span,.resume small{display:block}
+details{background:var(--card);border:2px solid var(--line);border-radius:12px;margin-bottom:12px}
+summary{display:block;cursor:pointer;padding:12px 16px 14px;border-radius:10px}
+summary::-webkit-details-marker{display:none}
+summary h3{display:flex;justify-content:space-between;gap:12px;margin:0;font-size:1.05rem}
+summary h3::after{content:"";flex:none;width:8px;height:8px;margin:5px 4px 0 0;border:solid var(--accent);border-width:0 3px 3px 0;transform:rotate(45deg)}
+details[open] summary h3::after{margin-top:10px;transform:rotate(225deg)}
+summary small{display:block;margin:2px 0 6px}
+summary progress{display:block}
+.lesson{display:flex;align-items:center;gap:12px;min-height:44px;color:inherit;text-decoration:none;border-top:1px solid var(--line);padding:8px 16px}
+.lesson b,.lesson small{display:block}
+.lesson b{font-weight:600}
+.lesson i{flex:none;display:grid;place-items:center;width:30px;height:30px;box-sizing:border-box;border:2px solid var(--line);border-radius:50%;font:600 .85rem system-ui,sans-serif}
+.lesson.ok i{background:var(--ok);border-color:var(--ok);color:var(--card)}
+.lesson.now i{outline:3px solid var(--accent);outline-offset:2px}
+small.ok{color:var(--ok)}small.fix{color:var(--bad)}
+.word{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:14px 16px}
+.word b{display:block;font:700 1.6rem/1.25 Georgia,serif;color:var(--accent)}
+.word span{display:block;font-size:1.1rem}
+.word small{display:block;margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font-size:.9rem}
+.again{width:fit-content;margin:16px 0 -6px;padding:3px 12px;border-radius:99px;font-size:.9rem;font-weight:600;color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,var(--bg))}
+.end{display:grid;justify-items:center;align-content:center;height:100%;min-height:400px;text-align:center}
+.end i{display:grid;place-items:center;width:80px;height:80px;border-radius:50%;background:var(--ok);color:var(--bg);font:700 2.5rem system-ui,sans-serif}
+.end h2{margin:22px 0 6px;font-size:1.5rem}
+.end b{font:700 2rem/1.3 Georgia,serif;color:var(--accent)}
+@media (prefers-reduced-motion:no-preference){.kilim{animation:weave .9s steps(15)}@keyframes weave{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+.end i{animation:pop .35s ease-out}@keyframes pop{from{transform:scale(.6);opacity:0}}}
+</style>
+</head>
+<body>
+<main>
+<div id="kilim" class="kilim" hidden></div>
+<h1>Balkan Lingo</h1>
+<div id="bar" hidden>
+<a id="back" href="#"></a>
+<progress id="p" value="0" max="1"></progress>
+</div>
+<div id="app"></div>
+<div id="foot">
+<p id="msg" role="status"></p>
+<div id="act"></div>
+</div>
+</main>
+<script>
+// Limba aplicației și limba învățată, alese la prima pornire. Lecțiile sunt scrise în română (SOURCE);
+// pentru altă limbă, lessons/<curs>/<limbă>.json conține traducerea textelor.
+const KEY='reci-progres',SETTINGS='reci-setari',SOURCE='ro';
+const COURSES=[{id:'sr',coffee:'kafa',ready:true},{id:'hr',coffee:'kava'},{id:'bs',coffee:'kahva'}];
+const read=key=>{try{return JSON.parse(localStorage.getItem(key))||{}}catch(e){console.warn(e);return {}}};
+const write=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value))}catch(e){console.warn(e)}};
+const settings=read(SETTINGS);
+let UI=null; // ui.json: textele interfeței, pe limbi
+function t(key,vars={}){
+let s=UI[settings.ui][key];
+if(typeof s==='object'&&!('n' in vars))return s;
+if(typeof s==='object')s=s[new Intl.PluralRules(settings.ui).select(vars.n)]??s.other;
+return s.replace(/\{(\w+)\}/g,(_,k)=>vars[k]);
+}
+
+// i = pasul curent; again = exercițiile greșite, care vin după ultimul exercițiu al lecției
+let id='',next='',exercises=[],i=0,again=[];
+const app=document.getElementById('app'),msg=document.getElementById('msg'),p=document.getElementById('p'),bar=document.getElementById('bar'),foot=document.getElementById('foot'),act=document.getElementById('act'),back=document.getElementById('back');
+
+// Progresul, pe dispozitiv: {"sr/01":{i, again, total:nr. exerciții, best:cele mai puține greșeli, t:când ai lucrat ultima dată}}
+let progress=read(KEY);
+const saved=x=>progress[settings.course+'/'+x]||{};
+function save(data){
+progress[settings.course+'/'+id]={...saved(id),total:exercises.length,t:Date.now(),...data};
+write(KEY,progress);
+}
+
+const mix=a=>[...a].sort(()=>Math.random()-.5);
+function el(t,txt,par,cls){const e=document.createElement(t);e.textContent=txt;if(cls)e.className=cls;par.append(e);return e}
+
+// Exercițiul de la pasul curent. La reluare, „match” păstrează doar perechile greșite (only).
+function current(){
+if(i<exercises.length)return {k:i,ex:exercises[i]};
+const a=again[i-exercises.length];
+if(!a)return null;
+const ex=exercises[a.k],pairs=ex.pairs&&a.only?a.only.map(n=>ex.pairs[n]).filter(Boolean):[];
+return {k:a.k,ex:pairs.length?{...ex,pairs}:ex};
+}
+// Notează pasul terminat; dacă a fost greșit, îl adaugă la final.
+function record(ok,only){
+if(!ok)again.push({k:current().k,only});
+if(i+1<exercises.length+again.length)save({i:i+1,again});
+else save({i:0,again:[],best:Math.min(again.length,saved(id).best??again.length)});
+p.value=i+1-again.length;
+}
+// Mesajul de jos: titlu, explicație și, când e cazul, o notă.
+function say(title,text,note){
+msg.textContent='';
+if(title)el('b',title,msg);
+if(text)el('span',text,msg);
+if(note)el('small',note,msg);
+}
+// Butonul principal stă mereu jos, în același loc.
+function action(label,go){
+act.textContent='';
+const b=el('button',label,act,'main');
+b.onclick=go;
+return b;
+}
+function done(ok,title,text,only){
+record(ok,only);
+[...app.querySelectorAll('button')].forEach(b=>b.disabled=true);
+foot.className=ok?'good':'wrong';
+say(title,text,ok?'':t(only?'againPairs':'again'));
+action(t('next'),()=>{i++;show()}).focus({preventScroll:true});
+}
+
+// Câte o funcție pentru fiecare „type” din fișierele JSON.
+const types={
+learn(c){
+const g=el('div','',app,'g');
+c.words.forEach(w=>{const d=el('div','',g,'word');el('b',w.word,d).lang='sr-Latn';el('span',w.meaning,d);if(w.note)el('small',w.note,d)});
+action(t('gotIt'),()=>{record(true);i++;show()});
+},
+choice(c){
+const g=el('div','',app,'g choice');
+mix(c.options).forEach(o=>{const b=el('button',o,g);b.onclick=()=>{
+const ok=o===c.answer;
+if(!ok)b.className='bad';
+[...g.children].find(x=>x.textContent===c.answer).className='ok';
+done(ok,t(ok?'correct':'wrong'),ok?'':t('answer',{answer:c.answer}));
+}});
+},
+match(c){
+const g=el('div','',app,'g two');let s=null,n=0;const R=mix(c.pairs),missed=new Set(),all=exercises[current().k].pairs;
+mix(c.pairs).forEach((x,k)=>{[[x,0],[R[k],1]].forEach(([pair,side])=>{const b=el('button',pair[side],g);b.onclick=()=>{
+if(!s||s.side===side){if(s)s.b.classList.remove('sel');s={b,pair,side};b.classList.add('sel');return}
+if(s.pair===pair){[b,s.b].forEach(z=>{z.className='ok';z.disabled=true});msg.textContent='';if(++n===c.pairs.length)done(!missed.size,t(missed.size?'mixedPairs':'correct'),'',[...missed])}
+else{s.b.classList.remove('sel');[pair,s.pair].forEach(x=>missed.add(all.indexOf(x)));say('',t('noMatch'));
+const two=[b,s.b];two.forEach(z=>z.classList.add('bad'));setTimeout(()=>two.forEach(z=>z.classList.remove('bad')),600)}
+s=null}})});
+},
+order(c){
+const line=el('div','',app,'chips');line.id='line';const g=el('div','',app,'g chips');
+mix([...c.words,...c.extraWords]).forEach(w=>{const b=el('button',w,g);b.onclick=()=>{b.disabled=true;const chip=el('button',w,line);chip.onclick=()=>{chip.remove();b.disabled=false}}});
+action(t('check'),()=>{
+const got=[...line.children].map(e=>e.textContent).join(' '),want=c.words.join(' ');
+if(!got){say('',t('tapWords'));return}
+const ok=got===want;
+done(ok,t(ok?'correct':'wrong'),ok?'':t('answer',{answer:want}));
+});
+}
+};
+
+function clear(){
+app.textContent=msg.textContent=act.textContent=foot.className='';
+scrollTo(0,0);
+}
+function show(){
+clear();
+const now=current();
+if(!now){
+const e=el('div','',app,'end');
+el('div','',e,'kilim');
+el('i','✓',e).setAttribute('aria-hidden','true');
+el('h2',t('lessonDone'),e);
+el('b','Čestitamo!',e).lang='sr-Latn';
+el('span',t('congrats'),e);
+action(t(next?'nextLesson':'allLessons'),()=>{location.hash=next});
+el('button',t('repeat'),act).onclick=()=>{i=0;again=[];p.value=0;show()};
+return;
+}
+if(i>=exercises.length)el('p',t('review'),app,'again');
+el('h2',now.ex.question||t('newWords'),app);
+types[now.ex.type](now.ex);
+}
+
+const finished=l=>saved(l.id).best!==undefined,started=l=>saved(l.id).i>0;
+
+// Lecția la care ai rămas: ultima începută, altfel prima neterminată de după ultima lucrată.
+function resume(lessons){
+const last=lessons.filter(l=>saved(l.id).t).sort((a,b)=>saved(b.id).t-saved(a.id).t)[0];
+if(!last)return lessons.find(started)||lessons.find(l=>!finished(l));
+if(started(last))return last;
+return lessons.slice(lessons.indexOf(last)).find(l=>!finished(l))||lessons.find(l=>!finished(l));
+}
+// Cât ai parcurs dintr-o lecție începută.
+function position(l,par){
+const s=saved(l.id),wrong=(s.again||[]).length;
+if(s.i>=s.total)el('small',t('toFix',{n:s.total+wrong-s.i}),par,'fix');
+else if(s.i>0)el('small',t('inProgress',{n:s.i-wrong,all:s.total}),par);
+}
+
+const folds={}; // capitolele deschise sau închise de utilizator, cât timp e pornită aplicația
+function menu(list,lessons){
+const now=resume(lessons);
+const top=el('div','',app,'course');
+el('h2',t('courses')[settings.course],top);
+el('a',t('change'),top).href='#curs';
+if(now){
+const a=el('a','',app,'resume');a.href='#'+now.id;
+el('span',t(started(now)?'continueLesson':lessons.some(finished)?'nextLesson':'startWith'),a);
+el('b',now.title,a);
+position(now,a);
+a.querySelector('small')?.removeAttribute('class');
+}else{const w=el('div','',app,'word');el('b','Čestitamo!',w);el('span',t('allDone'),w);w.style.marginBottom='18px'}
+list.chapters.forEach(c=>{
+const d=el('details','',app),s=el('summary','',d),n=c.lessons.filter(finished).length,all=c.lessons.length;
+d.open=folds[c.title]??c.lessons.includes(now);
+s.onclick=()=>{folds[c.title]=!d.open};
+el('h3',c.title,s);
+el('small',n===all?t('chapterDone'):t('chapterCount',{n,all}),s,n===all?'ok':'');
+const bar=el('progress','',s);bar.max=all;bar.value=n;bar.setAttribute('aria-label',t('chapterProgress',{title:c.title}));
+c.lessons.forEach((l,k)=>{
+const a=el('a','',d,'lesson');a.href='#'+l.id;
+a.classList.toggle('ok',finished(l));a.classList.toggle('now',l===now);
+el('i',finished(l)?'✓':k+1,a).setAttribute('aria-hidden','true');
+const text=el('span','',a);
+el('b',l.title,text);
+if(finished(l))el('small',t('finished'),text,'ok');
+position(l,text);
+});
+});
+}
+
+// Schimbarea adresei deschide ecranul; dacă adresa e deja aceea, îl deschidem direct.
+const go=hash=>{if(location.hash.slice(1)===hash)route();else location.hash=hash};
+
+// Primul ecran: limba pe care o vorbești. Apare înainte să știm limba, deci în toate deodată.
+function chooseUI(){
+const h=el('h2','',app,'ask');
+const g=el('div','',app,'g');
+Object.entries(UI).forEach(([code,ui])=>{
+el('span',ui.ask,h).lang=code;
+const b=el('button',ui.name,g,'talk');b.lang=code;
+b.onclick=()=>{settings.ui=code;write(SETTINGS,settings);go('curs')};
+});
+}
+// Al doilea ecran: limba pe care vrei să o înveți.
+async function chooseCourse(v){
+const sizes=await Promise.all(COURSES.map(async c=>{
+if(!c.ready)return t('soon');
+const {chapters}=await load(c.id+'/index');
+return t('chapters',{n:chapters.length})+', '+t('lessons',{n:chapters.flatMap(x=>x.lessons).length});
+}));
+if(v!==visit)return;
+el('p',t('tagline'),app,'lead');
+el('h2',t('chooseCourse'),app);
+const g=el('div','',app,'g');
+COURSES.forEach((c,k)=>{
+const b=el('button','',g,'pick');b.disabled=!c.ready;
+el('b',c.coffee,b).lang=c.id+'-Latn';
+el('span',t('courses')[c.id],b);
+el('small',sizes[k],b);
+b.onclick=()=>{settings.course=c.id;write(SETTINGS,settings);go('')};
+});
+el('p',t('coffee'),app);
+el('a',t('appLanguage'),app,'foot-link').href='#start';
+}
+
+async function load(name){
+const url='lessons/'+name+'.json',r=await fetch(url,{cache:'no-cache'}); // lecțiile modificate apar imediat
+if(!r.ok)throw new Error(url+': HTTP '+r.status);
+return r.json();
+}
+// Traduce textele românești (texts) și înlocuiește exemplele sârbești legate de vorbitor (words).
+function translate(x,{texts,words}){
+const T=s=>texts[s]??s,W=s=>s.replace(/\p{L}+/gu,w=>words[w]??w),TW=s=>texts[s]??W(s);
+return {...x,
+question:T(x.question),
+words:x.words?.map(w=>x.type==='learn'?{word:W(w.word),meaning:T(w.meaning),note:T(w.note)}:W(w)),
+extraWords:x.extraWords?.map(W),
+pairs:x.pairs?.map(([a,b])=>[W(a),T(b)]),
+options:x.options?.map(TW),
+answer:x.answer&&TW(x.answer)};
+}
+
+// Adresa decide ecranul: #start și #curs aleg limbile, fără # e meniul, #01 e lecția 01. Așa merge și butonul Înapoi.
+const h1=document.querySelector('h1'),band=document.getElementById('kilim');
+function frame(screen){bar.hidden=screen!=='lesson';h1.hidden=screen==='lesson';band.hidden=screen!=='start'}
+let visit=0;
+async function route(){
+const v=++visit,hash=location.hash.slice(1);
+clear();
+try{
+if(!UI){
+const r=await fetch('ui.json',{cache:'no-cache'});
+if(!r.ok)throw new Error('ui.json: HTTP '+r.status);
+UI=await r.json();
+if(v!==visit)return;
+}
+if(!UI[settings.ui]||hash==='start'){frame('start');chooseUI();return}
+document.documentElement.lang=settings.ui;
+document.title=h1.textContent+': '+t('tagline');
+back.textContent=t('back');
+p.setAttribute('aria-label',t('lessonProgress'));
+if(!COURSES.some(c=>c.ready&&c.id===settings.course)||hash==='curs'){frame('start');await chooseCourse(v);return}
+frame('menu');
+const dir=settings.course+'/';
+const [list,dict]=await Promise.all([load(dir+'index'),settings.ui===SOURCE?null:load(dir+settings.ui)]);
+if(dict)list.chapters.forEach(c=>[c,...c.lessons].forEach(x=>{x.title=dict.texts[x.title]??x.title}));
+const lessons=list.chapters.flatMap(c=>c.lessons),l=lessons.find(l=>l.id===hash);
+const data=l&&await load(dir+l.id);
+if(v!==visit)return; // între timp s-a deschis alt ecran
+if(!l){menu(list,lessons);return}
+id=l.id;exercises=dict?data.exercises.map(x=>translate(x,dict)):data.exercises;
+next=lessons[lessons.indexOf(l)+1]?.id||'';
+({i=0,again=[]}=saved(id));
+if(saved(id).total!==exercises.length){i=0;again=[]} // lecția s-a schimbat de la ultima vizită
+p.max=exercises.length;p.value=i-again.length;
+frame('lesson');
+show();
+}catch(e){
+if(v!==visit)return;
+console.error(e);
+msg.textContent=UI?.[settings.ui]?t('loadError'):'Aplicația nu s-a putut încărca. The app could not be loaded.';
+}
+}
+addEventListener('hashchange',route);
+route();
+if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(console.error);
+</script>
+</body>
+</html>

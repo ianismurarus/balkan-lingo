@@ -1,0 +1,160 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["dobro veče", "bună seara"],
+        ["račun", "nota de plată"],
+        ["hleb", "pâine"],
+        ["voda", "apă"],
+        ["izvolite", "poftiți"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "restoran", "meaning": "restaurant" },
+        { "word": "jelovnik", "meaning": "meniu" },
+        { "word": "sto", "meaning": "masă" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „jelovnik”?",
+      "options": ["meniu", "masă", "restaurant"],
+      "answer": "meniu"
+    },
+    {
+      "type": "order",
+      "question": "Cere meniul: „Meniul, vă rog.”",
+      "words": ["Jelovnik,", "molim."],
+      "extraWords": ["Račun,"]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Gde je restoran?”",
+      "options": ["Unde este restaurantul?", "Unde este masa?", "Unde este meniul?"],
+      "answer": "Unde este restaurantul?"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Sto za dvoje, molim.", "meaning": "O masă pentru două persoane, vă rog.", "note": "„Za dvoje” înseamnă „pentru două persoane”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Intri în restaurant cu încă o persoană. Ce ceri?",
+      "options": ["Sto za dvoje, molim.", "Račun, molim.", "Želim kartu, molim."],
+      "answer": "Sto za dvoje, molim."
+    },
+    {
+      "type": "order",
+      "question": "Cere o masă: „O masă pentru două persoane, vă rog.”",
+      "words": ["Sto", "za", "dvoje,", "molim."],
+      "extraWords": ["sobu"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "supa", "meaning": "supă" },
+        { "word": "salata", "meaning": "salată" },
+        { "word": "riba", "meaning": "pește" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „riba”?",
+      "options": ["pește", "supă", "salată"],
+      "answer": "pește"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „supă”?",
+      "options": ["supa", "salata", "riba"],
+      "answer": "supa"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "meso", "meaning": "carne" },
+        { "word": "pivo", "meaning": "bere" },
+        { "word": "vino", "meaning": "vin" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „pivo”?",
+      "options": ["bere", "vin", "carne"],
+      "answer": "bere"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește ce e pe masă",
+      "pairs": [
+        ["riba", "pește"],
+        ["meso", "carne"],
+        ["supa", "supă"],
+        ["salata", "salată"],
+        ["vino", "vin"]
+      ]
+    },
+    {
+      "type": "learn",
+      "question": "Cum comanzi",
+      "words": [
+        { "word": "Želim ribu.", "meaning": "Doresc pește.", "note": "riba → ribu" },
+        { "word": "Želim supu.", "meaning": "Doresc supă.", "note": "supa → supu" },
+        { "word": "Želim meso.", "meaning": "Doresc carne.", "note": "Cuvintele în „-o” nu se schimbă." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „Doresc pește”?",
+      "options": ["Želim ribu", "Želim riba", "Želim supu"],
+      "answer": "Želim ribu"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Želim ribu i salatu.", "meaning": "Doresc pește și salată.", "note": "„I” înseamnă „și”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Comandă: „Doresc pește și salată.”",
+      "words": ["Želim", "ribu", "i", "salatu."],
+      "extraWords": ["salata."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Prijatno!", "meaning": "Poftă bună!" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Mâncarea a ajuns la masă. Ce urezi?",
+      "options": ["Prijatno!", "Izvinite!", "Doviđenja!"],
+      "answer": "Prijatno!"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["jelovnik", "meniu"],
+        ["sto", "masă"],
+        ["prijatno", "poftă bună"],
+        ["meso", "carne"],
+        ["pivo", "bere"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Comandă: „Doresc carne și vin, vă rog.”",
+      "words": ["Želim", "meso", "i", "vino,", "molim."],
+      "extraWords": ["vodu,"]
+    }
+  ]
+}

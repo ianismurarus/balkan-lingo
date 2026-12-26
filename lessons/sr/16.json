@@ -1,0 +1,171 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Saluturi",
+      "pairs": [
+        ["dobro jutro", "bună dimineața"],
+        ["dobar dan", "bună ziua"],
+        ["dobro veče", "bună seara"],
+        ["doviđenja", "la revedere"]
+      ]
+    },
+    {
+      "type": "match",
+      "question": "La hotel",
+      "pairs": [
+        ["soba", "cameră"],
+        ["ključ", "cheie"],
+        ["pasoš", "pașaport"],
+        ["noć", "noapte"],
+        ["rezervacija", "rezervare"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ai ajuns la hotel. Cum spui „Am o rezervare”?",
+      "options": ["Imam rezervaciju", "Imam rezervacija", "Imam sestru"],
+      "answer": "Imam rezervaciju"
+    },
+    {
+      "type": "order",
+      "question": "Cere la recepție: „Doresc o cameră pentru două nopți.”",
+      "words": ["Želim", "sobu", "za", "dve", "noći."],
+      "extraWords": ["dva"]
+    },
+    {
+      "type": "match",
+      "question": "Pe drum",
+      "pairs": [
+        ["voz", "tren"],
+        ["autobus", "autobuz"],
+        ["karta", "bilet"],
+        ["aerodrom", "aeroport"],
+        ["kada", "când"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Cumpără un bilet: „Doresc un bilet spre Belgrad.”",
+      "words": ["Želim", "kartu", "za", "Beograd."],
+      "extraWords": ["karta"]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Când pleacă autobuzul?”",
+      "words": ["Kada", "polazi", "autobus?"],
+      "extraWords": ["voz?"]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi în gară: „Voz polazi u pola šest.” La ce oră pleacă trenul?",
+      "options": ["5:30", "6:30", "6:00"],
+      "answer": "5:30"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „ora patru”?",
+      "options": ["četiri sata", "četiri sati", "četiri sat"],
+      "answer": "četiri sata"
+    },
+    {
+      "type": "match",
+      "question": "La restaurant",
+      "pairs": [
+        ["jelovnik", "meniu"],
+        ["sto", "masă"],
+        ["riba", "pește"],
+        ["meso", "carne"],
+        ["supa", "supă"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Cere o masă: „O masă pentru două persoane, vă rog.”",
+      "words": ["Sto", "za", "dvoje,", "molim."],
+      "extraWords": ["dve"]
+    },
+    {
+      "type": "order",
+      "question": "Comandă: „Doresc pește și bere.”",
+      "words": ["Želim", "ribu", "i", "pivo."],
+      "extraWords": ["riba"]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „Poftă bună!”",
+      "options": ["Prijatno!", "Izvolite!", "Hitno je!"],
+      "answer": "Prijatno!"
+    },
+    {
+      "type": "match",
+      "question": "Numere mari",
+      "pairs": [
+        ["dvadeset", "20"],
+        ["pedeset", "50"],
+        ["sto", "100"],
+        ["petsto", "500"],
+        ["hiljadu", "1000"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă la piață: „Cât costă asta?”",
+      "words": ["Koliko", "košta", "ovo?"],
+      "extraWords": ["Kada"]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Dvesta trideset dinara.” Cât costă?",
+      "options": ["230 de dinari", "320 de dinari", "203 dinari"],
+      "answer": "230 de dinari"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Ovo je skupo”?",
+      "options": ["Asta este scump", "Asta este ieftin", "Cât costă asta?"],
+      "answer": "Asta este scump"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Aveți supă?”",
+      "words": ["Imate", "li", "supu?"],
+      "extraWords": ["supa?"]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Plaćam karticom”?",
+      "options": ["Plătesc cu cardul", "Plătesc în numerar", "Doresc un bilet"],
+      "answer": "Plătesc cu cardul"
+    },
+    {
+      "type": "match",
+      "question": "Când ai nevoie de ajutor",
+      "pairs": [
+        ["pomoć", "ajutor"],
+        ["lekar", "medic"],
+        ["apoteka", "farmacie"],
+        ["policija", "poliție"],
+        ["razumem", "înțeleg"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Vorbiți engleză?”",
+      "words": ["Govorite", "li", "engleski?"],
+      "extraWords": ["Govorim"]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva îți vorbește prea repede în sârbă. Ce spui?",
+      "options": ["Izvinite, ne razumem.", "Dobro sam, hvala.", "Plaćam gotovinom."],
+      "answer": "Izvinite, ne razumem."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Am nevoie de ajutor.”",
+      "words": ["Treba", "mi", "pomoć."],
+      "extraWords": ["lekar."]
+    }
+  ]
+}

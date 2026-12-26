@@ -1,0 +1,148 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["račun", "nota de plată"],
+        ["želim", "doresc"],
+        ["čaj", "ceai"],
+        ["mleko", "lapte"]
+      ]
+    },
+    {
+      "type": "learn",
+      "question": "Numerele de la 1 la 3",
+      "words": [
+        { "word": "jedan", "meaning": "1" },
+        { "word": "dva", "meaning": "2" },
+        { "word": "tri", "meaning": "3" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce număr este „dva”?",
+      "options": ["1", "2", "3"],
+      "answer": "2"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „1”?",
+      "options": ["jedan", "dva", "tri"],
+      "answer": "jedan"
+    },
+    {
+      "type": "learn",
+      "question": "Numerele 4 și 5",
+      "words": [
+        { "word": "četiri", "meaning": "4" },
+        { "word": "pet", "meaning": "5" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce număr este „pet”?",
+      "options": ["3", "4", "5"],
+      "answer": "5"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește numerele de la 1 la 5",
+      "pairs": [
+        ["jedan", "1"],
+        ["dva", "2"],
+        ["tri", "3"],
+        ["četiri", "4"],
+        ["pet", "5"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cât fac „dva” și „dva” împreună?",
+      "options": ["četiri", "tri", "pet"],
+      "answer": "četiri"
+    },
+    {
+      "type": "learn",
+      "question": "Numerele de la 6 la 8",
+      "words": [
+        { "word": "šest", "meaning": "6" },
+        { "word": "sedam", "meaning": "7" },
+        { "word": "osam", "meaning": "8" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce număr este „sedam”?",
+      "options": ["6", "7", "8"],
+      "answer": "7"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „8”?",
+      "options": ["osam", "sedam", "šest"],
+      "answer": "osam"
+    },
+    {
+      "type": "learn",
+      "question": "Numerele 9 și 10",
+      "words": [
+        { "word": "devet", "meaning": "9" },
+        { "word": "deset", "meaning": "10", "note": "Seamănă între ele: „devet” are „v”, „deset” are „s”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „10”?",
+      "options": ["deset", "devet", "šest"],
+      "answer": "deset"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește numerele de la 6 la 10",
+      "pairs": [
+        ["šest", "6"],
+        ["sedam", "7"],
+        ["osam", "8"],
+        ["devet", "9"],
+        ["deset", "10"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Koliko košta?", "meaning": "Cât costă?", "note": "„Koliko” înseamnă „cât”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Koliko košta čaj?”",
+      "options": ["Cât costă ceaiul?", "Cât costă sucul?", "Doresc un ceai."],
+      "answer": "Cât costă ceaiul?"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cât costă cafeaua?”",
+      "words": ["Koliko", "košta", "kafa?"],
+      "extraWords": ["voda?"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "dve kafe", "meaning": "două cafele", "note": "Ca „doi” și „două” în română: „dva” devine „dve” la feminin." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „două cafele”?",
+      "options": ["dve kafe", "dva kafe", "tri kafe"],
+      "answer": "dve kafe"
+    },
+    {
+      "type": "order",
+      "question": "Comandă: „Două cafele, vă rog.”",
+      "words": ["Dve", "kafe,", "molim."],
+      "extraWords": ["Dva"]
+    }
+  ]
+}

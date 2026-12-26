@@ -1,0 +1,156 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["izvinite", "scuzați-mă"],
+        ["gde", "unde"],
+        ["toalet", "toaletă"],
+        ["imate", "aveți"],
+        ["hvala", "mulțumesc"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Razumem.", "meaning": "Înțeleg." },
+        { "word": "Ne razumem.", "meaning": "Nu înțeleg.", "note": "„Ne” se pune înaintea verbului, ca „nu” în română." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Razumem”?",
+      "options": ["Înțeleg", "Nu înțeleg", "Mulțumesc"],
+      "answer": "Înțeleg"
+    },
+    {
+      "type": "choice",
+      "question": "Cineva îți vorbește prea repede. Ce spui?",
+      "options": ["Ne razumem.", "Prijatno!", "Ovo je skupo."],
+      "answer": "Ne razumem."
+    },
+    {
+      "type": "order",
+      "question": "Spune politicos: „Scuzați-mă, nu înțeleg.”",
+      "words": ["Izvinite,", "ne", "razumem."],
+      "extraWords": ["da"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Govorim rumunski.", "meaning": "Vorbesc română." },
+        { "word": "Ne govorim srpski.", "meaning": "Nu vorbesc sârbă." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „Vorbesc română”?",
+      "options": ["Govorim rumunski", "Govorim srpski", "Razumem srpski"],
+      "answer": "Govorim rumunski"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Nu vorbesc sârbă.”",
+      "words": ["Ne", "govorim", "srpski."],
+      "extraWords": ["rumunski."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Govorite li engleski?", "meaning": "Vorbiți engleză?", "note": "La fel ca „Imate li…?”" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Govorite li engleski?”",
+      "options": ["Vorbiți engleză?", "Vorbiți română?", "Nu vorbesc engleză."],
+      "answer": "Vorbiți engleză?"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Vorbiți engleză?”",
+      "words": ["Govorite", "li", "engleski?"],
+      "extraWords": ["Govorim"]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["razumem", "înțeleg"],
+        ["govorim", "vorbesc"],
+        ["srpski", "sârbă"],
+        ["rumunski", "română"],
+        ["engleski", "engleză"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "pomoć", "meaning": "ajutor" },
+        { "word": "lekar", "meaning": "medic" },
+        { "word": "apoteka", "meaning": "farmacie" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „lekar”?",
+      "options": ["medic", "farmacie", "ajutor"],
+      "answer": "medic"
+    },
+    {
+      "type": "choice",
+      "question": "Vrei să cumperi o pastilă. Ce întrebi?",
+      "options": ["Gde je apoteka?", "Gde je pijaca?", "Gde je aerodrom?"],
+      "answer": "Gde je apoteka?"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Treba mi pomoć.", "meaning": "Am nevoie de ajutor.", "note": "„Treba mi” înseamnă „am nevoie de”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Treba mi pomoć”?",
+      "options": ["Am nevoie de ajutor", "Am nevoie de un medic", "Nu înțeleg"],
+      "answer": "Am nevoie de ajutor"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Am nevoie de un medic.”",
+      "words": ["Treba", "mi", "lekar."],
+      "extraWords": ["apoteka."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "policija", "meaning": "poliție" },
+        { "word": "Hitno je!", "meaning": "Este urgent!" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „Este urgent!”",
+      "options": ["Hitno je!", "Prijatno!", "Izvolite!"],
+      "answer": "Hitno je!"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["pomoć", "ajutor"],
+        ["lekar", "medic"],
+        ["apoteka", "farmacie"],
+        ["policija", "poliție"],
+        ["hitno je", "este urgent"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Scuzați-mă, unde este farmacia?”",
+      "words": ["Izvinite,", "gde", "je", "apoteka?"],
+      "extraWords": ["policija?"]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "chapters": [
+    {
+      "title": "Capitolul 1: Primii pași",
+      "lessons": [
+        { "id": "01", "title": "Primele cuvinte" },
+        { "id": "02", "title": "Cine ești?" },
+        { "id": "03", "title": "La cafenea" },
+        { "id": "04", "title": "Numere și prețuri" },
+        { "id": "05", "title": "Familia" },
+        { "id": "06", "title": "În oraș" },
+        { "id": "07", "title": "Zile și oră" },
+        { "id": "08", "title": "Recapitulare generală" }
+      ]
+    },
+    {
+      "title": "Capitolul 2: Călătorie",
+      "lessons": [
+        { "id": "09", "title": "La hotel" },
+        { "id": "10", "title": "Tren, autobuz, taxi" },
+        { "id": "11", "title": "Ora exactă" },
+        { "id": "12", "title": "La restaurant" },
+        { "id": "13", "title": "Numere mari" },
+        { "id": "14", "title": "La cumpărături" },
+        { "id": "15", "title": "Ai nevoie de ajutor?" },
+        { "id": "16", "title": "Recapitulare generală" }
+      ]
+    }
+  ]
+}

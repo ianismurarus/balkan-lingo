@@ -1,0 +1,150 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["petsto", "500"],
+        ["hiljadu", "1000"],
+        ["koliko", "cât"],
+        ["izvolite", "poftiți"],
+        ["dobar dan", "bună ziua"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "prodavnica", "meaning": "magazin" },
+        { "word": "pijaca", "meaning": "piață" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „pijaca”?",
+      "options": ["piață", "magazin", "stradă"],
+      "answer": "piață"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Unde este magazinul?”",
+      "words": ["Gde", "je", "prodavnica?"],
+      "extraWords": ["pijaca?"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Koliko košta ovo?", "meaning": "Cât costă asta?", "note": "Arăți cu degetul și spui „ovo”: „asta”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cât costă asta?”",
+      "words": ["Koliko", "košta", "ovo?"],
+      "extraWords": ["Gde"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "skupo", "meaning": "scump" },
+        { "word": "jeftino", "meaning": "ieftin" },
+        { "word": "Ovo je skupo.", "meaning": "Asta este scump." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „jeftino”?",
+      "options": ["ieftin", "scump", "cât"],
+      "answer": "ieftin"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Asta este scump.”",
+      "words": ["Ovo", "je", "skupo."],
+      "extraWords": ["jeftino."]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["prodavnica", "magazin"],
+        ["pijaca", "piață"],
+        ["skupo", "scump"],
+        ["jeftino", "ieftin"],
+        ["ovo", "asta"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Imate li vodu?", "meaning": "Aveți apă?", "note": "„Imate” înseamnă „aveți”, iar „li” arată că e o întrebare." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum întrebi „Aveți pâine?”",
+      "options": ["Imate li hleb?", "Imam hleb.", "Želim hleb."],
+      "answer": "Imate li hleb?"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Aveți lapte?”",
+      "words": ["Imate", "li", "mleko?"],
+      "extraWords": ["Imam"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "jabuka", "meaning": "măr" },
+        { "word": "kesa", "meaning": "pungă" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „kesa”?",
+      "options": ["pungă", "măr", "magazin"],
+      "answer": "pungă"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „măr”?",
+      "options": ["jabuka", "kesa", "riba"],
+      "answer": "jabuka"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Plaćam karticom.", "meaning": "Plătesc cu cardul.", "note": "„Plaćam” înseamnă „plătesc”, iar „kartica” înseamnă „card”." },
+        { "word": "Plaćam gotovinom.", "meaning": "Plătesc în numerar." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Plaćam gotovinom”?",
+      "options": ["Plătesc în numerar", "Plătesc cu cardul", "Este scump"],
+      "answer": "Plătesc în numerar"
+    },
+    {
+      "type": "order",
+      "question": "Spune la casă: „Plătesc cu cardul.”",
+      "words": ["Plaćam", "karticom."],
+      "extraWords": ["gotovinom."]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["jabuka", "măr"],
+        ["kesa", "pungă"],
+        ["plaćam", "plătesc"],
+        ["karticom", "cu cardul"],
+        ["imate", "aveți"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Îți place ceva la piață și vrei să afli prețul. Ce întrebi?",
+      "options": ["Koliko košta ovo?", "Imate li kartu?", "Kada polazi voz?"],
+      "answer": "Koliko košta ovo?"
+    }
+  ]
+}

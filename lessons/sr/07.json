@@ -1,0 +1,149 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește numerele",
+      "pairs": [
+        ["pet", "5"],
+        ["šest", "6"],
+        ["sedam", "7"],
+        ["osam", "8"],
+        ["devet", "9"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "danas", "meaning": "azi" },
+        { "word": "sutra", "meaning": "mâine" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „danas”?",
+      "options": ["azi", "mâine"],
+      "answer": "azi"
+    },
+    {
+      "type": "learn",
+      "question": "Zilele săptămânii: luni, marți, miercuri",
+      "words": [
+        { "word": "ponedeljak", "meaning": "luni" },
+        { "word": "utorak", "meaning": "marți" },
+        { "word": "sreda", "meaning": "miercuri" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „utorak”?",
+      "options": ["marți", "luni", "miercuri"],
+      "answer": "marți"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „miercuri”?",
+      "options": ["sreda", "ponedeljak", "utorak"],
+      "answer": "sreda"
+    },
+    {
+      "type": "learn",
+      "question": "Zilele săptămânii: joi și vineri",
+      "words": [
+        { "word": "četvrtak", "meaning": "joi", "note": "Vine de la „četiri”: a patra zi." },
+        { "word": "petak", "meaning": "vineri", "note": "Vine de la „pet”: a cincea zi." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „petak”?",
+      "options": ["vineri", "joi", "miercuri"],
+      "answer": "vineri"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește zilele de luni până vineri",
+      "pairs": [
+        ["ponedeljak", "luni"],
+        ["utorak", "marți"],
+        ["sreda", "miercuri"],
+        ["četvrtak", "joi"],
+        ["petak", "vineri"]
+      ]
+    },
+    {
+      "type": "learn",
+      "question": "Weekendul",
+      "words": [
+        { "word": "subota", "meaning": "sâmbătă" },
+        { "word": "nedelja", "meaning": "duminică" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „duminică”?",
+      "options": ["nedelja", "subota", "sreda"],
+      "answer": "nedelja"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Danas je petak.", "meaning": "Azi este vineri." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Azi este luni.”",
+      "words": ["Danas", "je", "ponedeljak."],
+      "extraWords": ["Sutra"]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Mâine este sâmbătă.”",
+      "words": ["Sutra", "je", "subota."],
+      "extraWords": ["nedelja."]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["danas", "azi"],
+        ["sutra", "mâine"],
+        ["subota", "sâmbătă"],
+        ["nedelja", "duminică"],
+        ["četvrtak", "joi"]
+      ]
+    },
+    {
+      "type": "learn",
+      "question": "Cât este ceasul?",
+      "words": [
+        { "word": "Koliko je sati?", "meaning": "Cât este ceasul?", "note": "Știi deja „koliko”: „cât”." },
+        { "word": "Sada je pet sati.", "meaning": "Acum este ora cinci.", "note": "„Sada” înseamnă „acum”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Koliko je sati?”",
+      "options": ["Cât este ceasul?", "Cât costă?", "Unde este hotelul?"],
+      "answer": "Cât este ceasul?"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Sada je osam sati”?",
+      "options": ["Acum este ora 8", "Acum este ora 7", "Acum este ora 9"],
+      "answer": "Acum este ora 8"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cât este ceasul?”",
+      "words": ["Koliko", "je", "sati?"],
+      "extraWords": ["košta"]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Acum este ora șase.”",
+      "words": ["Sada", "je", "šest", "sati."],
+      "extraWords": ["sedam"]
+    }
+  ]
+}

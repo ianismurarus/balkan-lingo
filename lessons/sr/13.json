@@ -1,0 +1,144 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește numerele",
+      "pairs": [
+        ["dva", "2"],
+        ["tri", "3"],
+        ["pet", "5"],
+        ["deset", "10"],
+        ["dvanaest", "12"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "dvadeset", "meaning": "20", "note": "dva + deset" },
+        { "word": "trideset", "meaning": "30", "note": "tri + deset" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce număr este „trideset”?",
+      "options": ["30", "20", "13"],
+      "answer": "30"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "četrdeset", "meaning": "40" },
+        { "word": "pedeset", "meaning": "50" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce număr este „pedeset”?",
+      "options": ["50", "40", "5"],
+      "answer": "50"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește zecile",
+      "pairs": [
+        ["deset", "10"],
+        ["dvadeset", "20"],
+        ["trideset", "30"],
+        ["četrdeset", "40"],
+        ["pedeset", "50"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "dvadeset pet", "meaning": "25", "note": "Se spun pe rând, fără „și”: douăzeci, cinci." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce număr este „trideset pet”?",
+      "options": ["35", "25", "53"],
+      "answer": "35"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „42”?",
+      "options": ["četrdeset dva", "dvadeset četiri", "četrdeset pet"],
+      "answer": "četrdeset dva"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "sto", "meaning": "100", "note": "Da, la fel ca „masă”. Îți dai seama din context." },
+        { "word": "hiljadu", "meaning": "1000" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce număr este „hiljadu”?",
+      "options": ["1000", "100", "50"],
+      "answer": "1000"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "sto dinara", "meaning": "100 de dinari", "note": "Dinarul este moneda din Serbia." },
+        { "word": "Košta sto dinara.", "meaning": "Costă 100 de dinari." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „pedeset dinara”?",
+      "options": ["50 de dinari", "40 de dinari", "100 de dinari"],
+      "answer": "50 de dinari"
+    },
+    {
+      "type": "order",
+      "question": "Spune prețul: „Costă 100 de dinari.”",
+      "words": ["Košta", "sto", "dinara."],
+      "extraWords": ["hiljadu"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "dvesta", "meaning": "200" },
+        { "word": "petsto", "meaning": "500", "note": "pet + sto" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce număr este „petsto”?",
+      "options": ["500", "200", "50"],
+      "answer": "500"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „200”?",
+      "options": ["dvesta", "dvadeset", "dvanaest"],
+      "answer": "dvesta"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește numerele mari",
+      "pairs": [
+        ["pedeset", "50"],
+        ["sto", "100"],
+        ["dvesta", "200"],
+        ["petsto", "500"],
+        ["hiljadu", "1000"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Întrebi cât costă biletul și auzi: „Dvesta pedeset dinara.” Cât costă?",
+      "options": ["250 de dinari", "205 dinari", "520 de dinari"],
+      "answer": "250 de dinari"
+    },
+    {
+      "type": "order",
+      "question": "Spune prețul: „Costă 500 de dinari.”",
+      "words": ["Košta", "petsto", "dinara."],
+      "extraWords": ["dvesta"]
+    }
+  ]
+}
