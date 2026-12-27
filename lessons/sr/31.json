@@ -1,0 +1,175 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["restoran", "restaurant"],
+        ["račun", "nota de plată"],
+        ["čaša", "pahar"],
+        ["flaša", "sticlă"],
+        ["još", "încă"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "konobar", "meaning": "chelner" },
+        { "word": "Šta želite?", "meaning": "Ce doriți?", "note": "„-te” la final: politicos sau către mai multe persoane." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Šta želite?”",
+      "options": ["Ce doriți?", "Cât doriți?", "Ce bei?"],
+      "answer": "Ce doriți?"
+    },
+    {
+      "type": "choice",
+      "question": "Chelnerul te întreabă: „Šta želite?” Ce răspunzi?",
+      "options": ["Supu i salatu, molim.", "Zovem se Ana.", "Idem kući."],
+      "answer": "Supu i salatu, molim."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Za mene supu, molim.", "meaning": "Pentru mine o supă, vă rog.", "note": "„Za mene” înseamnă „pentru mine”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Pentru mine o bere, vă rog.”",
+      "words": ["Za", "mene", "pivo,", "molim."],
+      "extraWords": ["vino,"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Šta preporučujete?", "meaning": "Ce recomandați?" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Nu știi ce să alegi din meniu. Ce îl întrebi pe chelner?",
+      "options": ["Šta preporučujete?", "Koliko je sati?", "Šta radiš?"],
+      "answer": "Šta preporučujete?"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Ce recomandați la prânz?”",
+      "words": ["Šta", "preporučujete", "za", "ručak?"],
+      "extraWords": ["želite"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ja sam vegetarijanac.", "meaning": "Eu sunt vegetarian.", "note": "O femeie spune „vegetarijanka”." },
+        { "word": "Ne jedem meso.", "meaning": "Nu mănânc carne." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Ne jedem meso.”?",
+      "options": ["Nu mănânc carne.", "Nu îmi place carnea.", "Nu beau lapte."],
+      "answer": "Nu mănânc carne."
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Ja sam vegetarijanac.” Ce comandă persoana?",
+      "options": ["salată", "pește", "carne"],
+      "answer": "salată"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Nu mănânc carne.”",
+      "words": ["Ne", "jedem", "meso."],
+      "extraWords": ["nisam"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "predjelo", "meaning": "aperitiv" },
+        { "word": "glavno jelo", "meaning": "fel principal" },
+        { "word": "desert", "meaning": "desert" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „glavno jelo”?",
+      "options": ["fel principal", "aperitiv", "desert"],
+      "answer": "fel principal"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["predjelo", "aperitiv"],
+        ["glavno jelo", "fel principal"],
+        ["desert", "desert"],
+        ["konobar", "chelner"],
+        ["vegetarijanac", "vegetarian"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "palačinke", "meaning": "clătite" },
+        { "word": "Za desert želim palačinke.", "meaning": "La desert doresc clătite." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Za ___ želim palačinke.” (La desert doresc clătite.)",
+      "options": ["desert", "predjelo", "doručak"],
+      "answer": "desert"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „La desert doresc clătite.”",
+      "words": ["Za", "desert", "želim", "palačinke."],
+      "extraWords": ["želite"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Još jedno pivo, molim.", "meaning": "Încă o bere, vă rog.", "note": "jedan → jedno, pentru cuvintele în „-o”: jedno pivo" },
+        { "word": "Sve je ukusno.", "meaning": "Totul este gustos.", "note": "„Sve” înseamnă „totul”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Încă o bere, vă rog.”",
+      "words": ["Još", "jedno", "pivo,", "molim."],
+      "extraWords": ["jedan"]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Sve je ukusno.”",
+      "words": ["Totul", "este", "gustos."],
+      "extraWords": ["scump."]
+    },
+    {
+      "type": "choice",
+      "question": "Ai terminat de mâncat și vrei să pleci. Ce spui?",
+      "options": ["Račun, molim.", "Jelovnik, molim.", "Još jedno pivo, molim."],
+      "answer": "Račun, molim."
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["konobar", "chelner"],
+        ["palačinke", "clătite"],
+        ["predjelo", "aperitiv"],
+        ["sve", "totul"],
+        ["za mene", "pentru mine"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Šta preporučujete za ručak?",
+      "meaning": "Ce recomandați la prânz?"
+    }
+  ]
+}

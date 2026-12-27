@@ -1,0 +1,152 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["knjiga", "carte"],
+        ["uveče", "seara"],
+        ["idem", "merg"],
+        ["učim", "învăț"],
+        ["svaki dan", "în fiecare zi"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "muzika", "meaning": "muzică" },
+        { "word": "film", "meaning": "film" },
+        { "word": "fudbal", "meaning": "fotbal" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „muzică”?",
+      "options": ["muzika", "film", "fudbal"],
+      "answer": "muzika"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Volim muziku.", "meaning": "Îmi place muzica.", "note": "„Volim” înseamnă și „îmi place”, și „iubesc”. muzika → muziku" },
+        { "word": "Volim te.", "meaning": "Te iubesc." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Volim te.”?",
+      "options": ["Te iubesc.", "Îmi place muzica.", "Îmi pare bine."],
+      "answer": "Te iubesc."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Îmi place fotbalul.”",
+      "words": ["Volim", "fudbal."],
+      "extraWords": ["muzika."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Slušam muziku.", "meaning": "Ascult muzică." },
+        { "word": "Gledam film.", "meaning": "Mă uit la un film." },
+        { "word": "Igram fudbal.", "meaning": "Joc fotbal." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Slušam muziku.”?",
+      "options": ["Ascult muzică.", "Mă uit la un film.", "Joc fotbal."],
+      "answer": "Ascult muzică."
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „___ film.” (Mă uit la un film.)",
+      "options": ["Gledam", "Slušam", "Igram"],
+      "answer": "Gledam"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Joc fotbal în fiecare zi.”",
+      "words": ["Igram", "fudbal", "svaki", "dan."],
+      "extraWords": ["Slušam"]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["slušam", "ascult"],
+        ["gledam", "mă uit"],
+        ["igram", "joc"],
+        ["volim", "îmi place"],
+        ["fudbal", "fotbal"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ne volim fudbal.", "meaning": "Nu îmi place fotbalul.", "note": "„Ne” vine înaintea verbului, ca la „ne razumem”." }
+      ]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Ne volim kafu.”",
+      "words": ["Nu", "îmi", "place", "cafeaua."],
+      "extraWords": ["muzica."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Volim da čitam.", "meaning": "Îmi place să citesc.", "note": "„Da” înseamnă aici „să”: „da čitam”, „să citesc”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Îmi place să învăț sârbă.”",
+      "words": ["Volim", "da", "učim", "srpski."],
+      "extraWords": ["učiš"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Volim ___ slušam muziku.” (Îmi place să ascult muzică.)",
+      "options": ["da", "ne", "li"],
+      "answer": "da"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "vikend", "meaning": "weekend" },
+        { "word": "Šta radiš za vikend?", "meaning": "Ce faci în weekend?" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Šta radiš za vikend?” Ce răspunzi?",
+      "options": ["Igram fudbal.", "Dobro jutro.", "Ovo je moj brat."],
+      "answer": "Igram fudbal."
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Za vikend gledam film.”",
+      "words": ["În", "weekend", "mă", "uit", "la", "un", "film."],
+      "extraWords": ["carte."]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["film", "film"],
+        ["muzika", "muzică"],
+        ["vikend", "weekend"],
+        ["gledam", "mă uit"],
+        ["slušam", "ascult"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Volim muziku.",
+      "meaning": "Îmi place muzica."
+    }
+  ]
+}

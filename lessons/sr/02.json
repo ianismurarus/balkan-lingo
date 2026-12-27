@@ -124,6 +124,11 @@
       "question": "Întreabă: „Cum te numești?”",
       "words": ["Kako", "se", "zoveš?"],
       "extraWords": ["zovem"]
+    },
+    {
+      "type": "speak",
+      "text": "Drago mi je.",
+      "meaning": "Îmi pare bine."
     }
   ]
 }

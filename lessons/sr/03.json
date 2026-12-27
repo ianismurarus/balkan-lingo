@@ -134,6 +134,11 @@
       "question": "Cere nota: „Nota, vă rog.”",
       "words": ["Račun,", "molim."],
       "extraWords": ["hvala."]
+    },
+    {
+      "type": "speak",
+      "text": "Želim kafu, molim.",
+      "meaning": "Doresc o cafea, vă rog."
     }
   ]
 }

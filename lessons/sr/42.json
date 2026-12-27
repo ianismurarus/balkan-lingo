@@ -1,0 +1,171 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["gledam", "mă uit"],
+        ["slušam", "ascult"],
+        ["igram", "joc"],
+        ["radim", "lucrez"],
+        ["juče", "ieri"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Šta si radio?", "meaning": "Ce ai făcut?", "note": "Așa întrebi un bărbat." },
+        { "word": "Šta si radila?", "meaning": "Ce ai făcut?", "note": "Așa întrebi o femeie." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Vrei să știi ce a făcut Ana ieri. Ce o întrebi?",
+      "options": ["Šta si radila juče?", "Šta si radio juče?", "Šta radiš danas?"],
+      "answer": "Šta si radila juče?"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă-l pe Marko: „Ce ai făcut?”",
+      "words": ["Šta", "si", "radio?"],
+      "extraWords": ["radila?"]
+    },
+    {
+      "type": "learn",
+      "question": "Trecutul: „-o” pentru el, „-la” pentru ea",
+      "words": [
+        { "word": "Marko je igrao fudbal.", "meaning": "Marko a jucat fotbal.", "note": "igram → igrao" },
+        { "word": "Ana je slušala muziku.", "meaning": "Ana a ascultat muzică.", "note": "slušam → slušala" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Marko je ___ fudbal.” (Marko a jucat fotbal.)",
+      "options": ["igrao", "igram", "slušala"],
+      "answer": "igrao"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Ana a ascultat muzică.”",
+      "words": ["Ana", "je", "slušala", "muziku."],
+      "extraWords": ["slušam"]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Marko je igrao fudbal.”",
+      "words": ["Marko", "a", "jucat", "fotbal."],
+      "extraWords": ["film."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Gledao sam film.", "meaning": "M-am uitat la un film.", "note": "Așa spune un bărbat." },
+        { "word": "Gledala sam film.", "meaning": "M-am uitat la un film.", "note": "Așa spune o femeie." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ana s-a uitat ieri la un film. Ce spune?",
+      "options": ["Gledala sam film.", "Gledao sam film.", "Gledam film."],
+      "answer": "Gledala sam film."
+    },
+    {
+      "type": "order",
+      "question": "Ești Marko. Spune în sârbă: „M-am uitat la un film.”",
+      "words": ["Gledao", "sam", "film."],
+      "extraWords": ["gledala"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ana je čitala knjigu.", "meaning": "Ana a citit o carte.", "note": "čitam → čitala" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ana je ___ knjigu.” (Ana a citit o carte.)",
+      "options": ["čitala", "čitam", "gledao"],
+      "answer": "čitala"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Marko je jeo burek.", "meaning": "Marko a mâncat burek.", "note": "Un bărbat „je jeo”, o femeie „je jela”." },
+        { "word": "Ana je pila čaj.", "meaning": "Ana a băut ceai.", "note": "Un bărbat „je pio”, o femeie „je pila”." }
+      ]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Marko je jeo burek.”",
+      "words": ["Marko", "a", "mâncat", "burek."],
+      "extraWords": ["băut"]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Ana a băut ceai.”",
+      "words": ["Ana", "je", "pila", "čaj."],
+      "extraWords": ["jeo"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "jela", "meaning": "a mâncat (ea)" },
+        { "word": "pio", "meaning": "a băut (el)" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Marko je ___ kafu.” (Marko a băut cafea.)",
+      "options": ["pio", "pila", "jeo"],
+      "answer": "pio"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Ana je jela ribu.”?",
+      "options": ["Ana a mâncat pește.", "Ana mănâncă pește.", "Ana a mâncat carne."],
+      "answer": "Ana a mâncat pește."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Nisam radila.", "meaning": "Nu am lucrat.", "note": "Așa spune o femeie. Un bărbat spune „Nisam radio”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Ești Ana. Spune în sârbă: „Nu am lucrat.”",
+      "words": ["Nisam", "radila."],
+      "extraWords": ["radio."]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva îl întreabă pe Marko: „Šta si radio juče?” Ce răspunde?",
+      "options": ["Igrao sam fudbal.", "Gledala sam film.", "Idem u školu."],
+      "answer": "Igrao sam fudbal."
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Juče sam gledao film i pio pivo.” Ce a făcut persoana?",
+      "options": ["s-a uitat la un film", "a citit o carte", "a jucat fotbal"],
+      "answer": "s-a uitat la un film"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["jeo", "a mâncat (el)"],
+        ["jela", "a mâncat (ea)"],
+        ["pio", "a băut (el)"],
+        ["pila", "a băut (ea)"],
+        ["radila", "a lucrat (ea)"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Ana je čitala knjigu.",
+      "meaning": "Ana a citit o carte."
+    }
+  ]
+}

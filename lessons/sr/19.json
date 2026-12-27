@@ -1,0 +1,146 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["pijem", "beau"],
+        ["jedem", "mănânc"],
+        ["čitam", "citesc"],
+        ["sada", "acum"],
+        ["krevet", "pat"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "ujutru", "meaning": "dimineața" },
+        { "word": "uveče", "meaning": "seara" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „ujutru”?",
+      "options": ["dimineața", "seara", "acum"],
+      "answer": "dimineața"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ujutru pijem kafu.", "meaning": "Dimineața beau cafea." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Dimineața beau cafea.”",
+      "words": ["Ujutru", "pijem", "kafu."],
+      "extraWords": ["Uveče"]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Uveče čitam knjigu.”",
+      "words": ["Seara", "citesc", "o", "carte."],
+      "extraWords": ["cafea."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "ustajem", "meaning": "mă scol" },
+        { "word": "spavam", "meaning": "dorm" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „ustajem”?",
+      "options": ["mă scol", "dorm", "citesc"],
+      "answer": "mă scol"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ustajem u sedam sati.", "meaning": "Mă scol la ora șapte." },
+        { "word": "Spavam osam sati.", "meaning": "Dorm opt ore.", "note": "„Sati” înseamnă și „ore”. Cu „u” în față e o oră fixă: „u osam sati”, la ora opt." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Mă scol la ora șase.”",
+      "words": ["Ustajem", "u", "šest", "sati."],
+      "extraWords": ["sata."]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Spavam sedam sati.”?",
+      "options": ["Dorm șapte ore.", "Mă scol la ora șapte.", "Dorm opt ore."],
+      "answer": "Dorm șapte ore."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "doručak", "meaning": "mic dejun" },
+        { "word": "ručak", "meaning": "prânz" },
+        { "word": "večera", "meaning": "cină" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „ručak”?",
+      "options": ["prânz", "mic dejun", "cină"],
+      "answer": "prânz"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „mic dejun”?",
+      "options": ["doručak", "ručak", "večera"],
+      "answer": "doručak"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Doručak je u osam sati.", "meaning": "Micul dejun este la ora opt." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "La hotel auzi: „Večera je u pola osam.” La ce oră este cina?",
+      "options": ["7:30", "8:30", "8:00"],
+      "answer": "7:30"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Când este prânzul?”",
+      "words": ["Kada", "je", "ručak?"],
+      "extraWords": ["večera?"]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Doručak je u sedam sati.”",
+      "words": ["Micul", "dejun", "este", "la", "ora", "șapte."],
+      "extraWords": ["opt."]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ujutru ___ u sedam sati.” (Dimineața mă scol la ora șapte.)",
+      "options": ["ustajem", "spavam", "čitam"],
+      "answer": "ustajem"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["ustajem", "mă scol"],
+        ["spavam", "dorm"],
+        ["uveče", "seara"],
+        ["ručak", "prânz"],
+        ["večera", "cină"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Ujutru pijem kafu.",
+      "meaning": "Dimineața beau cafea."
+    }
+  ]
+}

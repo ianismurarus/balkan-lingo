@@ -1,0 +1,184 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Ce faci?",
+      "pairs": [
+        ["pijem", "beau"],
+        ["jedem", "mănânc"],
+        ["čitam", "citesc"],
+        ["učim", "învăț"],
+        ["radim", "lucrez"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Jedem ___.” (Mănânc un măr.)",
+      "options": ["jabuku", "jabuka", "kafu"],
+      "answer": "jabuku"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Ce citești?”",
+      "words": ["Šta", "čitaš?"],
+      "extraWords": ["čitam?"]
+    },
+    {
+      "type": "match",
+      "question": "Acasă",
+      "pairs": [
+        ["kuća", "casă"],
+        ["kuhinja", "bucătărie"],
+        ["kupatilo", "baie"],
+        ["prozor", "fereastră"],
+        ["stolica", "scaun"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Camera mea este mică.”",
+      "words": ["Moja", "soba", "je", "mala."],
+      "extraWords": ["moje"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ja sam kod ___.” (Eu sunt acasă.)",
+      "options": ["kuće", "kući", "kuća"],
+      "answer": "kuće"
+    },
+    {
+      "type": "match",
+      "question": "Rutina zilei",
+      "pairs": [
+        ["ujutru", "dimineața"],
+        ["uveče", "seara"],
+        ["doručak", "mic dejun"],
+        ["ručak", "prânz"],
+        ["večera", "cină"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Mă scol la ora șapte.”",
+      "words": ["Ustajem", "u", "sedam", "sati."],
+      "extraWords": ["sata."]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Ručak je u pola dva.” La ce oră este prânzul?",
+      "options": ["1:30", "2:30", "2:00"],
+      "answer": "1:30"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Uveče gledam film.”",
+      "words": ["Seara", "mă", "uit", "la", "un", "film."],
+      "extraWords": ["carte."]
+    },
+    {
+      "type": "match",
+      "question": "Unde mergi?",
+      "pairs": [
+        ["posao", "serviciu"],
+        ["škola", "școală"],
+        ["fakultet", "facultate"],
+        ["pešice", "pe jos"],
+        ["kući", "acasă"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „În fiecare zi merg la școală.”",
+      "words": ["Svaki", "dan", "idem", "u", "školu."],
+      "extraWords": ["na"]
+    },
+    {
+      "type": "match",
+      "question": "Timp liber",
+      "pairs": [
+        ["muzika", "muzică"],
+        ["slušam", "ascult"],
+        ["gledam", "mă uit"],
+        ["igram", "joc"],
+        ["vikend", "weekend"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Volim ___ igram fudbal.” (Îmi place să joc fotbal.)",
+      "options": ["da", "ne", "li"],
+      "answer": "da"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Ne volim fudbal.”",
+      "words": ["Nu", "îmi", "place", "fotbalul."],
+      "extraWords": ["muzica."]
+    },
+    {
+      "type": "match",
+      "question": "Vremea",
+      "pairs": [
+        ["toplo", "cald"],
+        ["hladno", "frig"],
+        ["sunčano", "însorit"],
+        ["kiša", "ploaie"],
+        ["sneg", "zăpadă"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Danas je sunčano i hladno.” Cum este vremea?",
+      "options": ["Este însorit și frig", "Este însorit și cald", "Este frig și plouă"],
+      "answer": "Este însorit și frig"
+    },
+    {
+      "type": "choice",
+      "question": "Plouă și nu vrei să te uzi. Ce spui?",
+      "options": ["Treba mi kišobran.", "Treba mi lekar.", "Volim te."],
+      "answer": "Treba mi kišobran."
+    },
+    {
+      "type": "match",
+      "question": "Prieteni",
+      "pairs": [
+        ["on", "el"],
+        ["ona", "ea"],
+        ["ko", "cine"],
+        ["prijatelj", "prieten"],
+        ["živim", "locuiesc"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Unde locuiești?”",
+      "words": ["Gde", "živiš?"],
+      "extraWords": ["živim?"]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „El bea cafea.”",
+      "words": ["On", "pije", "kafu."],
+      "extraWords": ["pijem"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Moja sestra ___ knjigu.” (Sora mea citește o carte.)",
+      "options": ["čita", "čitam", "čitaš"],
+      "answer": "čita"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Prietenul meu locuiește în Belgrad.”",
+      "words": ["Moj", "prijatelj", "živi", "u", "Beogradu."],
+      "extraWords": ["živim"]
+    },
+    {
+      "type": "speak",
+      "text": "Volim da učim srpski.",
+      "meaning": "Îmi place să învăț sârbă."
+    }
+  ]
+}

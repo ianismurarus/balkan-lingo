@@ -132,6 +132,11 @@
       "question": "Spune în sârbă: „Am un frate.”",
       "words": ["Imam", "brata."],
       "extraWords": ["sestru."]
+    },
+    {
+      "type": "speak",
+      "text": "Ovo je moja sestra.",
+      "meaning": "Aceasta este sora mea."
     }
   ]
 }

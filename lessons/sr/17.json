@@ -1,0 +1,159 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["kafa", "cafea"],
+        ["hleb", "pâine"],
+        ["jabuka", "măr"],
+        ["srpski", "sârbă"],
+        ["govorim", "vorbesc"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "pijem", "meaning": "beau", "note": "„-m” de la final înseamnă deja „eu”, deci „ja” nu mai e necesar." },
+        { "word": "jedem", "meaning": "mănânc" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „pijem”?",
+      "options": ["beau", "mănânc", "vorbesc"],
+      "answer": "beau"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „mănânc”?",
+      "options": ["jedem", "pijem", "želim"],
+      "answer": "jedem"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Pijem kafu.", "meaning": "Beau cafea.", "note": "kafa → kafu, ca după „želim”" },
+        { "word": "Jedem jabuku.", "meaning": "Mănânc un măr.", "note": "jabuka → jabuku" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Beau cafea.”",
+      "words": ["Pijem", "kafu."],
+      "extraWords": ["kafa."]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Jedem jabuku.”",
+      "words": ["Mănânc", "un", "măr."],
+      "extraWords": ["pâine."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "čitam", "meaning": "citesc" },
+        { "word": "učim", "meaning": "învăț" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „učim”?",
+      "options": ["învăț", "citesc", "beau"],
+      "answer": "învăț"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "knjiga", "meaning": "carte", "note": "„Nj” se citește ca „gn” din „lasagna”." },
+        { "word": "Čitam knjigu.", "meaning": "Citesc o carte.", "note": "knjiga → knjigu" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Čitam ___.” (Citesc o carte.)",
+      "options": ["knjigu", "knjiga", "kafu"],
+      "answer": "knjigu"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Învăț sârbă.”",
+      "words": ["Učim", "srpski."],
+      "extraWords": ["engleski."]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["pijem", "beau"],
+        ["jedem", "mănânc"],
+        ["čitam", "citesc"],
+        ["učim", "învăț"],
+        ["knjiga", "carte"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Šta radiš?", "meaning": "Ce faci?", "note": "„Šta” înseamnă „ce”. Întrebi ce lucru face cineva, nu cum se simte." },
+        { "word": "radim", "meaning": "lucrez", "note": "„Radim” înseamnă și „fac”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Citești. Cineva te întreabă: „Šta radiš?” Ce răspunzi?",
+      "options": ["Čitam knjigu.", "Dobro sam, hvala.", "Zovem se Ana."],
+      "answer": "Čitam knjigu."
+    },
+    {
+      "type": "learn",
+      "question": "„-m” la final înseamnă „eu”, „-š” înseamnă „tu”",
+      "words": [
+        { "word": "čitaš", "meaning": "citești", "note": "čitam → čitaš" },
+        { "word": "učiš", "meaning": "înveți", "note": "učim → učiš" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Šta čitaš?”",
+      "options": ["Ce citești?", "Ce înveți?", "Ce faci?"],
+      "answer": "Ce citești?"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Ce înveți?”",
+      "words": ["Šta", "učiš?"],
+      "extraWords": ["učim?"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Šta ___?” (Ce citești?)",
+      "options": ["čitaš", "čitam", "radiš"],
+      "answer": "čitaš"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Pijem kafu sa mlekom.”",
+      "words": ["Beau", "cafea", "cu", "lapte."],
+      "extraWords": ["apă"]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["šta", "ce"],
+        ["radim", "lucrez"],
+        ["čitaš", "citești"],
+        ["učiš", "înveți"],
+        ["jedem", "mănânc"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Pijem kafu.",
+      "meaning": "Beau cafea."
+    }
+  ]
+}

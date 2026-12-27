@@ -1,0 +1,166 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["meso", "carne"],
+        ["riba", "pește"],
+        ["sir", "brânză"],
+        ["jelovnik", "meniu"],
+        ["gladan", "flămând"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "burek", "meaning": "burek", "note": "Plăcintă din foi subțiri, cu carne sau cu brânză." },
+        { "word": "ćevapi", "meaning": "cevapcici", "note": "Mici la grătar, serviți în pâine, cu ceapă." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „burek”?",
+      "options": ["plăcintă cu carne sau brânză", "mici la grătar", "supă de pește"],
+      "answer": "plăcintă cu carne sau brânză"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "sa mesom", "meaning": "cu carne", "note": "meso → sa mesom" },
+        { "word": "sa sirom", "meaning": "cu brânză", "note": "sir → sa sirom" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Doresc un burek cu brânză.”",
+      "words": ["Želim", "burek", "sa", "sirom."],
+      "extraWords": ["sir."]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Burek sa ___, molim.” (Un burek cu carne, vă rog.)",
+      "options": ["mesom", "meso", "sirom"],
+      "answer": "mesom"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "sarma", "meaning": "sarmale" },
+        { "word": "ajvar", "meaning": "zacuscă de ardei" },
+        { "word": "kajmak", "meaning": "caimac", "note": "Ca o smântână groasă, puțin sărată. Se mănâncă cu pâine și cu carne." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „sarma”?",
+      "options": ["sarmale", "zacuscă de ardei", "caimac"],
+      "answer": "sarmale"
+    },
+    {
+      "type": "choice",
+      "question": "Vrei ceva de uns pe pâine, din ardei copți. Ce ceri?",
+      "options": ["Ajvar, molim.", "Kajmak, molim.", "Pivo, molim."],
+      "answer": "Ajvar, molim."
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["sarma", "sarmale"],
+        ["ajvar", "zacuscă de ardei"],
+        ["kajmak", "caimac"],
+        ["sa sirom", "cu brânză"],
+        ["sa mesom", "cu carne"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "jelo", "meaning": "fel de mâncare" },
+        { "word": "piće", "meaning": "băutură" },
+        { "word": "Moje omiljeno jelo je sarma.", "meaning": "Mâncarea mea preferată sunt sarmalele.", "note": "„Omiljeno” înseamnă „preferat”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „băutură”?",
+      "options": ["piće", "jelo", "pivo"],
+      "answer": "piće"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moje omiljeno jelo je burek.”",
+      "words": ["Mâncarea", "mea", "preferată", "este", "burekul."],
+      "extraWords": ["băutura"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Moje ___ piće je kafa.” (Băutura mea preferată este cafeaua.)",
+      "options": ["omiljeno", "jeftino", "hladno"],
+      "answer": "omiljeno"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Šta voliš da jedeš?", "meaning": "Ce îți place să mănânci?", "note": "volim → voliš" },
+        { "word": "Volim da jedem ćevape.", "meaning": "Îmi place să mănânc cevapcici.", "note": "ćevapi → ćevape" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Ce îți place să mănânci?”",
+      "words": ["Šta", "voliš", "da", "jedeš?"],
+      "extraWords": ["volim"]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Îmi place să mănânc cevapcici.”",
+      "words": ["Volim", "da", "jedem", "ćevape."],
+      "extraWords": ["ćevapi."]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Šta voliš da jedeš?” Ce răspunzi?",
+      "options": ["Volim burek i ćevape.", "Volim da čitam.", "Volim te."],
+      "answer": "Volim burek i ćevape."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "rakija", "meaning": "rachiu", "note": "Se bea din păhărele, la masă și la sărbători." },
+        { "word": "Moj otac pije rakiju.", "meaning": "Tatăl meu bea rachiu.", "note": "rakija → rakiju" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Moj brat ne ___ rakiju.” (Fratele meu nu bea rachiu.)",
+      "options": ["pije", "pijem", "piješ"],
+      "answer": "pije"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moj otac voli rakiju.”",
+      "words": ["Tatălui", "meu", "îi", "place", "rachiul."],
+      "extraWords": ["berea."]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["rakija", "rachiu"],
+        ["jelo", "fel de mâncare"],
+        ["piće", "băutură"],
+        ["omiljeno", "preferat"],
+        ["ćevapi", "cevapcici"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Moje omiljeno jelo je burek.",
+      "meaning": "Mâncarea mea preferată este burekul."
+    }
+  ]
+}

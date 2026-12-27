@@ -1,0 +1,159 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["on", "el"],
+        ["ona", "ea"],
+        ["jakna", "jachetă"],
+        ["kompjuter", "calculator"],
+        ["sat", "ceas"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "njegov telefon", "meaning": "telefonul lui" },
+        { "word": "njegova torba", "meaning": "geanta lui", "note": "moj → njegov, moja → njegova" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „njegov sat”?",
+      "options": ["ceasul lui", "ceasul meu", "ceasul tău"],
+      "answer": "ceasul lui"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "njen telefon", "meaning": "telefonul ei" },
+        { "word": "njena torba", "meaning": "geanta ei" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „geanta ei”?",
+      "options": ["njena torba", "njegova torba", "tvoja torba"],
+      "answer": "njena torba"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ovo je ___ jakna.” (Aceasta este jacheta lui.)",
+      "options": ["njegova", "njegov", "njena"],
+      "answer": "njegova"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Aceasta este geanta ei.”",
+      "words": ["Ovo", "je", "njena", "torba."],
+      "extraWords": ["njen"]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „To je njegov kompjuter.”",
+      "words": ["Acela", "este", "calculatorul", "lui."],
+      "extraWords": ["ei"]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Ovo je njena kuća.” A cui este casa?",
+      "options": ["a ei", "a lui", "a ta"],
+      "answer": "a ei"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Čiji je ovo telefon?", "meaning": "Al cui este acest telefon?" },
+        { "word": "Čija je ovo torba?", "meaning": "A cui este această geantă?", "note": "„Čiji” la masculin, „čija” la feminin." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Al cui este acest telefon?”",
+      "words": ["Čiji", "je", "ovo", "telefon?"],
+      "extraWords": ["čija"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „___ je ovo jakna?” (A cui este această jachetă?)",
+      "options": ["Čija", "Čiji", "Kada"],
+      "answer": "Čija"
+    },
+    {
+      "type": "choice",
+      "question": "Găsești o geantă și vrei să știi a cui este. Ce întrebi?",
+      "options": ["Čija je ovo torba?", "Koje je boje torba?", "Koliko košta ova torba?"],
+      "answer": "Čija je ovo torba?"
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Čija je ovo jakna?” Este a ta. Ce răspunzi?",
+      "options": ["Moja.", "Njena.", "Crna."],
+      "answer": "Moja."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "nov", "meaning": "nou" },
+        { "word": "star", "meaning": "vechi" },
+        { "word": "Njegov telefon je nov.", "meaning": "Telefonul lui este nou." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Moj kompjuter je star.”?",
+      "options": ["Calculatorul meu este vechi.", "Calculatorul meu este nou.", "Calculatorul meu este negru."],
+      "answer": "Calculatorul meu este vechi."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Telefonul lui este nou.”",
+      "words": ["Njegov", "telefon", "je", "nov."],
+      "extraWords": ["njen"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "lep", "meaning": "frumos" },
+        { "word": "Njena haljina je lepa.", "meaning": "Rochia ei este frumoasă.", "note": "lep → lepa" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ova jakna je ___.” (Această jachetă este frumoasă.)",
+      "options": ["lepa", "lep", "nov"],
+      "answer": "lepa"
+    },
+    {
+      "type": "order",
+      "question": "Fă un compliment: „Geanta ta este frumoasă.”",
+      "words": ["Tvoja", "torba", "je", "lepa."],
+      "extraWords": ["lep."]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Njegov stan je lep.”",
+      "words": ["Apartamentul", "lui", "este", "frumos."],
+      "extraWords": ["vechi."]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["njegov", "al lui"],
+        ["njen", "al ei"],
+        ["nov", "nou"],
+        ["star", "vechi"],
+        ["lep", "frumos"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Čija je ovo torba?",
+      "meaning": "A cui este această geantă?"
+    }
+  ]
+}

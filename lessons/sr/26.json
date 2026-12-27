@@ -1,0 +1,156 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["doručak", "mic dejun"],
+        ["ujutru", "dimineața"],
+        ["hleb", "pâine"],
+        ["mleko", "lapte"],
+        ["čaj", "ceai"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "jaje", "meaning": "ou" },
+        { "word": "jaja", "meaning": "ouă" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „jaja”?",
+      "options": ["ouă", "ou", "lapte"],
+      "answer": "ouă"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "sir", "meaning": "brânză" },
+        { "word": "puter", "meaning": "unt" },
+        { "word": "jogurt", "meaning": "iaurt", "note": "În Serbia, iaurtul se bea din pahar." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „puter”?",
+      "options": ["unt", "brânză", "iaurt"],
+      "answer": "unt"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „brânză”?",
+      "options": ["sir", "puter", "jogurt"],
+      "answer": "sir"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Jedem hleb i sir.", "meaning": "Mănânc pâine și brânză." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Mănânc ouă și brânză.”",
+      "words": ["Jedem", "jaja", "i", "sir."],
+      "extraWords": ["jaje"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "džem", "meaning": "gem" },
+        { "word": "med", "meaning": "miere" }
+      ]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["jaja", "ouă"],
+        ["sir", "brânză"],
+        ["puter", "unt"],
+        ["džem", "gem"],
+        ["med", "miere"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Jedem hleb i ___.” (Mănânc pâine și unt.)",
+      "options": ["puter", "med", "jaje"],
+      "answer": "puter"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Za doručak jedem jaja.", "meaning": "La micul dejun mănânc ouă.", "note": "„Za doručak” înseamnă „la micul dejun”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „La micul dejun mănânc ouă.”",
+      "words": ["Za", "doručak", "jedem", "jaja."],
+      "extraWords": ["ručak"]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Za doručak pijem jogurt.”",
+      "words": ["La", "micul", "dejun", "beau", "iaurt."],
+      "extraWords": ["lapte."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Šta jedeš za doručak?", "meaning": "Ce mănânci la micul dejun?", "note": "jedem → jedeš" },
+        { "word": "Šta piješ?", "meaning": "Ce bei?", "note": "pijem → piješ" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Šta piješ ujutru?”",
+      "options": ["Ce bei dimineața?", "Ce mănânci dimineața?", "Ce faci dimineața?"],
+      "answer": "Ce bei dimineața?"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Šta ___ za doručak?” (Ce mănânci la micul dejun?)",
+      "options": ["jedeš", "piješ", "jedem"],
+      "answer": "jedeš"
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Šta jedeš za doručak?” Ce răspunzi?",
+      "options": ["Hleb i džem.", "Dobro jutro.", "U osam sati."],
+      "answer": "Hleb i džem."
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Ujutru jedem hleb i med.” Ce mănâncă persoana?",
+      "options": ["pâine și miere", "pâine și gem", "ouă și brânză"],
+      "answer": "pâine și miere"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Ce bei?”",
+      "words": ["Šta", "piješ?"],
+      "extraWords": ["pijem?"]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["jaje", "ou"],
+        ["puter", "unt"],
+        ["džem", "gem"],
+        ["jogurt", "iaurt"],
+        ["med", "miere"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Za doručak jedem hleb i sir.",
+      "meaning": "La micul dejun mănânc pâine și brânză."
+    }
+  ]
+}

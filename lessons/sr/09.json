@@ -138,6 +138,11 @@
         ["pasoš", "pașaport"],
         ["soba", "cameră"]
       ]
+    },
+    {
+      "type": "speak",
+      "text": "Imam rezervaciju.",
+      "meaning": "Am o rezervare."
     }
   ]
 }

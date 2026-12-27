@@ -1,0 +1,169 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["kuća", "casă"],
+        ["prijatelj", "prieten"],
+        ["zajedno", "împreună"],
+        ["još", "încă"],
+        ["sve", "totul"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Dobro došli!", "meaning": "Bine ați venit!" },
+        { "word": "Bolje vas našli!", "meaning": "Bine v-am găsit!", "note": "Este răspunsul la „Dobro došli!”." },
+        { "word": "gost", "meaning": "oaspete" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Intri în casa unor prieteni și auzi: „Dobro došli!” Ce răspunzi?",
+      "options": ["Bolje vas našli!", "Prijatno!", "Hitno je!"],
+      "answer": "Bolje vas našli!"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Dobro došli!”",
+      "options": ["Bine ați venit!", "Bine v-am găsit!", "Poftă bună!"],
+      "answer": "Bine ați venit!"
+    },
+    {
+      "type": "order",
+      "question": "Răspunde-i gazdei: „Bine v-am găsit!”",
+      "words": ["Bolje", "vas", "našli!"],
+      "extraWords": ["došli!"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Uđi!", "meaning": "Intră!", "note": "Politicos: „Uđite!”." },
+        { "word": "Sedi!", "meaning": "Stai jos!", "note": "Politicos: „Sedite!”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Un prieten bate la ușă. Ce îi spui?",
+      "options": ["Uđi!", "Doviđenja!", "Prijatno!"],
+      "answer": "Uđi!"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Sedi!”",
+      "options": ["Stai jos!", "Intră!", "Bine ați venit!"],
+      "answer": "Stai jos!"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "poklon", "meaning": "cadou" },
+        { "word": "Ovo je za tebe.", "meaning": "Asta este pentru tine.", "note": "„Za mene” înseamnă „pentru mine”, „za tebe” înseamnă „pentru tine”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Asta este pentru tine.”",
+      "words": ["Ovo", "je", "za", "tebe."],
+      "extraWords": ["mene."]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Imam ___ za tebe.” (Am un cadou pentru tine.)",
+      "options": ["poklon", "gost", "račun"],
+      "answer": "poklon"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Poklon je na stolu.”",
+      "words": ["Cadoul", "este", "pe", "masă."],
+      "extraWords": ["sub"]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["gost", "oaspete"],
+        ["poklon", "cadou"],
+        ["uđi", "intră"],
+        ["sedi", "stai jos"],
+        ["za tebe", "pentru tine"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Živeli!", "meaning": "Noroc!", "note": "Se spune când ciocnești paharele." },
+        { "word": "Hoćeš li još?", "meaning": "Mai vrei?" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Toți ridică paharele. Ce spui?",
+      "options": ["Živeli!", "Izvinite.", "Dobro jutro."],
+      "answer": "Živeli!"
+    },
+    {
+      "type": "choice",
+      "question": "Gazda te întreabă: „Hoćeš li još?” Nu mai poți mânca. Ce răspunzi?",
+      "options": ["Dosta, hvala.", "Da, molim.", "Još malo, molim."],
+      "answer": "Dosta, hvala."
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Mai vrei cafea?”",
+      "words": ["Hoćeš", "li", "još", "kafe?"],
+      "extraWords": ["želite"]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Gost je u kuhinji.” Unde este oaspetele?",
+      "options": ["în bucătărie", "în baie", "la ușă"],
+      "answer": "în bucătărie"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Hvala na svemu!", "meaning": "Mulțumesc pentru tot!", "note": "sve → na svemu" },
+        { "word": "Laku noć!", "meaning": "Noapte bună!" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Ia-ți rămas-bun: „Mulțumesc pentru tot!”",
+      "words": ["Hvala", "na", "svemu!"],
+      "extraWords": ["sve!"]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Laku noć!”",
+      "options": ["Noapte bună!", "Bună seara!", "Bună dimineața!"],
+      "answer": "Noapte bună!"
+    },
+    {
+      "type": "choice",
+      "question": "Pleci noaptea târziu de la prieteni. Ce spui?",
+      "options": ["Laku noć!", "Dobro jutro!", "Dobro došli!"],
+      "answer": "Laku noć!"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["laku noć", "noapte bună"],
+        ["živeli", "noroc"],
+        ["dobro došli", "bine ați venit"],
+        ["poklon", "cadou"],
+        ["hvala na svemu", "mulțumesc pentru tot"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Imam poklon za tebe.",
+      "meaning": "Am un cadou pentru tine."
+    }
+  ]
+}

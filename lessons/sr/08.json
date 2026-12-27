@@ -160,6 +160,11 @@
       "question": "Cineva te întreabă: „Koliko je sati?” Ce răspunzi?",
       "options": ["Sada je deset sati.", "Danas je subota.", "Imam sestru."],
       "answer": "Sada je deset sati."
+    },
+    {
+      "type": "speak",
+      "text": "Dobro sam, hvala.",
+      "meaning": "Sunt bine, mulțumesc."
     }
   ]
 }

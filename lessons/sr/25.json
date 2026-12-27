@@ -1,0 +1,157 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["jabuka", "măr"],
+        ["hleb", "pâine"],
+        ["salata", "salată"],
+        ["pijaca", "piață"],
+        ["volim", "îmi place"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "voće", "meaning": "fructe" },
+        { "word": "povrće", "meaning": "legume", "note": "„Voće” și „povrće” sunt la singular în sârbă, chiar dacă înseamnă mai multe." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „povrće”?",
+      "options": ["legume", "fructe", "pâine"],
+      "answer": "legume"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "banana", "meaning": "banană" },
+        { "word": "pomorandža", "meaning": "portocală", "note": "„Dž” se citește ca „g” din „ger”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „portocală”?",
+      "options": ["pomorandža", "banana", "jabuka"],
+      "answer": "pomorandža"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Jedem bananu.", "meaning": "Mănânc o banană.", "note": "banana → bananu, ca jabuka → jabuku" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Mănânc o banană.”",
+      "words": ["Jedem", "bananu."],
+      "extraWords": ["banana."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "paradajz", "meaning": "roșie" },
+        { "word": "krompir", "meaning": "cartof" },
+        { "word": "luk", "meaning": "ceapă" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „krompir”?",
+      "options": ["cartof", "ceapă", "roșie"],
+      "answer": "cartof"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["voće", "fructe"],
+        ["povrće", "legume"],
+        ["paradajz", "roșie"],
+        ["krompir", "cartof"],
+        ["pomorandža", "portocală"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Faci o salată de legume. Ce cumperi?",
+      "options": ["paradajz", "banana", "pomorandža"],
+      "answer": "paradajz"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Volim voće.", "meaning": "Îmi plac fructele." },
+        { "word": "Ne volim luk.", "meaning": "Nu îmi place ceapa." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Îmi plac fructele.”",
+      "words": ["Volim", "voće."],
+      "extraWords": ["povrće."]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ne volim ___.” (Nu îmi place ceapa.)",
+      "options": ["luk", "krompir", "voće"],
+      "answer": "luk"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Volim povrće.”",
+      "words": ["Îmi", "plac", "legumele."],
+      "extraWords": ["fructele."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "sveže", "meaning": "proaspăt" },
+        { "word": "Voće je sveže.", "meaning": "Fructele sunt proaspete.", "note": "„-e” de la final merge cu „voće” și „povrće”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Povrće je sveže.”?",
+      "options": ["Legumele sunt proaspete.", "Fructele sunt proaspete.", "Legumele sunt scumpe."],
+      "answer": "Legumele sunt proaspete."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Fructele sunt proaspete.”",
+      "words": ["Voće", "je", "sveže."],
+      "extraWords": ["skupo."]
+    },
+    {
+      "type": "choice",
+      "question": "La piață vrei roșii, dar nu vezi prețul. Ce întrebi?",
+      "options": ["Koliko košta paradajz?", "Kako se zoveš?", "Kada polazi voz?"],
+      "answer": "Koliko košta paradajz?"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Svaki dan ___ voće.” (În fiecare zi mănânc fructe.)",
+      "options": ["jedem", "pijem", "čitam"],
+      "answer": "jedem"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["banana", "banană"],
+        ["luk", "ceapă"],
+        ["paradajz", "roșie"],
+        ["povrće", "legume"],
+        ["sveže", "proaspăt"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Volim voće i povrće.",
+      "meaning": "Îmi plac fructele și legumele."
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Fructe și legume",
+      "pairs": [
+        ["voće", "fructe"],
+        ["povrće", "legume"],
+        ["paradajz", "roșie"],
+        ["krompir", "cartof"],
+        ["luk", "ceapă"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Jedem ___.” (Mănânc o banană.)",
+      "options": ["bananu", "banana", "jabuku"],
+      "answer": "bananu"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Legumele sunt proaspete.”",
+      "words": ["Povrće", "je", "sveže."],
+      "extraWords": ["slano."]
+    },
+    {
+      "type": "match",
+      "question": "Micul dejun",
+      "pairs": [
+        ["jaja", "ouă"],
+        ["sir", "brânză"],
+        ["puter", "unt"],
+        ["džem", "gem"],
+        ["med", "miere"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Ce mănânci la micul dejun?”",
+      "words": ["Šta", "jedeš", "za", "doručak?"],
+      "extraWords": ["jedem"]
+    },
+    {
+      "type": "match",
+      "question": "Ți-e foame?",
+      "pairs": [
+        ["gladan", "flămând"],
+        ["žedan", "însetat"],
+        ["nisam", "nu sunt"],
+        ["želim", "vreau"],
+        ["želiš", "vrei"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Marko nu a băut nimic toată ziua. Ce spune?",
+      "options": ["Žedan sam.", "Žedna sam.", "Nisam žedan."],
+      "answer": "Žedan sam."
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Želim da pijem vodu.”",
+      "words": ["Vreau", "să", "beau", "apă."],
+      "extraWords": ["vin."]
+    },
+    {
+      "type": "match",
+      "question": "Mâncăruri din Balcani",
+      "pairs": [
+        ["sarma", "sarmale"],
+        ["ćevapi", "cevapcici"],
+        ["ajvar", "zacuscă de ardei"],
+        ["kajmak", "caimac"],
+        ["rakija", "rachiu"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Doresc un burek cu carne.”",
+      "words": ["Želim", "burek", "sa", "mesom."],
+      "extraWords": ["sirom."]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Moje omiljeno ___ je sarma.” (Mâncarea mea preferată sunt sarmalele.)",
+      "options": ["jelo", "piće", "doručak"],
+      "answer": "jelo"
+    },
+    {
+      "type": "match",
+      "question": "Ce gust are?",
+      "pairs": [
+        ["slatko", "dulce"],
+        ["slano", "sărat"],
+        ["kiselo", "acru"],
+        ["ljuto", "iute"],
+        ["ukusno", "gustos"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Supa je previše ___.” (Supa este prea sărată.)",
+      "options": ["slana", "slatka", "slano"],
+      "answer": "slana"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Beau cafea fără zahăr.”",
+      "words": ["Pijem", "kafu", "bez", "šećera."],
+      "extraWords": ["šećerom."]
+    },
+    {
+      "type": "match",
+      "question": "Cât dorești?",
+      "pairs": [
+        ["čaša", "pahar"],
+        ["flaša", "sticlă"],
+        ["litar", "litru"],
+        ["pola", "jumătate"],
+        ["dosta", "destul"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Želim čašu ___.” (Doresc un pahar cu vin.)",
+      "options": ["vina", "vino", "vode"],
+      "answer": "vina"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Un kilogram de mere, vă rog.”",
+      "words": ["Kilogram", "jabuka,", "molim."],
+      "extraWords": ["jabuku,"]
+    },
+    {
+      "type": "match",
+      "question": "Comandă ca localnicii",
+      "pairs": [
+        ["konobar", "chelner"],
+        ["predjelo", "aperitiv"],
+        ["glavno jelo", "fel principal"],
+        ["palačinke", "clătite"],
+        ["sve", "totul"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Vrei să știi ce e bun la restaurant. Ce îl întrebi pe chelner?",
+      "options": ["Šta preporučujete?", "Šta radiš?", "Gde živiš?"],
+      "answer": "Šta preporučujete?"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Pentru mine o supă, vă rog.”",
+      "words": ["Za", "mene", "supu,", "molim."],
+      "extraWords": ["supa,"]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Ne jedem meso. Volim ribu i povrće.” Ce mănâncă persoana?",
+      "options": ["pește și legume", "carne și legume", "pește și carne"],
+      "answer": "pește și legume"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Sve je ukusno, hvala.”",
+      "words": ["Totul", "este", "gustos,", "mulțumesc."],
+      "extraWords": ["dulce,"]
+    },
+    {
+      "type": "speak",
+      "text": "Šta voliš da jedeš?",
+      "meaning": "Ce îți place să mănânci?"
+    }
+  ]
+}

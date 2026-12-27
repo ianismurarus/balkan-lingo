@@ -137,6 +137,11 @@
       "question": "Spune în sârbă: „Hotelul este la dreapta.”",
       "words": ["Hotel", "je", "desno."],
       "extraWords": ["levo."]
+    },
+    {
+      "type": "speak",
+      "text": "Gde je hotel?",
+      "meaning": "Unde este hotelul?"
     }
   ]
 }

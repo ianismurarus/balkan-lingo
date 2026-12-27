@@ -1,0 +1,176 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["čaša", "pahar"],
+        ["flaša", "sticlă"],
+        ["konobar", "chelner"],
+        ["nije", "nu este"],
+        ["supa", "supă"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "viljuška", "meaning": "furculiță" },
+        { "word": "nož", "meaning": "cuțit" },
+        { "word": "kašika", "meaning": "lingură" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „viljuška”?",
+      "options": ["furculiță", "cuțit", "lingură"],
+      "answer": "furculiță"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „cuțit”?",
+      "options": ["nož", "kašika", "viljuška"],
+      "answer": "nož"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Treba mi nož.", "meaning": "Am nevoie de un cuțit." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Am nevoie de o furculiță.”",
+      "words": ["Treba", "mi", "viljuška."],
+      "extraWords": ["nož."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "tanjir", "meaning": "farfurie" },
+        { "word": "šolja", "meaning": "ceașcă" }
+      ]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["viljuška", "furculiță"],
+        ["nož", "cuțit"],
+        ["kašika", "lingură"],
+        ["tanjir", "farfurie"],
+        ["šolja", "ceașcă"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Vrei să mănânci supă. Ce îți trebuie?",
+      "options": ["kašika", "nož", "viljuška"],
+      "answer": "kašika"
+    },
+    {
+      "type": "choice",
+      "question": "Vrei să bei un ceai cald. Ce îți trebuie?",
+      "options": ["šolja", "tanjir", "nož"],
+      "answer": "šolja"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Nemam nož.", "meaning": "Nu am cuțit.", "note": "„Imam” înseamnă „am”, „nemam” înseamnă „nu am”." },
+        { "word": "Nemam viljušku.", "meaning": "Nu am furculiță.", "note": "viljuška → viljušku" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Nu am furculiță.”",
+      "words": ["Nemam", "viljušku."],
+      "extraWords": ["viljuška."]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Izvinite, ___ nož.” (Scuzați-mă, nu am cuțit.)",
+      "options": ["nemam", "nisam", "nije"],
+      "answer": "nemam"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Nemam tanjir.”",
+      "words": ["Nu", "am", "farfurie."],
+      "extraWords": ["cuțit."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "salveta", "meaning": "șervețel" },
+        { "word": "Mogu li da dobijem salvetu?", "meaning": "Pot primi un șervețel?", "note": "Așa ceri politicos ceva la restaurant. salveta → salvetu" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Mogu li da dobijem nož?”",
+      "options": ["Pot primi un cuțit?", "Am nevoie de un cuțit.", "Nu am cuțit."],
+      "answer": "Pot primi un cuțit?"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă politicos: „Pot primi un șervețel?”",
+      "words": ["Mogu", "li", "da", "dobijem", "salvetu?"],
+      "extraWords": ["salveta?"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Mogu li da ___ tanjir?” (Pot primi o farfurie?)",
+      "options": ["dobijem", "jedem", "pijem"],
+      "answer": "dobijem"
+    },
+    {
+      "type": "choice",
+      "question": "Ți-a căzut furculița pe jos. Ce îi spui chelnerului?",
+      "options": ["Treba mi viljuška.", "Treba mi lekar.", "Dosta, hvala."],
+      "answer": "Treba mi viljuška."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "čista", "meaning": "curată" },
+        { "word": "prljava", "meaning": "murdară" },
+        { "word": "Šolja je prljava.", "meaning": "Ceașca este murdară." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Kašika je čista.”?",
+      "options": ["Lingura este curată.", "Lingura este murdară.", "Lingura este mică."],
+      "answer": "Lingura este curată."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Ceașca este murdară.”",
+      "words": ["Šolja", "je", "prljava."],
+      "extraWords": ["čista."]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Čaša je ___.” (Paharul este curat.)",
+      "options": ["čista", "prljava", "velika"],
+      "answer": "čista"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["salveta", "șervețel"],
+        ["čista", "curată"],
+        ["prljava", "murdară"],
+        ["nemam", "nu am"],
+        ["tanjir", "farfurie"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Mogu li da dobijem nož?",
+      "meaning": "Pot primi un cuțit?"
+    }
+  ]
+}

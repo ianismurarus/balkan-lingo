@@ -143,6 +143,11 @@
       "question": "Comandă: „Două cafele, vă rog.”",
       "words": ["Dve", "kafe,", "molim."],
       "extraWords": ["Dva"]
+    },
+    {
+      "type": "speak",
+      "text": "Koliko košta kafa?",
+      "meaning": "Cât costă cafeaua?"
     }
   ]
 }

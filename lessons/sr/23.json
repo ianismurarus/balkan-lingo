@@ -1,0 +1,159 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["brat", "frate"],
+        ["sestra", "soră"],
+        ["volim", "îmi place"],
+        ["radim", "lucrez"],
+        ["čitam", "citesc"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "prijatelj", "meaning": "prieten" },
+        { "word": "prijateljica", "meaning": "prietenă" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Prezint-o: „Aceasta este prietena mea.”",
+      "words": ["Ovo", "je", "moja", "prijateljica."],
+      "extraWords": ["moj"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "on", "meaning": "el" },
+        { "word": "ona", "meaning": "ea" },
+        { "word": "Ko je to?", "meaning": "Cine este acesta?", "note": "„Ko” înseamnă „cine”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Ko je ona?”",
+      "options": ["Cine este ea?", "Cine este el?", "Unde este ea?"],
+      "answer": "Cine este ea?"
+    },
+    {
+      "type": "choice",
+      "question": "Cum întrebi „Cine este el?”",
+      "options": ["Ko je on?", "Ko je ona?", "Gde je on?"],
+      "answer": "Ko je on?"
+    },
+    {
+      "type": "learn",
+      "question": "La „el” și „ea”, „-m” dispare",
+      "words": [
+        { "word": "On pije kafu.", "meaning": "El bea cafea.", "note": "pijem → pije" },
+        { "word": "Ona čita.", "meaning": "Ea citește.", "note": "čitam → čita" },
+        { "word": "Ona radi.", "meaning": "Ea lucrează.", "note": "radim → radi" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „On ___ kafu.” (El bea cafea.)",
+      "options": ["pije", "pijem", "radi"],
+      "answer": "pije"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Ea citește o carte.”",
+      "words": ["Ona", "čita", "knjigu."],
+      "extraWords": ["čitam"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Gde živiš?", "meaning": "Unde locuiești?" },
+        { "word": "Živim u Beogradu.", "meaning": "Locuiesc în Belgrad.", "note": "Beograd → u Beogradu" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Gde živiš?” Ce răspunzi?",
+      "options": ["Živim u Beogradu.", "Idem na posao.", "Zovem se Ana."],
+      "answer": "Živim u Beogradu."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Locuiesc în Belgrad.”",
+      "words": ["Živim", "u", "Beogradu."],
+      "extraWords": ["Beograd."]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["on", "el"],
+        ["ona", "ea"],
+        ["ko", "cine"],
+        ["živim", "locuiesc"],
+        ["prijatelj", "prieten"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Moj prijatelj živi u Beogradu.", "meaning": "Prietenul meu locuiește în Belgrad.", "note": "živim → živi" },
+        { "word": "Moja sestra voli muziku.", "meaning": "Surorii mele îi place muzica.", "note": "volim → voli" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Moj brat ___ u Beogradu.” (Fratele meu locuiește în Belgrad.)",
+      "options": ["živi", "živim", "voli"],
+      "answer": "živi"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moja sestra voli muziku.”",
+      "words": ["Surorii", "mele", "îi", "place", "muzica."],
+      "extraWords": ["fotbalul."]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Ona radi u Beogradu.”?",
+      "options": ["Ea lucrează în Belgrad.", "Ea locuiește în Belgrad.", "El lucrează în Belgrad."],
+      "answer": "Ea lucrează în Belgrad."
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Moj brat voli fudbal.” Cui îi place fotbalul?",
+      "options": ["fratelui", "surorii", "prietenului"],
+      "answer": "fratelui"
+    },
+    {
+      "type": "order",
+      "question": "Vorbește despre o prietenă: „Prietena mea citește o carte.”",
+      "words": ["Moja", "prijateljica", "čita", "knjigu."],
+      "extraWords": ["Moj"]
+    },
+    {
+      "type": "choice",
+      "question": "Vezi pe cineva într-o fotografie. Cum întrebi cine este?",
+      "options": ["Ko je to?", "Gde živiš?", "Šta radiš?"],
+      "answer": "Ko je to?"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["prijateljica", "prietenă"],
+        ["živi", "locuiește"],
+        ["voli", "îi place"],
+        ["čita", "citește"],
+        ["radi", "lucrează"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Gde živiš?",
+      "meaning": "Unde locuiești?"
+    }
+  ]
+}

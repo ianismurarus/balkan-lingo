@@ -1,0 +1,153 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["ujutru", "dimineața"],
+        ["ustajem", "mă scol"],
+        ["grad", "oraș"],
+        ["kuća", "casă"],
+        ["autobus", "autobuz"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "idem", "meaning": "merg" },
+        { "word": "Kuda ideš?", "meaning": "Unde mergi?", "note": "„Kuda” întreabă încotro mergi, iar „gde” unde se află ceva. În vorbire vei auzi și „Gde ideš?”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Kuda ideš?”",
+      "options": ["Unde mergi?", "Ce faci?", "Cum te numești?"],
+      "answer": "Unde mergi?"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "posao", "meaning": "serviciu" },
+        { "word": "škola", "meaning": "școală" },
+        { "word": "fakultet", "meaning": "facultate" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „școală”?",
+      "options": ["škola", "posao", "fakultet"],
+      "answer": "škola"
+    },
+    {
+      "type": "learn",
+      "question": "Unele locuri cer „na”, altele „u”",
+      "words": [
+        { "word": "Idem na posao.", "meaning": "Merg la serviciu." },
+        { "word": "Idem na fakultet.", "meaning": "Merg la facultate." },
+        { "word": "Idem u školu.", "meaning": "Merg la școală.", "note": "škola → školu" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Merg la serviciu.”",
+      "words": ["Idem", "na", "posao."],
+      "extraWords": ["u"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Idem ___ školu.” (Merg la școală.)",
+      "options": ["u", "na", "iz"],
+      "answer": "u"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Idem na fakultet.”?",
+      "options": ["Merg la facultate.", "Merg la serviciu.", "Merg la școală."],
+      "answer": "Merg la facultate."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Idem kući.", "meaning": "Merg acasă.", "note": "„Kući” spui când mergi spre casă, „kod kuće” când ești deja acolo." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „Merg acasă”?",
+      "options": ["Idem kući", "Ja sam kod kuće", "Idem na posao"],
+      "answer": "Idem kući"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["idem", "merg"],
+        ["posao", "serviciu"],
+        ["škola", "școală"],
+        ["fakultet", "facultate"],
+        ["kući", "acasă"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "svaki dan", "meaning": "în fiecare zi" },
+        { "word": "Svaki dan idem u školu.", "meaning": "În fiecare zi merg la școală." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „În fiecare zi merg la serviciu.”",
+      "words": ["Svaki", "dan", "idem", "na", "posao."],
+      "extraWords": ["u"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "pešice", "meaning": "pe jos" },
+        { "word": "autobusom", "meaning": "cu autobuzul", "note": "autobus → autobusom, ca la „karticom”" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Merg la facultate cu autobuzul.”",
+      "words": ["Idem", "na", "fakultet", "autobusom."],
+      "extraWords": ["autobus."]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Idem na posao ___.” (Merg la serviciu pe jos.)",
+      "options": ["pešice", "autobusom", "kući"],
+      "answer": "pešice"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Svaki dan idem na fakultet.”",
+      "words": ["În", "fiecare", "zi", "merg", "la", "facultate."],
+      "extraWords": ["școală."]
+    },
+    {
+      "type": "choice",
+      "question": "Mergi spre casă. Cineva te întreabă: „Kuda ideš?” Ce răspunzi?",
+      "options": ["Idem kući.", "Idem u školu.", "Ja sam kod kuće."],
+      "answer": "Idem kući."
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["kuda", "încotro"],
+        ["svaki dan", "în fiecare zi"],
+        ["pešice", "pe jos"],
+        ["autobusom", "cu autobuzul"],
+        ["posao", "serviciu"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Idem na posao.",
+      "meaning": "Merg la serviciu."
+    }
+  ]
+}

@@ -144,6 +144,11 @@
       "question": "Spune în sârbă: „Acum este ora șase.”",
       "words": ["Sada", "je", "šest", "sati."],
       "extraWords": ["sedam"]
+    },
+    {
+      "type": "speak",
+      "text": "Danas je petak.",
+      "meaning": "Azi este vineri."
     }
   ]
 }

@@ -1,0 +1,152 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["jedem", "mănânc"],
+        ["pijem", "beau"],
+        ["jedeš", "mănânci"],
+        ["piješ", "bei"],
+        ["sir", "brânză"]
+      ]
+    },
+    {
+      "type": "learn",
+      "question": "În sârbă contează cine vorbește",
+      "words": [
+        { "word": "Gladan sam.", "meaning": "Mi-e foame.", "note": "Așa spune un bărbat." },
+        { "word": "Gladna sam.", "meaning": "Mi-e foame.", "note": "Așa spune o femeie." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ana vrea să mănânce. Ce spune?",
+      "options": ["Gladna sam.", "Gladan sam.", "Dobro sam."],
+      "answer": "Gladna sam."
+    },
+    {
+      "type": "choice",
+      "question": "Marko vrea să mănânce. Ce spune?",
+      "options": ["Gladan sam.", "Gladna sam.", "Dobro sam."],
+      "answer": "Gladan sam."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Žedan sam.", "meaning": "Mi-e sete.", "note": "Așa spune un bărbat." },
+        { "word": "Žedna sam.", "meaning": "Mi-e sete.", "note": "Așa spune o femeie." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Žedna sam.”?",
+      "options": ["Mi-e sete.", "Mi-e foame.", "Sunt bine."],
+      "answer": "Mi-e sete."
+    },
+    {
+      "type": "order",
+      "question": "Ești Marko. Spune în sârbă: „Mi-e sete.”",
+      "words": ["Žedan", "sam."],
+      "extraWords": ["Žedna"]
+    },
+    {
+      "type": "order",
+      "question": "Ești Ana. Spune în sârbă: „Mi-e foame.”",
+      "words": ["Gladna", "sam."],
+      "extraWords": ["Gladan"]
+    },
+    {
+      "type": "choice",
+      "question": "Ți-e sete. Ce ceri?",
+      "options": ["Vodu, molim.", "Hleb, molim.", "Ključ, molim."],
+      "answer": "Vodu, molim."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Jesi li gladan?", "meaning": "Ți-e foame?", "note": "Pe o femeie o întrebi „Jesi li gladna?”." },
+        { "word": "Nisam gladan.", "meaning": "Nu mi-e foame.", "note": "„Nisam” înseamnă „nu sunt”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Jesi li žedan?”",
+      "options": ["Ți-e sete?", "Ți-e foame?", "Ce bei?"],
+      "answer": "Ți-e sete?"
+    },
+    {
+      "type": "order",
+      "question": "Întreab-o pe Ana: „Ți-e foame?”",
+      "words": ["Jesi", "li", "gladna?"],
+      "extraWords": ["gladan?"]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Nisam gladna.”",
+      "words": ["Nu", "mi-e", "foame."],
+      "extraWords": ["sete."]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „___ žedan.” (Nu mi-e sete.)",
+      "options": ["Nisam", "Jesi", "Imam"],
+      "answer": "Nisam"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Šta želiš da jedeš?", "meaning": "Ce vrei să mănânci?", "note": "želim → želiš. „Da jedeš” înseamnă „să mănânci”." },
+        { "word": "Želim da jedem.", "meaning": "Vreau să mănânc." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Ce vrei să bei?”",
+      "words": ["Šta", "želiš", "da", "piješ?"],
+      "extraWords": ["pijem?"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Želim ___ jedem.” (Vreau să mănânc.)",
+      "options": ["da", "li", "za"],
+      "answer": "da"
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Šta želiš da piješ?” Ce răspunzi?",
+      "options": ["Čaj, molim.", "Jabuku, molim.", "Hleb, molim."],
+      "answer": "Čaj, molim."
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Nisam žedan, gladan sam.” Ce vrea persoana?",
+      "options": ["să mănânce", "să bea", "să doarmă"],
+      "answer": "să mănânce"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Želim da jedem ribu.”",
+      "words": ["Vreau", "să", "mănânc", "pește."],
+      "extraWords": ["carne."]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["gladan", "flămând"],
+        ["žedan", "însetat"],
+        ["želim", "vreau"],
+        ["želiš", "vrei"],
+        ["nisam", "nu sunt"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Šta želiš da jedeš?",
+      "meaning": "Ce vrei să mănânci?"
+    }
+  ]
+}

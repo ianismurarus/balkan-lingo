@@ -1,0 +1,177 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["jelo", "fel de mâncare"],
+        ["piće", "băutură"],
+        ["supa", "supă"],
+        ["kafa", "cafea"],
+        ["jogurt", "iaurt"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ukusno je!", "meaning": "Este gustos!" },
+        { "word": "Ovo jelo je ukusno.", "meaning": "Mâncarea asta este gustoasă." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Ukusno je!”",
+      "options": ["Este gustos!", "Este urgent!", "Este scump!"],
+      "answer": "Este gustos!"
+    },
+    {
+      "type": "choice",
+      "question": "Gazda te întreabă dacă îți place mâncarea. Ce spui?",
+      "options": ["Ukusno je!", "Hitno je!", "Drago mi je!"],
+      "answer": "Ukusno je!"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "slatko", "meaning": "dulce" },
+        { "word": "slano", "meaning": "sărat" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „slatko”?",
+      "options": ["dulce", "sărat", "gustos"],
+      "answer": "dulce"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "kiselo", "meaning": "acru" },
+        { "word": "ljuto", "meaning": "iute" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „acru”?",
+      "options": ["kiselo", "ljuto", "slatko"],
+      "answer": "kiselo"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["slatko", "dulce"],
+        ["slano", "sărat"],
+        ["kiselo", "acru"],
+        ["ljuto", "iute"],
+        ["ukusno", "gustos"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ai mușcat dintr-un ardei iute. Ce spui?",
+      "options": ["Ljuto je!", "Slatko je!", "Hladno je!"],
+      "answer": "Ljuto je!"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Supa je slana.", "meaning": "Supa este sărată.", "note": "La cuvintele feminine, „-o” devine „-a”: slano → slana." },
+        { "word": "Jabuka je slatka.", "meaning": "Mărul este dulce.", "note": "slatko → slatka" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Jabuka je ___.” (Mărul este dulce.)",
+      "options": ["slatka", "slatko", "slana"],
+      "answer": "slatka"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Supa este sărată.”",
+      "words": ["Supa", "je", "slana."],
+      "extraWords": ["slano."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "šećer", "meaning": "zahăr" },
+        { "word": "so", "meaning": "sare" },
+        { "word": "biber", "meaning": "piper" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „so”?",
+      "options": ["sare", "zahăr", "piper"],
+      "answer": "sare"
+    },
+    {
+      "type": "choice",
+      "question": "Supa nu are deloc sare. Ce ceri?",
+      "options": ["So, molim.", "Biber, molim.", "Šećer, molim."],
+      "answer": "So, molim."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "sa šećerom", "meaning": "cu zahăr" },
+        { "word": "bez šećera", "meaning": "fără zahăr", "note": "„Bez” înseamnă „fără”: šećer → bez šećera." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Doresc o cafea fără zahăr.”",
+      "words": ["Želim", "kafu", "bez", "šećera."],
+      "extraWords": ["šećerom."]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Pijem čaj sa šećerom.”",
+      "words": ["Beau", "ceai", "cu", "zahăr."],
+      "extraWords": ["fără"]
+    },
+    {
+      "type": "choice",
+      "question": "La cafenea auzi: „Kafu bez šećera, molim.” Cum vrea persoana cafeaua?",
+      "options": ["fără zahăr", "cu zahăr", "fără lapte"],
+      "answer": "fără zahăr"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "malo", "meaning": "puțin" },
+        { "word": "previše", "meaning": "prea" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Supa je previše slana.”?",
+      "options": ["Supa este prea sărată.", "Supa este puțin sărată.", "Supa este gustoasă."],
+      "answer": "Supa este prea sărată."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Este puțin iute.”",
+      "words": ["Malo", "je", "ljuto."],
+      "extraWords": ["previše"]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["malo", "puțin"],
+        ["previše", "prea"],
+        ["biber", "piper"],
+        ["bez", "fără"],
+        ["šećer", "zahăr"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Želim kafu bez šećera.",
+      "meaning": "Doresc o cafea fără zahăr."
+    }
+  ]
+}

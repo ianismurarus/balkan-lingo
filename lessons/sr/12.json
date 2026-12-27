@@ -155,6 +155,11 @@
       "question": "Comandă: „Doresc carne și vin, vă rog.”",
       "words": ["Želim", "meso", "i", "vino,", "molim."],
       "extraWords": ["vodu,"]
+    },
+    {
+      "type": "speak",
+      "text": "Jelovnik, molim.",
+      "meaning": "Meniul, vă rog."
     }
   ]
 }

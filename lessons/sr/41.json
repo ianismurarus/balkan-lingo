@@ -1,0 +1,156 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["danas", "azi"],
+        ["sutra", "mâine"],
+        ["posao", "serviciu"],
+        ["škola", "școală"],
+        ["hladno", "frig"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "juče", "meaning": "ieri" },
+        { "word": "Juče je bio petak.", "meaning": "Ieri a fost vineri." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „juče”?",
+      "options": ["ieri", "azi", "mâine"],
+      "answer": "ieri"
+    },
+    {
+      "type": "learn",
+      "question": "Bărbat sau femeie?",
+      "words": [
+        { "word": "Marko je bio kod kuće.", "meaning": "Marko a fost acasă.", "note": "Despre un bărbat spui „bio”." },
+        { "word": "Ana je bila kod kuće.", "meaning": "Ana a fost acasă.", "note": "Despre o femeie spui „bila”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ana je ___ u Beogradu.” (Ana a fost la Belgrad.)",
+      "options": ["bila", "bio", "živi"],
+      "answer": "bila"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Marko a fost la Belgrad.”",
+      "words": ["Marko", "je", "bio", "u", "Beogradu."],
+      "extraWords": ["bila"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Bio sam na poslu.", "meaning": "Am fost la serviciu.", "note": "Așa spune un bărbat. Mergi „na posao”, dar ești „na poslu”." },
+        { "word": "Bila sam u školi.", "meaning": "Am fost la școală.", "note": "Așa spune o femeie. Mergi „u školu”, dar ești „u školi”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Marko a lucrat ieri. Ce spune?",
+      "options": ["Bio sam na poslu.", "Bila sam na poslu.", "Idem na posao."],
+      "answer": "Bio sam na poslu."
+    },
+    {
+      "type": "order",
+      "question": "Ești Ana. Spune în sârbă: „Am fost la școală.”",
+      "words": ["Bila", "sam", "u", "školi."],
+      "extraWords": ["bio"]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Bio sam kod kuće.”?",
+      "options": ["Am fost acasă.", "Eu sunt acasă.", "Merg acasă."],
+      "answer": "Am fost acasă."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Gde si bio juče?", "meaning": "Unde ai fost ieri?", "note": "Pe o femeie o întrebi „Gde si bila juče?”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă-l pe Marko: „Unde ai fost?”",
+      "words": ["Gde", "si", "bio?"],
+      "extraWords": ["bila?"]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva o întreabă pe Ana: „Gde si bila juče?” Ce răspunde?",
+      "options": ["Bila sam u Beogradu.", "Bio sam u Beogradu.", "Idem u Beograd."],
+      "answer": "Bila sam u Beogradu."
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Juče je bio ___.” (Ieri a fost marți.)",
+      "options": ["utorak", "petak", "danas"],
+      "answer": "utorak"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Nisam bio na poslu.", "meaning": "Nu am fost la serviciu.", "note": "O femeie spune „Nisam bila”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Ești Marko. Spune în sârbă: „Nu am fost la serviciu.”",
+      "words": ["Nisam", "bio", "na", "poslu."],
+      "extraWords": ["posao."]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Ana nije bila u školi.”",
+      "words": ["Ana", "nu", "a", "fost", "la", "școală."],
+      "extraWords": ["serviciu."]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Juče sam bila kod kuće.” Cine vorbește?",
+      "options": ["o femeie", "un bărbat", "un copil"],
+      "answer": "o femeie"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Juče je bilo hladno.", "meaning": "Ieri a fost frig.", "note": "Despre vreme spui „bilo”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Juče je ___ toplo.” (Ieri a fost cald.)",
+      "options": ["bilo", "bila", "bio"],
+      "answer": "bilo"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Juče je bilo sunčano.”?",
+      "options": ["Ieri a fost însorit.", "Azi este însorit.", "Ieri a fost frig."],
+      "answer": "Ieri a fost însorit."
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["juče", "ieri"],
+        ["bio", "a fost (el)"],
+        ["bila", "a fost (ea)"],
+        ["na poslu", "la serviciu"],
+        ["u školi", "la școală"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Juče je bilo hladno.",
+      "meaning": "Ieri a fost frig."
+    }
+  ]
+}

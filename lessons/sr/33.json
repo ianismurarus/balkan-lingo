@@ -1,0 +1,182 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["ključ", "cheie"],
+        ["knjiga", "carte"],
+        ["pasoš", "pașaport"],
+        ["karta", "bilet"],
+        ["kesa", "pungă"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Šta je ovo?", "meaning": "Ce este asta?" },
+        { "word": "Ovo je telefon.", "meaning": "Acesta este un telefon." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Šta je ovo?”",
+      "options": ["Ce este asta?", "Cine este el?", "Cum este vremea?"],
+      "answer": "Ce este asta?"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Ce este asta?”",
+      "words": ["Šta", "je", "ovo?"],
+      "extraWords": ["ko"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "torba", "meaning": "geantă" },
+        { "word": "novčanik", "meaning": "portofel" },
+        { "word": "ključevi", "meaning": "chei", "note": "ključ → ključevi" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „novčanik”?",
+      "options": ["portofel", "geantă", "chei"],
+      "answer": "portofel"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Aceasta este o geantă.”",
+      "words": ["Ovo", "je", "torba."],
+      "extraWords": ["šta"]
+    },
+    {
+      "type": "choice",
+      "question": "Arăți portofelul tău. Ce spui?",
+      "options": ["Ovo je novčanik.", "Ovo je torba.", "Ovo je telefon."],
+      "answer": "Ovo je novčanik."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Šta je to?", "meaning": "Ce este aceea?", "note": "„Ovo” este aproape de tine, „to” este mai departe." },
+        { "word": "To je moja torba.", "meaning": "Aceea este geanta mea." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „To je moj telefon.”?",
+      "options": ["Acela este telefonul meu.", "Acesta este telefonul meu.", "Acela este portofelul meu."],
+      "answer": "Acela este telefonul meu."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ovo nije moj telefon.", "meaning": "Acesta nu este telefonul meu.", "note": "„Nije” înseamnă „nu este”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Aceasta nu este geanta mea.”",
+      "words": ["Ovo", "nije", "moja", "torba."],
+      "extraWords": ["moj"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ovo ___ moj ključ.” (Aceasta nu este cheia mea.)",
+      "options": ["nije", "je", "nisam"],
+      "answer": "nije"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Da li je ovo tvoj telefon?", "meaning": "Acesta este telefonul tău?", "note": "„Da li” pus la început face o întrebare." },
+        { "word": "Da li je ovo tvoja torba?", "meaning": "Aceasta este geanta ta?", "note": "moj → tvoj, moja → tvoja" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Aceasta este geanta ta?”",
+      "words": ["Da", "li", "je", "ovo", "tvoja", "torba?"],
+      "extraWords": ["tvoj"]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Da li je to tvoj ključ?”",
+      "words": ["Aceea", "este", "cheia", "ta?"],
+      "extraWords": ["mea"]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Da li je ovo tvoj novčanik?” Nu este al tău. Ce răspunzi?",
+      "options": ["Ne, to nije moj novčanik.", "Da, to je moj novčanik.", "Ne, ovo nije moja torba."],
+      "answer": "Ne, to nije moj novčanik."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "sat", "meaning": "ceas", "note": "„Sat” înseamnă și „oră”." },
+        { "word": "naočare", "meaning": "ochelari" },
+        { "word": "slušalice", "meaning": "căști" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „naočare”?",
+      "options": ["ochelari", "căști", "ceas"],
+      "answer": "ochelari"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["sat", "ceas"],
+        ["naočare", "ochelari"],
+        ["slušalice", "căști"],
+        ["torba", "geantă"],
+        ["novčanik", "portofel"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ovo su moje naočare.", "meaning": "Aceștia sunt ochelarii mei.", "note": "„Su” înseamnă „sunt”, când vorbești despre mai multe lucruri." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ovo ___ moje slušalice.” (Acestea sunt căștile mele.)",
+      "options": ["su", "je", "sam"],
+      "answer": "su"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Aceștia sunt ochelarii mei.”",
+      "words": ["Ovo", "su", "moje", "naočare."],
+      "extraWords": ["je"]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Gde su ključevi?” Ce caută persoana?",
+      "options": ["cheile", "ochelarii", "căștile"],
+      "answer": "cheile"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["telefon", "telefon"],
+        ["ključevi", "chei"],
+        ["nije", "nu este"],
+        ["su", "sunt"],
+        ["tvoj", "al tău"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Da li je ovo tvoja torba?",
+      "meaning": "Aceasta este geanta ta?"
+    }
+  ]
+}

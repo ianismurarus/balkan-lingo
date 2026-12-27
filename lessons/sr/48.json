@@ -1,0 +1,178 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Unde ai fost ieri?",
+      "pairs": [
+        ["juče", "ieri"],
+        ["bio", "a fost (el)"],
+        ["bila", "a fost (ea)"],
+        ["na poslu", "la serviciu"],
+        ["u školi", "la școală"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Ești Ana. Spune în sârbă: „Am fost la serviciu.”",
+      "words": ["Bila", "sam", "na", "poslu."],
+      "extraWords": ["bio"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Juče je ___ hladno.” (Ieri a fost frig.)",
+      "options": ["bilo", "bila", "bio"],
+      "answer": "bilo"
+    },
+    {
+      "type": "match",
+      "question": "Ce ai făcut?",
+      "pairs": [
+        ["gledao", "s-a uitat (el)"],
+        ["igrao", "a jucat (el)"],
+        ["slušala", "a ascultat (ea)"],
+        ["čitala", "a citit (ea)"],
+        ["jeo", "a mâncat (el)"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Marko a băut cafea.”",
+      "words": ["Marko", "je", "pio", "kafu."],
+      "extraWords": ["pila"]
+    },
+    {
+      "type": "choice",
+      "question": "Vrei să știi ce a făcut Marko ieri. Ce îl întrebi?",
+      "options": ["Šta si radio juče?", "Šta si radila juče?", "Šta ćeš da radiš sutra?"],
+      "answer": "Šta si radio juče?"
+    },
+    {
+      "type": "match",
+      "question": "Cum a fost călătoria?",
+      "pairs": [
+        ["more", "marea"],
+        ["planina", "munte"],
+        ["vozom", "cu trenul"],
+        ["autobusom", "cu autobuzul"],
+        ["prošle godine", "anul trecut"]
+      ]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Prošle godine sam bila na moru.”",
+      "words": ["Anul", "trecut", "am", "fost", "la", "mare."],
+      "extraWords": ["viitor"]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Ana a mers la Belgrad.”",
+      "words": ["Ana", "je", "išla", "u", "Beograd."],
+      "extraWords": ["Beogradu."]
+    },
+    {
+      "type": "match",
+      "question": "Planuri pentru mâine",
+      "pairs": [
+        ["ću", "o să (eu)"],
+        ["neću", "nu o să (eu)"],
+        ["možda", "poate"],
+        ["prekosutra", "poimâine"],
+        ["sledeće godine", "anul viitor"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Mâine o să lucrez.”",
+      "words": ["Sutra", "ću", "da", "radim."],
+      "extraWords": ["sam"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Šta ___ da radiš?” (Ce o să faci?)",
+      "options": ["ćeš", "ću", "će"],
+      "answer": "ćeš"
+    },
+    {
+      "type": "match",
+      "question": "Ieșim undeva?",
+      "pairs": [
+        ["bioskop", "cinematograf"],
+        ["pozorište", "teatru"],
+        ["zajedno", "împreună"],
+        ["važi", "s-a făcut"],
+        ["vidimo se", "ne vedem"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Vrei să mergem la concert?”",
+      "words": ["Hoćeš", "li", "da", "idemo", "na", "koncert?"],
+      "extraWords": ["ideš"]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Vidimo se sutra ispred bioskopa.” Unde vă vedeți?",
+      "options": ["în fața cinematografului", "în fața teatrului", "în cinematograf"],
+      "answer": "în fața cinematografului"
+    },
+    {
+      "type": "match",
+      "question": "În vizită",
+      "pairs": [
+        ["gost", "oaspete"],
+        ["poklon", "cadou"],
+        ["uđi", "intră"],
+        ["sedi", "stai jos"],
+        ["živeli", "noroc"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ajungi la prieteni și auzi: „Dobro došli!” Ce răspunzi?",
+      "options": ["Bolje vas našli!", "Laku noć!", "Živeli!"],
+      "answer": "Bolje vas našli!"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ovo je za ___.” (Asta este pentru tine.)",
+      "options": ["tebe", "mene", "sve"],
+      "answer": "tebe"
+    },
+    {
+      "type": "match",
+      "question": "Sărbători",
+      "pairs": [
+        ["rođendan", "zi de naștere"],
+        ["torta", "tort"],
+        ["praznik", "sărbătoare"],
+        ["slava", "sărbătoarea familiei"],
+        ["čestitam", "felicitări"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Este ziua fratelui tău. Ce îi spui?",
+      "options": ["Srećan rođendan!", "Srećan Božić!", "Srećna slava!"],
+      "answer": "Srećan rođendan!"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Am treizeci de ani.”",
+      "words": ["Imam", "trideset", "godina."],
+      "extraWords": ["ima"]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Danas slavimo zajedno.”",
+      "words": ["Azi", "sărbătorim", "împreună."],
+      "extraWords": ["ieri"]
+    },
+    {
+      "type": "speak",
+      "text": "Hvala na svemu, vidimo se sutra!",
+      "meaning": "Mulțumesc pentru tot, ne vedem mâine!"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["torba", "geantă"],
+        ["telefon", "telefon"],
+        ["šolja", "ceașcă"],
+        ["kišobran", "umbrelă"],
+        ["sneg", "zăpadă"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "crven", "meaning": "roșu" },
+        { "word": "plav", "meaning": "albastru" },
+        { "word": "zelen", "meaning": "verde" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „plav”?",
+      "options": ["albastru", "roșu", "verde"],
+      "answer": "albastru"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „verde”?",
+      "options": ["zelen", "crven", "plav"],
+      "answer": "zelen"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Telefon je crven.", "meaning": "Telefonul este roșu." },
+        { "word": "Torba je crvena.", "meaning": "Geanta este roșie.", "note": "„Torba” este feminin: crven → crvena." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Jabuka je ___.” (Mărul este roșu.)",
+      "options": ["crvena", "crven", "zelen"],
+      "answer": "crvena"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Telefonul este albastru.”",
+      "words": ["Telefon", "je", "plav."],
+      "extraWords": ["zelen."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "crn", "meaning": "negru" },
+        { "word": "beo", "meaning": "alb" },
+        { "word": "žut", "meaning": "galben" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „žut”?",
+      "options": ["galben", "negru", "alb"],
+      "answer": "galben"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["crven", "roșu"],
+        ["plav", "albastru"],
+        ["zelen", "verde"],
+        ["crn", "negru"],
+        ["beo", "alb"]
+      ]
+    },
+    {
+      "type": "learn",
+      "question": "Culorile la feminin se termină în „-a”",
+      "words": [
+        { "word": "crna torba", "meaning": "o geantă neagră" },
+        { "word": "bela šolja", "meaning": "o ceașcă albă", "note": "beo → bela" },
+        { "word": "žuta banana", "meaning": "o banană galbenă" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Geanta mea este neagră.”",
+      "words": ["Moja", "torba", "je", "crna."],
+      "extraWords": ["crn."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "zelena jabuka", "meaning": "un măr verde" },
+        { "word": "plava torba", "meaning": "o geantă albastră" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „zelena jabuka”?",
+      "options": ["un măr verde", "o banană galbenă", "o ceașcă albă"],
+      "answer": "un măr verde"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „o geantă albastră”?",
+      "options": ["plava torba", "crna torba", "bela šolja"],
+      "answer": "plava torba"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "boja", "meaning": "culoare" },
+        { "word": "Koje je boje torba?", "meaning": "Ce culoare are geanta?", "note": "Învață întrebarea întreagă, ca pe o formulă." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Ce culoare are geanta?”",
+      "words": ["Koje", "je", "boje", "torba?"],
+      "extraWords": ["boja"]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Koje je boje sneg?” Ce răspunzi?",
+      "options": ["Beo.", "Crn.", "Zelen."],
+      "answer": "Beo."
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Sneg je ___.” (Zăpada este albă.)",
+      "options": ["beo", "bela", "žut"],
+      "answer": "beo"
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Moj kišobran je crn.” Ce umbrelă are persoana?",
+      "options": ["una neagră", "una albă", "una roșie"],
+      "answer": "una neagră"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moj kišobran je žut.”",
+      "words": ["Umbrela", "mea", "este", "galbenă."],
+      "extraWords": ["albastră."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Koja je tvoja omiljena boja?", "meaning": "Care este culoarea ta preferată?", "note": "„Koja” înseamnă aici „care”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Koja je tvoja omiljena boja?” Ce răspunzi?",
+      "options": ["Plava.", "Kafa.", "Petak."],
+      "answer": "Plava."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Culoarea mea preferată este verde.”",
+      "words": ["Moja", "omiljena", "boja", "je", "zelena."],
+      "extraWords": ["zelen."]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["crna", "neagră"],
+        ["bela", "albă"],
+        ["žuta", "galbenă"],
+        ["boja", "culoare"],
+        ["koja", "care"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Moja omiljena boja je plava.",
+      "meaning": "Culoarea mea preferată este albastru."
+    }
+  ]
+}

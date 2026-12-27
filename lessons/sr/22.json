@@ -1,0 +1,163 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["danas", "azi"],
+        ["sutra", "mâine"],
+        ["ujutru", "dimineața"],
+        ["treba mi", "am nevoie de"],
+        ["vikend", "weekend"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Kakvo je vreme?", "meaning": "Cum este vremea?", "note": "„Vreme” înseamnă la fel ca în română." },
+        { "word": "Toplo je.", "meaning": "Este cald." },
+        { "word": "Hladno je.", "meaning": "Este frig." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Hladno je.”?",
+      "options": ["Este frig.", "Este cald.", "Este urgent!"],
+      "answer": "Este frig."
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cum este vremea?”",
+      "words": ["Kakvo", "je", "vreme?"],
+      "extraWords": ["Koliko"]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Azi este cald.”",
+      "words": ["Danas", "je", "toplo."],
+      "extraWords": ["hladno."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Sunčano je.", "meaning": "Este însorit." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Afară e soare. Ce spui?",
+      "options": ["Sunčano je.", "Hladno je.", "Kakvo je vreme?"],
+      "answer": "Sunčano je."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "kiša", "meaning": "ploaie" },
+        { "word": "sneg", "meaning": "zăpadă" }
+      ]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["toplo", "cald"],
+        ["hladno", "frig"],
+        ["sunčano", "însorit"],
+        ["kiša", "ploaie"],
+        ["sneg", "zăpadă"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Pada kiša.", "meaning": "Plouă.", "note": "„Pada” înseamnă „cade”: cade ploaia." },
+        { "word": "Pada sneg.", "meaning": "Ninge." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Pada sneg.”?",
+      "options": ["Ninge.", "Plouă.", "Este frig."],
+      "answer": "Ninge."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Azi plouă.”",
+      "words": ["Danas", "pada", "kiša."],
+      "extraWords": ["sneg."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "kišobran", "meaning": "umbrelă", "note": "Vine de la „kiša”, ploaie." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Plouă și nu vrei să te uzi. Ce spui?",
+      "options": ["Treba mi kišobran.", "Treba mi lekar.", "Pada sneg."],
+      "answer": "Treba mi kišobran."
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Treba mi kišobran.”",
+      "words": ["Am", "nevoie", "de", "o", "umbrelă."],
+      "extraWords": ["cheie."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "zimi", "meaning": "iarna" },
+        { "word": "leti", "meaning": "vara" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Zimi je hladno.”?",
+      "options": ["Iarna este frig.", "Vara este cald.", "Iarna ninge."],
+      "answer": "Iarna este frig."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Vara este cald.”",
+      "words": ["Leti", "je", "toplo."],
+      "extraWords": ["Zimi"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Zimi pada ___.” (Iarna ninge.)",
+      "options": ["sneg", "kiša", "kišobran"],
+      "answer": "sneg"
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Danas je hladno i pada kiša.” Cum este vremea?",
+      "options": ["Este frig și plouă", "Este frig și ninge", "Este cald și plouă"],
+      "answer": "Este frig și plouă"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Danas je sunčano i toplo.”",
+      "words": ["Azi", "este", "însorit", "și", "cald."],
+      "extraWords": ["frig."]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["kiša", "ploaie"],
+        ["kišobran", "umbrelă"],
+        ["zimi", "iarna"],
+        ["leti", "vara"],
+        ["sneg", "zăpadă"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Danas je toplo.",
+      "meaning": "Azi este cald."
+    }
+  ]
+}

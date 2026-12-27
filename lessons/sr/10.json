@@ -143,6 +143,11 @@
         ["voz", "tren"],
         ["karta", "bilet"]
       ]
+    },
+    {
+      "type": "speak",
+      "text": "Kada polazi voz?",
+      "meaning": "Când pleacă trenul?"
     }
   ]
 }

@@ -1,0 +1,156 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["pijaca", "piață"],
+        ["krompir", "cartof"],
+        ["sir", "brânză"],
+        ["malo", "puțin"],
+        ["mleko", "lapte"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "kilogram krompira", "meaning": "un kilogram de cartofi", "note": "După cantități, cuvântul își schimbă finalul: krompir → krompira." },
+        { "word": "kilogram jabuka", "meaning": "un kilogram de mere", "note": "Aici „jabuka” înseamnă „mere”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Un kilogram de cartofi, vă rog.”",
+      "words": ["Kilogram", "krompira,", "molim."],
+      "extraWords": ["krompir,"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Kilogram ___, molim.” (Un kilogram de mere, vă rog.)",
+      "options": ["jabuka", "jabuku", "krompira"],
+      "answer": "jabuka"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "pola kilograma sira", "meaning": "o jumătate de kilogram de brânză", "note": "sir → sira" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „pola kilograma sira”?",
+      "options": ["o jumătate de kilogram de brânză", "un kilogram de brânză", "o jumătate de kilogram de cartofi"],
+      "answer": "o jumătate de kilogram de brânză"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „O jumătate de kilogram de brânză, vă rog.”",
+      "words": ["Pola", "kilograma", "sira,", "molim."],
+      "extraWords": ["sir,"]
+    },
+    {
+      "type": "choice",
+      "question": "La piață auzi: „Kilogram košta dvesta dinara.” Cât costă un kilogram?",
+      "options": ["200 de dinari", "100 de dinari", "500 de dinari"],
+      "answer": "200 de dinari"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "litar mleka", "meaning": "un litru de lapte", "note": "mleko → mleka" },
+        { "word": "čaša vode", "meaning": "un pahar cu apă", "note": "voda → vode" },
+        { "word": "flaša vina", "meaning": "o sticlă de vin", "note": "vino → vina" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „un pahar cu apă”?",
+      "options": ["čaša vode", "flaša vode", "čaša vina"],
+      "answer": "čaša vode"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["litar", "litru"],
+        ["čaša", "pahar"],
+        ["flaša", "sticlă"],
+        ["pola", "jumătate"],
+        ["kilogram", "kilogram"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Želim čašu vode.", "meaning": "Doresc un pahar cu apă.", "note": "čaša → čašu" },
+        { "word": "Želim flašu vina.", "meaning": "Doresc o sticlă de vin.", "note": "flaša → flašu" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Doresc un pahar cu apă.”",
+      "words": ["Želim", "čašu", "vode."],
+      "extraWords": ["voda."]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Želim flašu ___.” (Doresc o sticlă de vin.)",
+      "options": ["vina", "vino", "vode"],
+      "answer": "vina"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Želim litar mleka.”",
+      "words": ["Doresc", "un", "litru", "de", "lapte."],
+      "extraWords": ["apă."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Koliko želite?", "meaning": "Cât doriți?" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "La piață, vânzătorul te întreabă: „Koliko želite?” Ce răspunzi?",
+      "options": ["Pola kilograma, molim.", "U pet sati.", "Dobro sam."],
+      "answer": "Pola kilograma, molim."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Još malo, molim.", "meaning": "Încă puțin, vă rog." },
+        { "word": "Dosta, hvala.", "meaning": "Ajunge, mulțumesc." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Încă puțin, vă rog.”",
+      "words": ["Još", "malo,", "molim."],
+      "extraWords": ["Dosta,"]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva îți toarnă vin și ai destul în pahar. Ce spui?",
+      "options": ["Dosta, hvala.", "Još malo, molim.", "Gladan sam."],
+      "answer": "Dosta, hvala."
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["čaša vode", "un pahar cu apă"],
+        ["litar mleka", "un litru de lapte"],
+        ["flaša vina", "o sticlă de vin"],
+        ["još", "încă"],
+        ["dosta", "destul"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Želim čašu vode, molim.",
+      "meaning": "Doresc un pahar cu apă, vă rog."
+    }
+  ]
+}

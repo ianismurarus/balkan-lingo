@@ -1,0 +1,165 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["voz", "tren"],
+        ["autobus", "autobuz"],
+        ["grad", "oraș"],
+        ["juče", "ieri"],
+        ["bila", "a fost (ea)"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Marko je išao u Beograd.", "meaning": "Marko a mers la Belgrad.", "note": "idem → išao" },
+        { "word": "Ana je išla u Beograd.", "meaning": "Ana a mers la Belgrad.", "note": "idem → išla" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ana je ___ na posao.” (Ana a mers la serviciu.)",
+      "options": ["išla", "išao", "idem"],
+      "answer": "išla"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Marko a mers la școală.”",
+      "words": ["Marko", "je", "išao", "u", "školu."],
+      "extraWords": ["išla"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Putovao sam vozom.", "meaning": "Am călătorit cu trenul.", "note": "Așa spune un bărbat. voz → vozom" },
+        { "word": "Putovala sam autobusom.", "meaning": "Am călătorit cu autobuzul.", "note": "Așa spune o femeie." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ana a călătorit cu trenul. Ce spune?",
+      "options": ["Putovala sam vozom.", "Putovao sam vozom.", "Putovala sam autobusom."],
+      "answer": "Putovala sam vozom."
+    },
+    {
+      "type": "order",
+      "question": "Ești Marko. Spune în sârbă: „Am călătorit cu autobuzul.”",
+      "words": ["Putovao", "sam", "autobusom."],
+      "extraWords": ["putovala"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "prošle nedelje", "meaning": "săptămâna trecută", "note": "„Nedelja” înseamnă și „duminică”, și „săptămână”." },
+        { "word": "prošle godine", "meaning": "anul trecut" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „prošle godine”?",
+      "options": ["anul trecut", "săptămâna trecută", "ieri"],
+      "answer": "anul trecut"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Srbija", "meaning": "Serbia" },
+        { "word": "Prošle godine sam bila u Srbiji.", "meaning": "Anul trecut am fost în Serbia.", "note": "Așa spune o femeie. Srbija → u Srbiji" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Prošle ___ sam bio u Beogradu.” (Anul trecut am fost la Belgrad.)",
+      "options": ["godine", "nedelje", "danas"],
+      "answer": "godine"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Prošle nedelje sam bio u Srbiji.”",
+      "words": ["Săptămâna", "trecută", "am", "fost", "în", "Serbia."],
+      "extraWords": ["anul"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "pre dva dana", "meaning": "acum două zile", "note": "„Pre” înseamnă aici „în urmă cu”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „pre tri dana”?",
+      "options": ["acum trei zile", "peste trei zile", "trei nopți"],
+      "answer": "acum trei zile"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ana je bila ovde ___ dva dana.” (Ana a fost aici acum două zile.)",
+      "options": ["pre", "na", "iz"],
+      "answer": "pre"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "more", "meaning": "marea" },
+        { "word": "planina", "meaning": "munte" },
+        { "word": "na moru", "meaning": "la mare", "note": "Mergi „na more”, dar ești „na moru”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „planina”?",
+      "options": ["munte", "marea", "oraș"],
+      "answer": "munte"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Ana a fost la mare.”",
+      "words": ["Ana", "je", "bila", "na", "moru."],
+      "extraWords": ["more."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Kako je bilo?", "meaning": "Cum a fost?" },
+        { "word": "Bilo je lepo.", "meaning": "A fost frumos." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cum a fost?”",
+      "words": ["Kako", "je", "bilo?"],
+      "extraWords": ["gde"]
+    },
+    {
+      "type": "choice",
+      "question": "Ai avut o vacanță reușită. Cineva te întreabă: „Kako je bilo?” Ce răspunzi?",
+      "options": ["Bilo je lepo.", "Hitno je!", "Ne znam."],
+      "answer": "Bilo je lepo."
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Prošle nedelje sam bio na moru.” Când a fost persoana la mare?",
+      "options": ["săptămâna trecută", "anul trecut", "acum două zile"],
+      "answer": "săptămâna trecută"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["more", "marea"],
+        ["planina", "munte"],
+        ["vozom", "cu trenul"],
+        ["pre dva dana", "acum două zile"],
+        ["prošle nedelje", "săptămâna trecută"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Bilo je lepo na moru.",
+      "meaning": "A fost frumos la mare."
+    }
+  ]
+}

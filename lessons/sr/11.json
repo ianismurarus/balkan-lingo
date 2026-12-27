@@ -146,6 +146,11 @@
       "question": "Întreabă: „Bună ziua, cât este ceasul?”",
       "words": ["Dobar", "dan,", "koliko", "je", "sati?"],
       "extraWords": ["sata?"]
+    },
+    {
+      "type": "speak",
+      "text": "Dobro jutro.",
+      "meaning": "Bună dimineața."
     }
   ]
 }

@@ -139,6 +139,11 @@
       "question": "Spune prețul: „Costă 500 de dinari.”",
       "words": ["Košta", "petsto", "dinara."],
       "extraWords": ["dvesta"]
+    },
+    {
+      "type": "speak",
+      "text": "Koliko košta karta?",
+      "meaning": "Cât costă biletul?"
     }
   ]
 }

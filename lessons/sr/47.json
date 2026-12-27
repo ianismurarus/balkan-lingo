@@ -1,0 +1,179 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["poklon", "cadou"],
+        ["gost", "oaspete"],
+        ["živeli", "noroc"],
+        ["danas", "azi"],
+        ["uveče", "seara"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "rođendan", "meaning": "zi de naștere" },
+        { "word": "Srećan rođendan!", "meaning": "La mulți ani!", "note": "„Srećan” înseamnă „fericit”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Este ziua unei prietene. Ce îi spui?",
+      "options": ["Srećan rođendan!", "Dobro došli!", "Prijatno!"],
+      "answer": "Srećan rođendan!"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "torta", "meaning": "tort" },
+        { "word": "sveća", "meaning": "lumânare" },
+        { "word": "Danas je moj rođendan.", "meaning": "Azi este ziua mea." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „sveća”?",
+      "options": ["lumânare", "tort", "cadou"],
+      "answer": "lumânare"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Mâine este ziua mea.”",
+      "words": ["Sutra", "je", "moj", "rođendan."],
+      "extraWords": ["moja"]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Torta je na stolu.” Ce este pe masă?",
+      "options": ["tortul", "lumânarea", "cadoul"],
+      "answer": "tortul"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Koliko imaš godina?", "meaning": "Câți ani ai?" },
+        { "word": "Imam dvadeset godina.", "meaning": "Am 20 de ani." },
+        { "word": "Ana ima trideset godina.", "meaning": "Ana are 30 de ani.", "note": "imam → ima" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Koliko ___ godina?” (Câți ani ai?)",
+      "options": ["imaš", "imam", "ima"],
+      "answer": "imaš"
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Koliko imaš godina?” Ce răspunzi?",
+      "options": ["Imam trideset godina.", "Imam rezervaciju.", "U pet sati."],
+      "answer": "Imam trideset godina."
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moja sestra ima deset godina.”",
+      "words": ["Sora", "mea", "are", "zece", "ani."],
+      "extraWords": ["fratele"]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Am douăzeci de ani.”",
+      "words": ["Imam", "dvadeset", "godina."],
+      "extraWords": ["godine."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "praznik", "meaning": "sărbătoare" },
+        { "word": "Srećna Nova godina!", "meaning": "Un An Nou fericit!" },
+        { "word": "Srećan Božić!", "meaning": "Crăciun fericit!", "note": "În Serbia, Crăciunul este pe 7 ianuarie." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Este miezul nopții, pe 31 decembrie. Ce spui?",
+      "options": ["Srećna Nova godina!", "Srećan Božić!", "Srećan rođendan!"],
+      "answer": "Srećna Nova godina!"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Srećan Božić!”",
+      "options": ["Crăciun fericit!", "Un An Nou fericit!", "La mulți ani!"],
+      "answer": "Crăciun fericit!"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „___ Nova godina!” (Un An Nou fericit!)",
+      "options": ["Srećna", "Srećan", "Dobro"],
+      "answer": "Srećna"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["rođendan", "zi de naștere"],
+        ["torta", "tort"],
+        ["sveća", "lumânare"],
+        ["praznik", "sărbătoare"],
+        ["srećan", "fericit"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "slava", "meaning": "sărbătoarea familiei", "note": "Familiile sârbe își sărbătoresc sfântul ocrotitor, cu multă mâncare și mulți oaspeți." },
+        { "word": "Srećna slava!", "meaning": "O slavă fericită!" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Prietenii tăi sârbi își sărbătoresc sfântul ocrotitor. Ce le spui?",
+      "options": ["Srećna slava!", "Srećna Nova godina!", "Laku noć!"],
+      "answer": "Srećna slava!"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Čestitam!", "meaning": "Felicitări!" },
+        { "word": "Danas slavimo.", "meaning": "Azi sărbătorim." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Un prieten și-a găsit serviciu. Ce îi spui?",
+      "options": ["Čestitam!", "Izvinite.", "Laku noć!"],
+      "answer": "Čestitam!"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Azi sărbătorim.”",
+      "words": ["Danas", "slavimo."],
+      "extraWords": ["juče"]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Sutra slavimo rođendan.”",
+      "words": ["Mâine", "sărbătorim", "ziua", "de", "naștere."],
+      "extraWords": ["azi"]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["praznik", "sărbătoare"],
+        ["slava", "sărbătoarea familiei"],
+        ["čestitam", "felicitări"],
+        ["slavimo", "sărbătorim"],
+        ["godina", "an"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Srećan rođendan, ovo je za tebe!",
+      "meaning": "La mulți ani, asta este pentru tine!"
+    }
+  ]
+}

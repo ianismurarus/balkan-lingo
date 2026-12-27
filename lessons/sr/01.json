@@ -109,6 +109,11 @@
       "question": "Spune în sârbă: „Da, vă rog.”",
       "words": ["Da,", "molim."],
       "extraWords": ["Ne,"]
+    },
+    {
+      "type": "speak",
+      "text": "Hvala, doviđenja.",
+      "meaning": "Mulțumesc, la revedere."
     }
   ]
 }

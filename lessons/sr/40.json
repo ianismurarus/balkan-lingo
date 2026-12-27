@@ -1,0 +1,177 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Ce este asta?",
+      "pairs": [
+        ["novčanik", "portofel"],
+        ["ključevi", "chei"],
+        ["naočare", "ochelari"],
+        ["slušalice", "căști"],
+        ["torba", "geantă"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Acesta nu este telefonul meu.”",
+      "words": ["Ovo", "nije", "moj", "telefon."],
+      "extraWords": ["moja"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Da li je ovo ___ torba?” (Aceasta este geanta ta?)",
+      "options": ["tvoja", "tvoj", "moja"],
+      "answer": "tvoja"
+    },
+    {
+      "type": "match",
+      "question": "Tacâmuri și vase",
+      "pairs": [
+        ["viljuška", "furculiță"],
+        ["nož", "cuțit"],
+        ["kašika", "lingură"],
+        ["tanjir", "farfurie"],
+        ["šolja", "ceașcă"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă politicos: „Pot primi o farfurie?”",
+      "words": ["Mogu", "li", "da", "dobijem", "tanjir?"],
+      "extraWords": ["imaš"]
+    },
+    {
+      "type": "choice",
+      "question": "Lingura ta este murdară. Ce îi spui chelnerului?",
+      "options": ["Kašika je prljava.", "Kašika je čista.", "Kašika je lepa."],
+      "answer": "Kašika je prljava."
+    },
+    {
+      "type": "match",
+      "question": "Culori",
+      "pairs": [
+        ["crven", "roșu"],
+        ["plav", "albastru"],
+        ["zelen", "verde"],
+        ["crn", "negru"],
+        ["žut", "galben"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Šolja je ___.” (Ceașca este albă.)",
+      "options": ["bela", "beo", "žuta"],
+      "answer": "bela"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Ce culoare are cămașa?”",
+      "words": ["Koje", "je", "boje", "košulja?"],
+      "extraWords": ["boja"]
+    },
+    {
+      "type": "match",
+      "question": "Haine",
+      "pairs": [
+        ["košulja", "cămașă"],
+        ["majica", "tricou"],
+        ["haljina", "rochie"],
+        ["pantalone", "pantaloni"],
+        ["cipele", "pantofi"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Pantofii sunt vechi.”",
+      "words": ["Cipele", "su", "stare."],
+      "extraWords": ["je"]
+    },
+    {
+      "type": "choice",
+      "question": "Vezi în magazin o jachetă frumoasă, fără preț. Ce întrebi?",
+      "options": ["Koliko košta ova jakna?", "Čija je ovo jakna?", "Gde je tvoja jakna?"],
+      "answer": "Koliko košta ova jakna?"
+    },
+    {
+      "type": "match",
+      "question": "Unde este?",
+      "pairs": [
+        ["na", "pe"],
+        ["u", "în"],
+        ["ispod", "sub"],
+        ["pored", "lângă"],
+        ["iza", "în spate"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ključevi su na ___.” (Cheile sunt pe masă.)",
+      "options": ["stolu", "stola", "sto"],
+      "answer": "stolu"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Portofelul este în geantă.”",
+      "words": ["Novčanik", "je", "u", "torbi."],
+      "extraWords": ["torba."]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Torba je ispod kreveta.” Unde este geanta?",
+      "options": ["sub pat", "pe pat", "lângă pat"],
+      "answer": "sub pat"
+    },
+    {
+      "type": "match",
+      "question": "În cameră și la birou",
+      "pairs": [
+        ["olovka", "creion"],
+        ["sveska", "caiet"],
+        ["punjač", "încărcător"],
+        ["vrata", "ușă"],
+        ["ormar", "dulap"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Ai un încărcător?”",
+      "words": ["Imaš", "li", "punjač?"],
+      "extraWords": ["imam"]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Vrata su otvorena.”",
+      "words": ["Ușa", "este", "deschisă."],
+      "extraWords": ["închisă."]
+    },
+    {
+      "type": "match",
+      "question": "Al cui este?",
+      "pairs": [
+        ["njegov", "al lui"],
+        ["njen", "al ei"],
+        ["nov", "nou"],
+        ["star", "vechi"],
+        ["lep", "frumos"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ovo je ___ sat.” (Acesta este ceasul ei.)",
+      "options": ["njen", "njena", "njegov"],
+      "answer": "njen"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Casa lui este frumoasă.”",
+      "words": ["Njegova", "kuća", "je", "lepa."],
+      "extraWords": ["njegov"]
+    },
+    {
+      "type": "speak",
+      "text": "Ovo nije moj telefon.",
+      "meaning": "Acesta nu este telefonul meu."
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 // Nu trebuie schimbat nimic aici când modifici codul sau adaugi lecții.
 const CACHE='reci',WAIT=3000;
 const CATALOGS=['lessons/sr/index.json']; // o limbă nouă = încă o linie
-const SHELL=['./','manifest.json','ui.json','kilim.svg','lessons/sr/en.json','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png'];
+const SHELL=['./','manifest.json','ui.json','sounds.js','kilim.svg','kilim-bar.svg','lessons/sr/en.json','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png'];
 const scope=new URL('./',location.href);
 
 // Salvează toate lecțiile din listă, ca să meargă offline și cele nedeschise încă.

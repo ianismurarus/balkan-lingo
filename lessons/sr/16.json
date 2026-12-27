@@ -166,6 +166,11 @@
       "question": "Spune în sârbă: „Am nevoie de ajutor.”",
       "words": ["Treba", "mi", "pomoć."],
       "extraWords": ["lekar."]
+    },
+    {
+      "type": "speak",
+      "text": "Treba mi pomoć.",
+      "meaning": "Am nevoie de ajutor."
     }
   ]
 }

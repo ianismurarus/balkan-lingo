@@ -151,6 +151,11 @@
       "question": "Întreabă: „Scuzați-mă, unde este farmacia?”",
       "words": ["Izvinite,", "gde", "je", "apoteka?"],
       "extraWords": ["policija?"]
+    },
+    {
+      "type": "speak",
+      "text": "Ne govorim srpski.",
+      "meaning": "Nu vorbesc sârbă."
     }
   ]
 }

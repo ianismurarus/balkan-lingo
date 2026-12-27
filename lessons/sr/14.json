@@ -145,6 +145,11 @@
       "question": "Îți place ceva la piață și vrei să afli prețul. Ce întrebi?",
       "options": ["Koliko košta ovo?", "Imate li kartu?", "Kada polazi voz?"],
       "answer": "Koliko košta ovo?"
+    },
+    {
+      "type": "speak",
+      "text": "Koliko košta ovo?",
+      "meaning": "Cât costă asta?"
     }
   ]
 }

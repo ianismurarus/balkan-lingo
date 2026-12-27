@@ -1,4 +1,5 @@
 {
+  "names": ["Ana", "Rumunije", "Engleske", "Beograd", "Beogradu", "Marko", "Srbija", "Srbiji", "Srbiju", "Serbia"],
   "chapters": [
     {
       "title": "Capitolul 1: Primii pași",
@@ -24,6 +25,58 @@
         { "id": "14", "title": "La cumpărături" },
         { "id": "15", "title": "Ai nevoie de ajutor?" },
         { "id": "16", "title": "Recapitulare generală" }
+      ]
+    },
+    {
+      "title": "Capitolul 3: Viața de zi cu zi",
+      "lessons": [
+        { "id": "17", "title": "Ce faci?" },
+        { "id": "18", "title": "Acasă" },
+        { "id": "19", "title": "Rutina zilei" },
+        { "id": "20", "title": "Unde mergi?" },
+        { "id": "21", "title": "Timp liber" },
+        { "id": "22", "title": "Vremea" },
+        { "id": "23", "title": "Prieteni" },
+        { "id": "24", "title": "Recapitulare generală" }
+      ]
+    },
+    {
+      "title": "Capitolul 4: Mâncare și băutură",
+      "lessons": [
+        { "id": "25", "title": "Fructe și legume" },
+        { "id": "26", "title": "Micul dejun" },
+        { "id": "27", "title": "Ți-e foame?" },
+        { "id": "28", "title": "Mâncăruri din Balcani" },
+        { "id": "29", "title": "Ce gust are?" },
+        { "id": "30", "title": "Cât dorești?" },
+        { "id": "31", "title": "Comandă ca localnicii" },
+        { "id": "32", "title": "Recapitulare generală" }
+      ]
+    },
+    {
+      "title": "Capitolul 5: Obiecte din jur",
+      "lessons": [
+        { "id": "33", "title": "Ce este asta?" },
+        { "id": "34", "title": "Tacâmuri și vase" },
+        { "id": "35", "title": "Culori" },
+        { "id": "36", "title": "Haine" },
+        { "id": "37", "title": "Unde este?" },
+        { "id": "38", "title": "În cameră și la birou" },
+        { "id": "39", "title": "Al cui este?" },
+        { "id": "40", "title": "Recapitulare generală" }
+      ]
+    },
+    {
+      "title": "Capitolul 6: Ieri și mâine",
+      "lessons": [
+        { "id": "41", "title": "Unde ai fost ieri?" },
+        { "id": "42", "title": "Ce ai făcut?" },
+        { "id": "43", "title": "Cum a fost călătoria?" },
+        { "id": "44", "title": "Planuri pentru mâine" },
+        { "id": "45", "title": "Ieșim undeva?" },
+        { "id": "46", "title": "În vizită" },
+        { "id": "47", "title": "Sărbători" },
+        { "id": "48", "title": "Recapitulare generală" }
       ]
     }
   ]

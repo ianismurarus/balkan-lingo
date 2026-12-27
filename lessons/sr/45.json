@@ -1,0 +1,176 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["vikend", "weekend"],
+        ["film", "film"],
+        ["možda", "poate"],
+        ["sutra", "mâine"],
+        ["kada", "când"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Hajdemo na kafu!", "meaning": "Hai la o cafea!", "note": "„Hajdemo” înseamnă „hai să mergem”." },
+        { "word": "Hajdemo u grad!", "meaning": "Hai în oraș!" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Hajdemo u grad!”",
+      "options": ["Hai în oraș!", "Hai la o cafea!", "Merg acasă."],
+      "answer": "Hai în oraș!"
+    },
+    {
+      "type": "order",
+      "question": "Fă o propunere: „Hai la o cafea!”",
+      "words": ["Hajdemo", "na", "kafu!"],
+      "extraWords": ["kafa!"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "bioskop", "meaning": "cinematograf" },
+        { "word": "pozorište", "meaning": "teatru" },
+        { "word": "koncert", "meaning": "concert" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „pozorište”?",
+      "options": ["teatru", "cinematograf", "concert"],
+      "answer": "teatru"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „cinematograf”?",
+      "options": ["bioskop", "pozorište", "koncert"],
+      "answer": "bioskop"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Hoćeš li da idemo u bioskop?", "meaning": "Vrei să mergem la cinematograf?", "note": "„Hoćeš li” înseamnă „vrei”. idem → idemo" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Vrei să mergem la teatru?”",
+      "words": ["Hoćeš", "li", "da", "idemo", "u", "pozorište?"],
+      "extraWords": ["idem"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Hoćeš li da ___ na koncert?” (Vrei să mergem la concert?)",
+      "options": ["idemo", "idem", "ideš"],
+      "answer": "idemo"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Važi!", "meaning": "S-a făcut!" },
+        { "word": "Može!", "meaning": "Se poate!" },
+        { "word": "Ne mogu.", "meaning": "Nu pot." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Un prieten îți spune: „Hajdemo na kafu!” Vrei să mergi. Ce răspunzi?",
+      "options": ["Važi!", "Ne mogu.", "Doviđenja."],
+      "answer": "Važi!"
+    },
+    {
+      "type": "choice",
+      "question": "Un prieten te întreabă: „Hoćeš li da idemo u bioskop?” Nu poți. Ce răspunzi?",
+      "options": ["Ne mogu, radim.", "Može!", "Važi!"],
+      "answer": "Ne mogu, radim."
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["bioskop", "cinematograf"],
+        ["pozorište", "teatru"],
+        ["koncert", "concert"],
+        ["važi", "s-a făcut"],
+        ["može", "se poate"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Kada se vidimo?", "meaning": "Când ne vedem?" },
+        { "word": "Vidimo se u pet sati.", "meaning": "Ne vedem la ora cinci." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Ne vedem la ora șapte.”",
+      "words": ["Vidimo", "se", "u", "sedam", "sati."],
+      "extraWords": ["sata."]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Vidimo se sutra.”?",
+      "options": ["Ne vedem mâine.", "Ne vedem azi.", "Ne vedem la ora cinci."],
+      "answer": "Ne vedem mâine."
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Vidimo se u pola osam.” La ce oră vă vedeți?",
+      "options": ["7:30", "8:30", "8:00"],
+      "answer": "7:30"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Kada se vidimo?”",
+      "words": ["Când", "ne", "vedem?"],
+      "extraWords": ["Unde"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "ispred bioskopa", "meaning": "în fața cinematografului", "note": "bioskop → ispred bioskopa" },
+        { "word": "zajedno", "meaning": "împreună" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Ne vedem în fața cinematografului.”",
+      "words": ["Vidimo", "se", "ispred", "bioskopa."],
+      "extraWords": ["bioskop."]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Idemo ___ na koncert.” (Mergem împreună la concert.)",
+      "options": ["zajedno", "ispred", "juče"],
+      "answer": "zajedno"
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Kada se vidimo?” Ce răspunzi?",
+      "options": ["Sutra u šest sati.", "Ispred bioskopa.", "Idemo zajedno."],
+      "answer": "Sutra u šest sati."
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["zajedno", "împreună"],
+        ["ispred", "în față"],
+        ["idemo", "mergem"],
+        ["hajdemo", "hai"],
+        ["vidimo se", "ne vedem"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Hoćeš li da idemo u bioskop?",
+      "meaning": "Vrei să mergem la cinematograf?"
+    }
+  ]
+}

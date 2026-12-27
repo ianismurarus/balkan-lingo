@@ -1,0 +1,178 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["soba", "cameră"],
+        ["stolica", "scaun"],
+        ["ovde", "aici"],
+        ["pored", "lângă"],
+        ["tražim", "caut"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "kompjuter", "meaning": "calculator" },
+        { "word": "televizor", "meaning": "televizor" },
+        { "word": "lampa", "meaning": "lampă" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „kompjuter”?",
+      "options": ["calculator", "televizor", "lampă"],
+      "answer": "calculator"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Lampa este lângă pat.”",
+      "words": ["Lampa", "je", "pored", "kreveta."],
+      "extraWords": ["krevet."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "olovka", "meaning": "creion" },
+        { "word": "sveska", "meaning": "caiet" },
+        { "word": "papir", "meaning": "hârtie" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „caiet”?",
+      "options": ["sveska", "papir", "olovka"],
+      "answer": "sveska"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["olovka", "creion"],
+        ["sveska", "caiet"],
+        ["papir", "hârtie"],
+        ["televizor", "televizor"],
+        ["lampa", "lampă"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Imaš li olovku?", "meaning": "Ai un creion?", "note": "imam → imaš; olovka → olovku" },
+        { "word": "Nemam olovku.", "meaning": "Nu am creion." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Ai un creion?”",
+      "words": ["Imaš", "li", "olovku?"],
+      "extraWords": ["olovka?"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Imaš ___ papir?” (Ai hârtie?)",
+      "options": ["li", "da", "ne"],
+      "answer": "li"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Izvoli.", "meaning": "Poftim.", "note": "Unui prieten îi spui „izvoli”, politicos spui „izvolite”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Un prieten te întreabă: „Imaš li olovku?” Îi dai una. Ce spui?",
+      "options": ["Izvoli.", "Nemam olovku.", "Drago mi je."],
+      "answer": "Izvoli."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Treba mi punjač.", "meaning": "Am nevoie de un încărcător.", "note": "„Punjač” înseamnă „încărcător”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Telefonul tău mai are puțină baterie. Ce spui?",
+      "options": ["Treba mi punjač.", "Treba mi papir.", "Treba mi nož."],
+      "answer": "Treba mi punjač."
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Nemam punjač.”",
+      "words": ["Nu", "am", "încărcător."],
+      "extraWords": ["creion."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "vrata", "meaning": "ușă" },
+        { "word": "ogledalo", "meaning": "oglindă" },
+        { "word": "ormar", "meaning": "dulap" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „ormar”?",
+      "options": ["dulap", "oglindă", "ușă"],
+      "answer": "dulap"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „oglindă”?",
+      "options": ["ogledalo", "ormar", "vrata"],
+      "answer": "ogledalo"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Vrata su otvorena.", "meaning": "Ușa este deschisă.", "note": "„Vrata” este mereu la plural, de aceea spui „su”." },
+        { "word": "Vrata su zatvorena.", "meaning": "Ușa este închisă." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Ușa este deschisă.”",
+      "words": ["Vrata", "su", "otvorena."],
+      "extraWords": ["je"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Vrata su ___.” (Ușa este închisă.)",
+      "options": ["zatvorena", "otvorena", "čista"],
+      "answer": "zatvorena"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Kompjuter je na stolu.”",
+      "words": ["Calculatorul", "este", "pe", "masă."],
+      "extraWords": ["pat."]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Vrata su zatvorena.” Cum este ușa?",
+      "options": ["închisă", "deschisă", "murdară"],
+      "answer": "închisă"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["kompjuter", "calculator"],
+        ["punjač", "încărcător"],
+        ["vrata", "ușă"],
+        ["ogledalo", "oglindă"],
+        ["izvoli", "poftim"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Treba mi punjač za telefon.",
+      "meaning": "Am nevoie de un încărcător pentru telefon."
+    }
+  ]
+}

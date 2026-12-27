@@ -1,0 +1,175 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["gde", "unde"],
+        ["sto", "masă"],
+        ["krevet", "pat"],
+        ["prozor", "fereastră"],
+        ["ključevi", "chei"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Telefon je na stolu.", "meaning": "Telefonul este pe masă.", "note": "„Na” înseamnă „pe”: sto → na stolu." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Cheia este pe masă.”",
+      "words": ["Ključ", "je", "na", "stolu."],
+      "extraWords": ["sto."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ključ je u torbi.", "meaning": "Cheia este în geantă.", "note": "torba → u torbi, ca „u kuhinji”" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Novčanik je ___ torbi.” (Portofelul este în geantă.)",
+      "options": ["u", "na", "za"],
+      "answer": "u"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Pasoš je u torbi.”?",
+      "options": ["Pașaportul este în geantă.", "Pașaportul este pe masă.", "Cheia este în geantă."],
+      "answer": "Pașaportul este în geantă."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "ispod stola", "meaning": "sub masă", "note": "sto → ispod stola" },
+        { "word": "pored stola", "meaning": "lângă masă" },
+        { "word": "iza stola", "meaning": "în spatele mesei" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Torba je pored stola.”?",
+      "options": ["Geanta este lângă masă.", "Geanta este sub masă.", "Geanta este pe masă."],
+      "answer": "Geanta este lângă masă."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Geanta este sub masă.”",
+      "words": ["Torba", "je", "ispod", "stola."],
+      "extraWords": ["stolu."]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Kišobran je ___ stola.” (Umbrela este în spatele mesei.)",
+      "options": ["iza", "ispod", "pored"],
+      "answer": "iza"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["na", "pe"],
+        ["u", "în"],
+        ["ispod", "sub"],
+        ["pored", "lângă"],
+        ["iza", "în spate"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "pored prozora", "meaning": "lângă fereastră", "note": "prozor → pored prozora" },
+        { "word": "ispod kreveta", "meaning": "sub pat", "note": "krevet → ispod kreveta" }
+      ]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Stolica je pored prozora.”",
+      "words": ["Scaunul", "este", "lângă", "fereastră."],
+      "extraWords": ["pat."]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Cipele su ispod ___.” (Pantofii sunt sub pat.)",
+      "options": ["kreveta", "krevet", "prozora"],
+      "answer": "kreveta"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "ovde", "meaning": "aici" },
+        { "word": "tamo", "meaning": "acolo" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Toalet je tamo.”?",
+      "options": ["Toaleta este acolo.", "Toaleta este aici.", "Unde este toaleta?"],
+      "answer": "Toaleta este acolo."
+    },
+    {
+      "type": "choice",
+      "question": "Cineva caută cheia, iar ea este chiar lângă tine. Ce spui?",
+      "options": ["Ključ je ovde.", "Ključ je tamo.", "Gde je ključ?"],
+      "answer": "Ključ je ovde."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Tražim ključ.", "meaning": "Caut cheia." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Nu îți găsești telefonul. Ce spui?",
+      "options": ["Tražim telefon.", "Nosim jaknu.", "Telefon je ovde."],
+      "answer": "Tražim telefon."
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Tražim novčanik.”",
+      "words": ["Caut", "portofelul."],
+      "extraWords": ["geanta."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ne znam.", "meaning": "Nu știu." },
+        { "word": "Ne znam gde je.", "meaning": "Nu știu unde este." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Nu știu unde este cheia.”",
+      "words": ["Ne", "znam", "gde", "je", "ključ."],
+      "extraWords": ["kada"]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Unde este telefonul meu?”",
+      "words": ["Gde", "je", "moj", "telefon?"],
+      "extraWords": ["moja"]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["ovde", "aici"],
+        ["tamo", "acolo"],
+        ["tražim", "caut"],
+        ["ne znam", "nu știu"],
+        ["ispod", "sub"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Ne znam gde je moj telefon.",
+      "meaning": "Nu știu unde este telefonul meu."
+    }
+  ]
+}

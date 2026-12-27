@@ -1,0 +1,177 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["crn", "negru"],
+        ["beo", "alb"],
+        ["skupo", "scump"],
+        ["prodavnica", "magazin"],
+        ["torba", "geantă"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "košulja", "meaning": "cămașă" },
+        { "word": "majica", "meaning": "tricou" },
+        { "word": "jakna", "meaning": "jachetă" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „košulja”?",
+      "options": ["cămașă", "tricou", "jachetă"],
+      "answer": "cămașă"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „tricou”?",
+      "options": ["majica", "jakna", "košulja"],
+      "answer": "majica"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "haljina", "meaning": "rochie" },
+        { "word": "pantalone", "meaning": "pantaloni" },
+        { "word": "cipele", "meaning": "pantofi" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „cipele”?",
+      "options": ["pantofi", "pantaloni", "rochie"],
+      "answer": "pantofi"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["košulja", "cămașă"],
+        ["jakna", "jachetă"],
+        ["haljina", "rochie"],
+        ["pantalone", "pantaloni"],
+        ["cipele", "pantofi"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Nosim jaknu.", "meaning": "Port o jachetă.", "note": "jakna → jaknu" },
+        { "word": "Ana nosi haljinu.", "meaning": "Ana poartă o rochie.", "note": "nosim → nosi" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Port o jachetă.”",
+      "words": ["Nosim", "jaknu."],
+      "extraWords": ["jakna."]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ana ___ haljinu.” (Ana poartă o rochie.)",
+      "options": ["nosi", "nosim", "čita"],
+      "answer": "nosi"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moj brat nosi jaknu.”",
+      "words": ["Fratele", "meu", "poartă", "o", "jachetă."],
+      "extraWords": ["rochie."]
+    },
+    {
+      "type": "choice",
+      "question": "Afară este foarte frig. Ce îți iei pe tine?",
+      "options": ["jakna", "majica", "haljina"],
+      "answer": "jakna"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Koliko košta ova jakna?", "meaning": "Cât costă această jachetă?", "note": "„Ova jakna” înseamnă „această jachetă”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cât costă această rochie?”",
+      "words": ["Koliko", "košta", "ova", "haljina?"],
+      "extraWords": ["haljinu?"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "veličina", "meaning": "mărime" },
+        { "word": "Mogu li da probam?", "meaning": "Pot să probez?" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "În magazin vrei să îmbraci o cămașă înainte să o cumperi. Ce întrebi?",
+      "options": ["Mogu li da probam?", "Mogu li da dobijem salvetu?", "Gde živiš?"],
+      "answer": "Mogu li da probam?"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Koja veličina?”",
+      "options": ["Ce mărime?", "Ce culoare?", "Ce oră?"],
+      "answer": "Ce mărime?"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Pot să probez?”",
+      "words": ["Mogu", "li", "da", "probam?"],
+      "extraWords": ["dobijem?"]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Majica je previše mala.”?",
+      "options": ["Tricoul este prea mic.", "Tricoul este prea mare.", "Tricoul este prea scump."],
+      "answer": "Tricoul este prea mic."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Cipele su nove.", "meaning": "Pantofii sunt noi.", "note": "„Cipele” și „pantalone” sunt la plural, deci spui „su”." },
+        { "word": "Cipele su stare.", "meaning": "Pantofii sunt vechi." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Pantofii sunt noi.”",
+      "words": ["Cipele", "su", "nove."],
+      "extraWords": ["je"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Pantalone ___ nove.” (Pantalonii sunt noi.)",
+      "options": ["su", "je", "sam"],
+      "answer": "su"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Pantalone su stare.”",
+      "words": ["Pantalonii", "sunt", "vechi."],
+      "extraWords": ["noi."]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["nosim", "port"],
+        ["veličina", "mărime"],
+        ["nove", "noi"],
+        ["stare", "vechi"],
+        ["majica", "tricou"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Koliko košta ova jakna?",
+      "meaning": "Cât costă această jachetă?"
+    }
+  ]
+}

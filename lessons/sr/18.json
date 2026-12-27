@@ -1,0 +1,161 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["soba", "cameră"],
+        ["sto", "masă"],
+        ["gde", "unde"],
+        ["ključ", "cheie"],
+        ["čitam", "citesc"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "kuća", "meaning": "casă" },
+        { "word": "stan", "meaning": "apartament" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „kuća”?",
+      "options": ["casă", "apartament", "cameră"],
+      "answer": "casă"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "kuhinja", "meaning": "bucătărie" },
+        { "word": "kupatilo", "meaning": "baie" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „baie”?",
+      "options": ["kupatilo", "kuhinja", "stan"],
+      "answer": "kupatilo"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Unde este baia?”",
+      "words": ["Gde", "je", "kupatilo?"],
+      "extraWords": ["kuhinja?"]
+    },
+    {
+      "type": "learn",
+      "question": "„Moj”, „moja” și „moje”",
+      "words": [
+        { "word": "moj stan", "meaning": "apartamentul meu" },
+        { "word": "moja kuća", "meaning": "casa mea" },
+        { "word": "moje kupatilo", "meaning": "baia mea", "note": "„Moje” merge cu cuvintele care se termină în „-o”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ovo je ___ stan.” (Acesta este apartamentul meu.)",
+      "options": ["moj", "moja", "moje"],
+      "answer": "moj"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „bucătăria mea”?",
+      "options": ["moja kuhinja", "moj kuhinja", "moje kuhinja"],
+      "answer": "moja kuhinja"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "velika", "meaning": "mare" },
+        { "word": "mala", "meaning": "mică" },
+        { "word": "Kuća je velika.", "meaning": "Casa este mare.", "note": "„-a” de la final merge cu cuvintele feminine." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Casa mea este mare.”",
+      "words": ["Moja", "kuća", "je", "velika."],
+      "extraWords": ["mala."]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Soba je mala.”",
+      "words": ["Camera", "este", "mică."],
+      "extraWords": ["mare."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "krevet", "meaning": "pat" },
+        { "word": "prozor", "meaning": "fereastră" },
+        { "word": "stolica", "meaning": "scaun" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „stolica”?",
+      "options": ["scaun", "pat", "fereastră"],
+      "answer": "scaun"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește ce găsești acasă",
+      "pairs": [
+        ["krevet", "pat"],
+        ["prozor", "fereastră"],
+        ["stolica", "scaun"],
+        ["kuhinja", "bucătărie"],
+        ["kupatilo", "baie"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ja sam kod kuće.", "meaning": "Eu sunt acasă.", "note": "„Kod kuće” se învață împreună: „acasă”." },
+        { "word": "Ja sam u kuhinji.", "meaning": "Eu sunt în bucătărie.", "note": "„U” înseamnă aici „în”: kuhinja → u kuhinji." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Eu sunt acasă.”",
+      "words": ["Ja", "sam", "kod", "kuće."],
+      "extraWords": ["kuća."]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Majka je u kuhinji.”?",
+      "options": ["Mama este în bucătărie.", "Mama este acasă.", "Bucătăria este mare."],
+      "answer": "Mama este în bucătărie."
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ja sam u ___.” (Eu sunt în bucătărie.)",
+      "options": ["kuhinji", "kuhinja", "kupatilo"],
+      "answer": "kuhinji"
+    },
+    {
+      "type": "choice",
+      "question": "Ești acasă și cineva te întreabă la telefon: „Gde si?” Ce răspunzi?",
+      "options": ["Ja sam kod kuće.", "Ovo je moj stan.", "Kuća je velika."],
+      "answer": "Ja sam kod kuće."
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["kuća", "casă"],
+        ["stan", "apartament"],
+        ["krevet", "pat"],
+        ["velika", "mare"],
+        ["mala", "mică"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Ja sam kod kuće.",
+      "meaning": "Eu sunt acasă."
+    }
+  ]
+}
