@@ -58,7 +58,7 @@
       "type": "learn",
       "words": [
         { "word": "Kako se zoveš?", "meaning": "Cum te numești?", "note": "„Š” se citește „ș”." },
-        { "word": "Zovem se Ana.", "meaning": "Mă numesc Ana." }
+        { "word": "Zovem se Ana.", "you": true, "meaning": "Mă numesc Ana." }
       ]
     },
     {
@@ -115,7 +115,7 @@
     },
     {
       "type": "choice",
-      "question": "Cineva te întreabă: „Kako se zoveš?” Ce răspunzi?",
+      "question": "Cineva te întreabă: „Kako se zoveš?” Ce răspunzi?", "you": true,
       "options": ["Zovem se Ana.", "Dobro sam, hvala.", "Ja sam iz Rumunije."],
       "answer": "Zovem se Ana."
     },
