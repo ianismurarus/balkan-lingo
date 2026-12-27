@@ -49,6 +49,7 @@ h2{font-size:1.3rem;line-height:1.3;text-wrap:pretty}
 progress{width:100%;height:10px;accent-color:var(--accent)}
 .g{display:grid;gap:10px}.two{grid-template-columns:1fr 1fr}
 button{font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-bottom-width:5px;border-radius:12px;padding:12px;cursor:pointer}
+button,a,summary{-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;touch-action:manipulation}
 button:focus-visible{outline:3px solid var(--accent)}
 button.sel{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,var(--card))}
 button.ok{border-color:var(--ok);color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--card))}
@@ -56,7 +57,7 @@ button.bad{border-color:var(--bad);color:var(--bad);background:color-mix(in srgb
 button:disabled{opacity:.55;cursor:default}
 button.ok:disabled,button.bad:disabled{opacity:1}
 .choice .ok::after{content:" ✓"}.choice .bad::after{content:" ✕"}
-.main{background:var(--accent);color:var(--on);border-color:var(--accent);font-weight:600}
+.main{--face:var(--accent);background:var(--face);color:var(--on);border-color:var(--face);border-bottom-color:color-mix(in srgb,var(--face) 70%,#000);font-weight:600}
 #act{display:grid;gap:10px}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chips button{padding:10px 16px}
@@ -72,7 +73,7 @@ button.ok:disabled,button.bad:disabled{opacity:1}
 #foot.good{--tone:var(--ok)}#foot.wrong{--tone:var(--bad)}
 #foot.good,#foot.wrong{background:color-mix(in srgb,var(--tone) 16%,var(--bg))}
 #foot.good b,#foot.wrong b{color:var(--tone)}
-#foot.good .main,#foot.wrong .main{background:var(--tone);border-color:var(--tone)}
+#foot.good .main,#foot.wrong .main{--face:var(--tone)}
 a{color:var(--accent)}
 #bar{display:flex;align-items:center;gap:14px}
 #bar[hidden]{display:none}
@@ -84,7 +85,7 @@ a{color:var(--accent)}
 #p::-moz-progress-bar{background:url(kilim-bar.svg) 0 0/30px 15px}
 #back{flex:none;padding:10px 0;text-decoration:none;font-weight:600}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.resume{display:block;text-decoration:none;background:var(--accent);color:var(--on);border-radius:12px;padding:14px 16px;margin-bottom:18px}
+.resume{display:block;text-decoration:none;background:var(--accent);color:var(--on);border-radius:12px;border-bottom:5px solid color-mix(in srgb,var(--accent) 70%,#000);padding:14px 16px 10px;margin-bottom:18px}
 .resume b{display:block;font-size:1.35rem}
 .resume span,.resume small{display:block}
 details{background:var(--card);border:2px solid var(--line);border-radius:12px;margin-bottom:12px}
@@ -106,6 +107,19 @@ small.ok{color:var(--ok)}small.fix{color:var(--bad)}
 .word b{display:block;font:700 1.6rem/1.25 Georgia,serif;color:var(--accent)}
 .word span{display:block;font-size:1.1rem}
 .word small{display:block;margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font-size:.9rem}
+.hear{float:right;display:grid;place-items:center;width:52px;height:52px;margin:0 0 6px 12px;padding:0;color:var(--accent)}
+.hear svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+/* Apăsat: butonul coboară 3px peste marginea lui de jos, fără să miște nimic în jur; rândurile și linkurile se afundă și se colorează. */
+.press{--tint:color-mix(in srgb,var(--ink) 11%,var(--card))}
+button.press:not(.row),.resume.press{position:relative;margin-top:3px;border-bottom-width:2px;filter:brightness(.93)}
+button.press:not(.row)::before,.resume.press::before{content:"";position:absolute;inset:-5px -2px -2px} /* zona de apăsare rămâne întreagă */
+.hear.press{height:49px}
+.row.press,.lesson.press,summary.press{background:var(--tint);box-shadow:inset 0 3px 0 color-mix(in srgb,var(--ink) 14%,transparent)}
+.row.press>*,.lesson.press>*,summary.press>*{translate:0 2px}
+.lesson:last-child{border-radius:0 0 10px 10px}
+#back,.course a,.foot-link{border-radius:4px}
+#back.press,.course a.press,.foot-link.press{position:relative;background:var(--tint);box-shadow:0 0 0 6px var(--tint);translate:0 2px}
+#back.press::before,.course a.press::before,.foot-link.press::before{content:"";position:absolute;inset:-2px 0 0}
 .live{border-color:var(--accent);outline:3px solid var(--accent)}
 .list{background:var(--card);border:2px solid var(--line);border-radius:12px;overflow:hidden}
 .row{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;box-sizing:border-box;min-height:54px;padding:10px 16px;border:0;border-top:1px solid var(--line);border-radius:0;background:none;color:inherit;text-align:left;text-decoration:none}
@@ -238,7 +252,7 @@ document.documentElement.dataset.theme=settings.theme;
 document.querySelectorAll('meta[name=theme-color]').forEach(m=>{m.content=isDark()?'#101d2b':'#eef3f6'});
 }
 
-// Versiunea sunetelor: 2. Mărește numărul când schimbi sounds.js, ca aplicațiile deschise să se actualizeze.
+// Versiunea sunetelor: 3. Mărește numărul când schimbi sounds.js, ca aplicațiile deschise să se actualizeze.
 // Sunet și vibrație, fiecare cu butonul lui în meniu. streak = răspunsuri corecte la rând; melodia continuă cu fiecare.
 let streak=0;
 function feel(name,step){
@@ -246,6 +260,45 @@ if(typeof Sounds==='undefined')return;
 if(settings.sound!==false)Sounds.play(name,step);
 if(settings.buzz!==false)Sounds.buzz(name);
 }
+
+// Apăsarea: butonul coboară când îl atingi, stă jos cât îl ții și se ridică dacă ieși de pe el sau începi să derulezi. Acțiunea vine la ridicarea degetului.
+const control=e=>e.target.closest?.('button:enabled,a[href],summary');
+let held=null,late=0,forced=null;
+const over=e=>e.clientX>=held.box.left&&e.clientX<=held.box.right&&e.clientY>=held.box.top&&e.clientY<=held.box.bottom;
+function lift(){
+if(!held)return;
+const {b,at}=held;held=null;
+setTimeout(()=>{if(held?.b!==b)b.classList.remove('press')},at+90-performance.now()); // și o atingere scurtă trebuie să se vadă
+}
+addEventListener('pointerdown',e=>{
+if(!e.isPrimary)return;
+lift();clearTimeout(late);forced=null;
+const b=!e.button&&control(e);
+if(!b)return;
+held={b,box:b.getBoundingClientRect(),at:performance.now(),touch:e.pointerType!=='mouse'};
+b.classList.add('press');
+});
+addEventListener('pointermove',e=>{
+if(!held||!e.isPrimary)return;
+if(!e.buttons)lift();else held.b.classList.toggle('press',over(e));
+});
+addEventListener('pointerup',e=>{
+if(!held||!e.isPrimary)return;
+const {b,at,touch}=held;
+// După o apăsare lungă, unele telefoane nu mai trimit „click”: îl trimitem noi.
+if(touch&&over(e)&&performance.now()-at>400)late=setTimeout(()=>{if(b.isConnected){forced=b;b.click()}},80);
+lift();
+});
+addEventListener('pointercancel',lift);
+addEventListener('blur',lift);
+addEventListener('contextmenu',e=>{if(held?.touch)e.preventDefault()});
+addEventListener('dragstart',e=>{if(held)e.preventDefault()});
+addEventListener('click',e=>{
+clearTimeout(late);
+const b=control(e);
+if(e.isTrusted&&forced&&forced===b){forced=null;e.preventDefault();e.stopImmediatePropagation();return} // a venit totuși, după al nostru
+if(b&&settings.buzz!==false&&typeof Sounds!=='undefined')Sounds.buzz('tap');
+},true);
 
 // Amestecare cinstită (Fisher-Yates): fiecare ordine are aceeași șansă.
 function mix(a){
@@ -287,10 +340,48 @@ return b;
 function done(ok,title,text,only){
 record(ok,only);
 if(ok)feel('correct',streak++);else{streak=0;feel('wrong')}
-[...app.querySelectorAll('button')].forEach(b=>b.disabled=true);
+[...app.querySelectorAll('button:not(.hear)')].forEach(b=>b.disabled=true);
 foot.className=ok?'good':'wrong';
 say(title,text,ok?'':t(only?'againPairs':'again'));
 action(t('next'),()=>{i++;show()}).focus({preventScroll:true});
+}
+
+// Pronunția: lessons/<curs>/audio.json spune ce fișier are fiecare text. Butonul apare doar unde există înregistrare.
+let recordings={};
+const player=new Audio(),clips={}; // clips: sunetele descărcate, gata de redat pe loc
+const clip=text=>recordings[text]&&'lessons/'+settings.course+'/audio/'+recordings[text];
+// Sunetul se ia întreg, nu direct din <audio>: Safari cere bucăți de fișier, iar copia offline nu le poate da.
+async function fetchClip(url){
+if(clips[url])return clips[url];
+const r=await fetch(url);
+if(!r.ok)throw new Error(url+': HTTP '+r.status);
+return clips[url]??=URL.createObjectURL(await r.blob());
+}
+// Textele cu pronunție dintr-o lecție: cuvintele noi și propoziția de spus la final.
+const voiced=list=>list.flatMap(x=>x.type==='learn'?x.words.map(w=>w.word):x.type==='speak'?[x.text]:[]).map(clip).filter(Boolean);
+const prefetch=list=>voiced(list).forEach(url=>fetchClip(url).catch(console.warn));
+let playing=null; // butonul care se aude acum
+function hush(){player.pause();playing?.classList.remove('sel');playing=null}
+player.onended=hush;
+function hearButton(text,card){
+const url=clip(text);
+if(!url)return;
+const b=el('button','',card,'hear');
+b.setAttribute('aria-label',t('hear',{text}));
+b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.2a8.2 8.2 0 0 1 0 11.6"/></svg>';
+b.onclick=async()=>{
+if(mic)return; // cât ascultă microfonul, s-ar auzi pe sine
+hush();playing=b;b.classList.add('sel');
+try{
+const src=clips[url]||await fetchClip(url);
+if(playing!==b)return;
+player.src=src;
+await player.play();
+}catch(e){
+if(playing!==b||e.name==='AbortError')return;
+console.warn(e);hush();say('',t('hearFailed'));
+}
+};
 }
 
 // Vorbirea: browserul transformă vocea în text, iar noi îl comparăm cu propoziția. Nu măsoară accentul, doar dacă te-ai făcut înțeles.
@@ -348,7 +439,7 @@ return names.includes(s)||c.reverse&&uiNames.includes(s)?s:s[0].toLowerCase()+s.
 const types={
 learn(c){
 const g=el('div','',app,'g learn');
-c.words.forEach(w=>{const d=el('div','',g,'word');el('b',w.word,d).lang='sr-Latn';el('span',w.meaning,d);if(w.note)el('small',w.note,d)});
+c.words.forEach(w=>{const d=el('div','',g,'word');hearButton(w.word,d);el('b',w.word,d).lang='sr-Latn';el('span',w.meaning,d);if(w.note)el('small',w.note,d)});
 action(t('gotIt'),()=>{record(true);i++;show()});
 },
 choice(c){
@@ -386,7 +477,7 @@ done(ok,t(ok?'correct':'wrong'),ok?want:t('answer',{answer:want}));
 },
 // Nu se pune niciodată ca greșeală: poți sări peste el, iar recunoașterea vocii se poate înșela.
 speak(c){
-const card=el('div','',app,'word say');el('b',c.text,card).lang='sr-Latn';el('span',c.meaning,card);
+const card=el('div','',app,'word say');hearButton(c.text,card);el('b',c.text,card).lang='sr-Latn';el('span',c.meaning,card);
 const hint=el('p',settings.mic?'':t('speechInfo'),app,'hint'); // explicația apare până folosești prima dată microfonul, apoi rămâne în Setări
 let misses=0;
 const pass=()=>{record(true);i++;show()};
@@ -398,6 +489,7 @@ if(misses<3){action(t(title||text?'tryAgain':'speak'),listen);skip();return}
 say(title,text,t('keepGoing'));action(t('next'),pass);el('button',t('tryAgain'),act).onclick=listen;
 };
 function listen(){
+hush();
 if(!settings.mic){settings.mic=true;store()}
 const r=mic=new Speech();let timer,cue;
 // Doar primul răspuns contează, și numai cât timp exercițiul e încă pe ecran.
@@ -430,6 +522,7 @@ if(hears)again();else manual();
 };
 
 function clear(){
+hush();
 mic?.abort();mic?.sleep?.();mic=null;
 app.textContent=msg.textContent=act.textContent=foot.className='';
 scrollTo(0,0);
@@ -640,12 +733,16 @@ const dir=settings.course+'/';
 const [list,dict]=await Promise.all([load(dir+'index'),settings.ui===SOURCE?null:load(dir+settings.ui)]);
 if(dict)list.chapters.forEach(c=>[c,...c.lessons].forEach(x=>{x.title=dict.texts[x.title]??x.title}));
 const lessons=list.chapters.flatMap(c=>c.lessons),l=lessons.find(l=>l.id===hash);
-const data=l&&await load(dir+l.id);
+const [data,sounds]=l?await Promise.all([load(dir+l.id),load(dir+'audio').catch(()=>({}))]):[]; // fără lista sunetelor, lecția merge ca înainte
 if(v!==visit)return; // între timp s-a deschis alt ecran
 names=list.names||[];uiNames=dict?.names||[];
 if(!l){menu(list,lessons);return}
 id=l.id;exercises=dict?data.exercises.map(x=>translate(x,dict)):data.exercises;
 next=lessons[lessons.indexOf(l)+1]?.id||'';
+recordings=sounds;
+prefetch(exercises);
+// Și sunetele lecției următoare, ca să le ai dacă rămâi fără internet.
+if(next)load(dir+next).then(d=>{if(v===visit)prefetch(dict?d.exercises.map(x=>translate(x,dict)):d.exercises)}).catch(console.warn);
 ({i=0,again=[]}=saved(id));
 const was=saved(id).total||0;
 if(was!==exercises.length){ // lecția s-a schimbat de la ultima vizită: păstrează locul și greșelile rămase

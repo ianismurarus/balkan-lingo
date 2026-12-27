@@ -2,7 +2,7 @@
 // Nu trebuie schimbat nimic aici când modifici codul sau adaugi lecții.
 const CACHE='reci',WAIT=3000;
 const CATALOGS=['lessons/sr/index.json']; // o limbă nouă = încă o linie
-const SHELL=['./','manifest.json','ui.json','sounds.js','kilim.svg','kilim-bar.svg','lessons/sr/en.json','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png'];
+const SHELL=['./','manifest.json','ui.json','sounds.js','kilim.svg','kilim-bar.svg','lessons/sr/en.json','lessons/sr/audio.json','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png'];
 const scope=new URL('./',location.href);
 
 // Salvează toate lecțiile din listă, ca să meargă offline și cele nedeschise încă.
@@ -39,6 +39,8 @@ e.respondWith(answer(e,key));
 
 async function answer(e,key){
 const cache=await caches.open(CACHE);
+// Înregistrările nu se schimbă sub același nume: dacă sunt salvate, nu mai folosesc internetul.
+if(key.endsWith('.mp3')){const saved=await cache.match(key);if(saved)return saved}
 const net=fetch(e.request,{cache:'no-cache'});
 e.waitUntil(net.then(r=>r.clone()).then(r=>store(cache,key,r)).catch(()=>{}));
 const copy=await cache.match(key);

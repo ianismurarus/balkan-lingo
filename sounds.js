@@ -93,7 +93,7 @@ if(ctx.state==='running')go();else ctx.resume().then(go).catch(console.warn);
 }
 
 // Vibrațiile urmează bătăile tobei: [vibrează, pauză, vibrează…] în milisecunde. Pe iPhone, browserul nu le permite.
-const BUZZ={pair:[10],correct:[14,70,30],wrong:[45,60,45],finale:[45,330,30,220,30,220,45,330,30,220,30,220,120]};
+const BUZZ={tap:[8],pair:[10],correct:[14,70,30],wrong:[45,60,45],finale:[45,330,30,220,30,220,45,330,30,220,30,220,120]};
 const buzz=name=>{try{navigator.vibrate?.(BUZZ[name])}catch(e){console.warn(e)}};
 return {play,buzz,render,canBuzz:'vibrate' in navigator};
 })();
