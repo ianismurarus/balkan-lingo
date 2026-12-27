@@ -14,32 +14,34 @@
     {
       "type": "learn",
       "words": [
-        { "word": "Sutra ću da radim.", "meaning": "Mâine o să lucrez.", "note": "„Ću da” înseamnă „o să”. Vei auzi și forma „Sutra ću raditi”." }
+        { "word": "Sutra ću raditi.", "meaning": "Mâine o să lucrez.", "note": "„Ću” înseamnă „o să”. radim → raditi. Vei auzi și forma „Sutra ću da radim”." },
+        { "word": "Sutra ću učiti.", "meaning": "Mâine o să învăț.", "note": "učim → učiti" }
       ]
     },
     {
       "type": "choice",
-      "question": "Ce înseamnă „Sutra ću da učim.”?",
+      "question": "Ce înseamnă „Sutra ću učiti.”?",
       "options": ["Mâine o să învăț.", "Mâine o să lucrez.", "Ieri am învățat."],
       "answer": "Mâine o să învăț."
     },
     {
       "type": "order",
       "question": "Spune în sârbă: „Mâine o să lucrez.”",
-      "words": ["Sutra", "ću", "da", "radim."],
+      "words": ["Sutra", "ću", "raditi."],
       "extraWords": ["juče"]
     },
     {
       "type": "choice",
-      "question": "Completează: „Sutra ___ da gledam film.” (Mâine o să mă uit la un film.)",
+      "question": "Completează: „Sutra ___ učiti srpski.” (Mâine o să învăț sârbă.)",
       "options": ["ću", "sam", "li"],
       "answer": "ću"
     },
     {
       "type": "learn",
       "words": [
-        { "word": "Šta ćeš da radiš?", "meaning": "Ce o să faci?", "note": "„Ću” pentru „eu”, „ćeš” pentru „tu”." },
-        { "word": "Ana će da radi.", "meaning": "Ana o să lucreze.", "note": "„Će” pentru „el” și „ea”." }
+        { "word": "Šta ćeš raditi?", "meaning": "Ce o să faci?", "note": "„Ću” pentru „eu”, „ćeš” pentru „tu”." },
+        { "word": "Ana će raditi.", "meaning": "Ana o să lucreze.", "note": "„Će” pentru „el” și „ea”." },
+        { "word": "piti", "meaning": "a bea", "note": "pijem → piti" }
       ]
     },
     {
@@ -56,37 +58,38 @@
     {
       "type": "order",
       "question": "Întreabă: „Ce o să faci?”",
-      "words": ["Šta", "ćeš", "da", "radiš?"],
+      "words": ["Šta", "ćeš", "raditi?"],
       "extraWords": ["ću"]
     },
     {
       "type": "choice",
-      "question": "Completează: „Ana ___ da pije kafu.” (Ana o să bea cafea.)",
+      "question": "Completează: „Ana ___ piti kafu.” (Ana o să bea cafea.)",
       "options": ["će", "ću", "ćeš"],
       "answer": "će"
     },
     {
       "type": "order",
       "reverse": true,
-      "question": "Tradu: „Moj brat će da radi.”",
+      "question": "Tradu: „Moj brat će raditi.”",
       "words": ["Fratele", "meu", "o", "să", "lucreze."],
       "extraWords": ["citească."]
     },
     {
       "type": "learn",
       "words": [
-        { "word": "Neću da radim.", "meaning": "Nu o să lucrez.", "note": "„Neću” înseamnă și „nu vreau”." }
+        { "word": "Neću raditi.", "meaning": "Nu o să lucrez.", "note": "„Neću” înseamnă și „nu vreau”." },
+        { "word": "ići", "meaning": "a merge", "note": "idem → ići" }
       ]
     },
     {
       "type": "order",
       "question": "Spune în sârbă: „Nu o să beau cafea.”",
-      "words": ["Neću", "da", "pijem", "kafu."],
+      "words": ["Neću", "piti", "kafu."],
       "extraWords": ["nisam"]
     },
     {
       "type": "choice",
-      "question": "Ce înseamnă „Sutra neću da idem na posao.”?",
+      "question": "Ce înseamnă „Sutra neću ići na posao.”?",
       "options": ["Mâine nu o să merg la serviciu.", "Mâine o să merg la serviciu.", "Ieri nu am fost la serviciu."],
       "answer": "Mâine nu o să merg la serviciu."
     },
@@ -124,7 +127,7 @@
     },
     {
       "type": "choice",
-      "question": "Cineva te întreabă: „Šta ćeš da radiš za vikend?” Ce răspunzi?",
+      "question": "Cineva te întreabă: „Šta ćeš raditi za vikend?” Ce răspunzi?",
       "options": ["Idem na more.", "Juče je bilo hladno.", "Marko je bio na poslu."],
       "answer": "Idem na more."
     },
@@ -150,7 +153,7 @@
     {
       "type": "order",
       "reverse": true,
-      "question": "Tradu: „Možda ću da učim.”",
+      "question": "Tradu: „Možda ću učiti.”",
       "words": ["Poate", "o", "să", "învăț."],
       "extraWords": ["citesc."]
     },
@@ -160,14 +163,14 @@
       "pairs": [
         ["možda", "poate"],
         ["prekosutra", "poimâine"],
-        ["neću", "nu o să (eu)"],
+        ["ići", "a merge"],
         ["sledeće nedelje", "săptămâna viitoare"],
         ["sledeće godine", "anul viitor"]
       ]
     },
     {
       "type": "speak",
-      "text": "Sutra ću da učim srpski.",
+      "text": "Sutra ću učiti srpski.",
       "meaning": "Mâine o să învăț sârbă."
     }
   ]

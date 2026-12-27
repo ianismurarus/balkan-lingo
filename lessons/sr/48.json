@@ -43,7 +43,7 @@
     {
       "type": "choice",
       "question": "Vrei să știi ce a făcut Marko ieri. Ce îl întrebi?",
-      "options": ["Šta si radio juče?", "Šta si radila juče?", "Šta ćeš da radiš sutra?"],
+      "options": ["Šta si radio juče?", "Šta si radila juče?", "Šta ćeš raditi sutra?"],
       "answer": "Šta si radio juče?"
     },
     {
@@ -84,12 +84,12 @@
     {
       "type": "order",
       "question": "Spune în sârbă: „Mâine o să lucrez.”",
-      "words": ["Sutra", "ću", "da", "radim."],
+      "words": ["Sutra", "ću", "raditi."],
       "extraWords": ["sam"]
     },
     {
       "type": "choice",
-      "question": "Completează: „Šta ___ da radiš?” (Ce o să faci?)",
+      "question": "Completează: „Šta ___ raditi?” (Ce o să faci?)",
       "options": ["ćeš", "ću", "će"],
       "answer": "ćeš"
     },
