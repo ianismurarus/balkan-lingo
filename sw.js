@@ -2,7 +2,7 @@
 // Nu trebuie schimbat nimic aici când modifici codul sau adaugi lecții.
 const CACHE='reci',WAIT=3000;
 const CATALOGS=['lessons/sr/index.json']; // o limbă nouă = încă o linie
-const SHELL=['./','manifest.json','ui.json','sounds.js','kilim.svg','kilim-bar.svg','kilim-gold.svg','lessons/sr/en.json','lessons/sr/audio.json','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png'];
+const SHELL=['./','app.js','app.css','theme.js','manifest.json','ui.json','sounds.js','kilim.svg','kilim-bar.svg','kilim-gold.svg','lessons/sr/en.json','lessons/sr/audio.json','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png'];
 const scope=new URL('./',location.href);
 
 // Salvează toate lecțiile din listă, ca să meargă offline și cele nedeschise încă.
@@ -46,11 +46,16 @@ e.waitUntil(net.then(r=>r.clone()).then(r=>store(cache,key,r)).catch(()=>{}));
 const copy=await cache.match(key);
 if(!copy)return net;
 const late=new Promise(ok=>setTimeout(ok,WAIT,copy));
-return Promise.race([net.then(r=>r.status>=500?copy:r,()=>copy),late]);
+return Promise.race([net.then(r=>good(key,r)||r.type==='opaqueredirect'?r:copy,()=>copy),late]);
 }
 
+// Un răspuns e bun doar dacă are tipul așteptat; altfel o pagină de eroare ar putea lua locul unui sunet sau al unei lecții.
+// Un fel nou de fișier = încă un tip aici.
+const TYPES={mp3:/^audio\//,json:/json/,js:/javascript/,css:/^text\/css/,svg:/^image\/svg/,png:/^image\/png/};
+const good=(key,r)=>r.status===200&&!r.redirected&&(TYPES[key.split('.').pop()]||/^text\/html/).test(r.headers.get('content-type')||'');
 async function store(cache,key,r){
-if(!r.ok)return;
-await cache.put(key,r.clone());
-if(CATALOGS.some(c=>new URL(c,scope).href===key))await saveLessons(cache,key,await r.json(),true);
+if(!good(key,r))return;
+const list=key.endsWith('.json')&&await r.clone().json(); // un JSON stricat nu se salvează
+await cache.put(key,r);
+if(CATALOGS.some(c=>new URL(c,scope).href===key))await saveLessons(cache,key,list,true);
 }

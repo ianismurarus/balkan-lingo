@@ -1,0 +1,10 @@
+# Reguli de securitate pentru Netlify: rulează numai codul nostru și se vorbește numai cu Firebase-ul nostru.
+# Dacă schimbi proiectul Firebase sau adaugi alt serviciu, actualizează connect-src.
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src blob:; connect-src 'self' https://firestore.googleapis.com/v1/projects/balkan-lingo/databases/ https://identitytoolkit.googleapis.com/v1/accounts:signUp https://securetoken.googleapis.com/v1/token; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin
+  Permissions-Policy: camera=(), geolocation=(), payment=(), usb=(), serial=(), bluetooth=(), display-capture=(), microphone=(self), web-share=(self), autoplay=(self)
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
