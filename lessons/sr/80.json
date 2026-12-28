@@ -1,0 +1,176 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "O zi la Belgrad: dimineața",
+      "pairs": [
+        ["doručak", "mic dejun"],
+        ["polako", "ușurel"],
+        ["sunce", "soare"],
+        ["šetam", "plimb"],
+        ["umoran", "obosit"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Comanzi micul dejun la cafenea. Chelnerul spune: „Izvolite.” Ce spui?",
+      "options": ["Kafu i burek sa sirom, molim.", "Sto dinara, molim.", "Vaš pasoš, molim."],
+      "answer": "Kafu i burek sa sirom, molim."
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Care este parola?”",
+      "words": ["Koja", "je", "lozinka?"],
+      "extraWords": ["koji"]
+    },
+    {
+      "type": "match",
+      "question": "Prin oraș",
+      "pairs": [
+        ["blizu", "aproape"],
+        ["daleko", "departe"],
+        ["skrenite levo", "faceți la stânga"],
+        ["most", "pod"],
+        ["centar", "centru"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Întrebi drumul și auzi: „Prva ulica desno, pet minuta pešice.” Cum ajungi?",
+      "options": ["prima stradă la dreapta, pe jos", "a doua stradă la dreapta, pe jos", "prima stradă la stânga, cu autobuzul"],
+      "answer": "prima stradă la dreapta, pe jos"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Autobus kasni ___ je velika gužva.” (Autobuzul întârzie pentru că este foarte aglomerat.)",
+      "options": ["zato što", "ali", "ili"],
+      "answer": "zato što"
+    },
+    {
+      "type": "match",
+      "question": "Un prieten nou",
+      "pairs": [
+        ["odakle", "de unde"],
+        ["prvi put", "prima dată"],
+        ["mislim", "cred"],
+        ["slažem se", "sunt de acord"],
+        ["stvarno", "serios"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Un localnic te întreabă: „Da li ti se sviđa Beograd?” Ce răspunzi?",
+      "options": ["Da, veoma mi se sviđa!", "Da, tri puta dnevno.", "Ne, ne radi."],
+      "answer": "Da, veoma mi se sviđa!"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Învăț sârbă pentru că îmi place Serbia.”",
+      "words": ["Učim", "srpski", "zato", "što", "volim", "Srbiju."],
+      "extraWords": ["zašto"],
+      "also": ["Srpski učim zato što volim Srbiju.", "Zato što volim Srbiju, učim srpski."]
+    },
+    {
+      "type": "match",
+      "question": "La telefon",
+      "pairs": [
+        ["poruka", "mesaj"],
+        ["čujemo se", "ne auzim"],
+        ["stižem", "ajung imediat"],
+        ["broj", "număr"],
+        ["čekaj", "așteaptă"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Noul tău prieten vrea să vă mai vedeți. Ce îi spui?",
+      "options": ["Pošalji mi poruku!", "Ukrali su mi telefon.", "Zovite lekara!"],
+      "answer": "Pošalji mi poruku!"
+    },
+    {
+      "type": "match",
+      "question": "Meciul",
+      "pairs": [
+        ["utakmica", "meci"],
+        ["tim", "echipă"],
+        ["navijam", "țin cu"],
+        ["pobedili smo", "am câștigat"],
+        ["nerešeno", "egal"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cine joacă diseară?”",
+      "words": ["Ko", "igra", "večeras?"],
+      "extraWords": ["gde"],
+      "also": ["Ko večeras igra?"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Navijam ___ Srbiju.” (Țin cu Serbia.)",
+      "options": ["za", "sa", "protiv"],
+      "answer": "za"
+    },
+    {
+      "type": "match",
+      "question": "Seara, la kafană",
+      "pairs": [
+        ["kafana", "restaurant tradițional"],
+        ["roštilj", "grătar"],
+        ["pesma", "cântec"],
+        ["kolo", "horă"],
+        ["svi", "toți"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Toți au băut și a venit nota. Vrei să plătești tu. Ce spui?",
+      "options": ["Ja častim!", "Šteta!", "Nije važno."],
+      "answer": "Ja častim!"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Umoran sam, ali srećan.”",
+      "words": ["Sunt", "obosit,", "dar", "fericit."],
+      "extraWords": ["trebuie"]
+    },
+    {
+      "type": "match",
+      "question": "La plecare",
+      "pairs": [
+        ["hvala na svemu", "mulțumesc pentru tot"],
+        ["nedostaješ mi", "mi-e dor de tine"],
+        ["čuvaj se", "ai grijă de tine"],
+        ["srećan put", "drum bun"],
+        ["vidimo se", "ne vedem"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Prietenul tău îți spune: „Hvala na svemu!” Ce răspunzi?",
+      "options": ["Nema na čemu, čuvaj se!", "Boli me glava.", "Imate li internet?"],
+      "answer": "Nema na čemu, čuvaj se!"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Anul viitor merg în Serbia.”",
+      "words": ["Sledeće", "godine", "idem", "u", "Srbiju."],
+      "extraWords": ["Srbiji"],
+      "also": ["Idem u Srbiju sledeće godine.", "U Srbiju idem sledeće godine.", "Idem sledeće godine u Srbiju."]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Bilo mi je lepo sa tobom.”",
+      "words": ["M-am", "simțit", "bine", "cu", "tine."],
+      "extraWords": ["mine"],
+      "also": ["Cu tine m-am simțit bine."]
+    },
+    {
+      "type": "speak",
+      "text": "Bilo je lepo u Srbiji, hvala na svemu!",
+      "meaning": "A fost frumos în Serbia, mulțumesc pentru tot!"
+    }
+  ]
+}

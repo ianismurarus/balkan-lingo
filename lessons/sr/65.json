@@ -1,0 +1,161 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["levo", "la stânga"],
+        ["desno", "la dreapta"],
+        ["pravo", "drept înainte"],
+        ["ulica", "stradă"],
+        ["stanica", "stație"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Kako da dođem do stanice?", "meaning": "Cum ajung la stație?", "note": "„Do” înseamnă „până la”. stanica → do stanice" },
+        { "word": "centar", "meaning": "centru", "note": "centar → do centra" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cum ajung la stație?”",
+      "words": ["Kako", "da", "dođem", "do", "stanice?"],
+      "extraWords": ["stanica"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Kako da ___ do stanice?” (Cum ajung la stație?)",
+      "options": ["dođem", "imam", "radim"],
+      "answer": "dođem"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Idite pravo.", "meaning": "Mergeți drept înainte." },
+        { "word": "Skrenite levo.", "meaning": "Faceți la stânga." },
+        { "word": "Skrenite desno.", "meaning": "Faceți la dreapta." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Skrenite desno.”?",
+      "options": ["Faceți la dreapta.", "Faceți la stânga.", "Mergeți drept înainte."],
+      "answer": "Faceți la dreapta."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Mergeți drept înainte.”",
+      "words": ["Idite", "pravo."],
+      "extraWords": ["skrenite"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "na semaforu", "meaning": "la semafor", "note": "semafor → na semaforu" },
+        { "word": "most", "meaning": "pod" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Na semaforu skrenite levo.” Ce faci la semafor?",
+      "options": ["fac la stânga", "fac la dreapta", "merg drept înainte"],
+      "answer": "fac la stânga"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Skrenite desno na ___.” (Faceți la dreapta la semafor.)",
+      "options": ["semaforu", "ulica", "most"],
+      "answer": "semaforu"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "blizu", "meaning": "aproape" },
+        { "word": "daleko", "meaning": "departe" },
+        { "word": "Da li je daleko?", "meaning": "Este departe?" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „departe”?",
+      "options": ["daleko", "blizu", "pravo"],
+      "answer": "daleko"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Hotelul este departe?”",
+      "words": ["Da", "li", "je", "hotel", "daleko?"],
+      "extraWords": ["blizu"],
+      "also": ["Da li je daleko hotel?"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "pet minuta pešice", "meaning": "cinci minute pe jos", "note": "Se spune și „peške”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Un turist te întreabă: „Da li je daleko?” Locul e aproape. Ce răspunzi?",
+      "options": ["Nije, pet minuta pešice.", "Da, veoma je daleko.", "Danas je petak."],
+      "answer": "Nije, pet minuta pešice."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "prva ulica levo", "meaning": "prima stradă la stânga" },
+        { "word": "druga ulica desno", "meaning": "a doua stradă la dreapta" },
+        { "word": "preko puta hotela", "meaning": "vizavi de hotel", "note": "hotel → preko puta hotela" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „prva ulica desno”?",
+      "options": ["prima stradă la dreapta", "prima stradă la stânga", "a doua stradă la dreapta"],
+      "answer": "prima stradă la dreapta"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Apoteka je preko puta hotela.”",
+      "words": ["Farmacia", "este", "vizavi", "de", "hotel."],
+      "extraWords": ["aproape"],
+      "also": ["Vizavi de hotel este farmacia."]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["prva", "prima"],
+        ["druga", "a doua"],
+        ["blizu", "aproape"],
+        ["daleko", "departe"],
+        ["preko puta", "vizavi"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Most je ___.” (Podul este aproape.)",
+      "options": ["blizu", "daleko", "levo"],
+      "answer": "blizu"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["most", "pod"],
+        ["centar", "centru"],
+        ["na semaforu", "la semafor"],
+        ["idite", "mergeți"],
+        ["minuta", "minute"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Kako da dođem do stanice?",
+      "meaning": "Cum ajung la stație?"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["fudbal", "fotbal"],
+        ["igram", "joc"],
+        ["dva", "2"],
+        ["jedan", "1"],
+        ["svi", "toți"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "utakmica", "meaning": "meci" },
+        { "word": "večeras", "meaning": "diseară" },
+        { "word": "Ko igra večeras?", "meaning": "Cine joacă diseară?", "note": "igram → igra" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cine joacă diseară?”",
+      "words": ["Ko", "igra", "večeras?"],
+      "extraWords": ["danas"],
+      "also": ["Ko večeras igra?"]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Utakmica je večeras.”?",
+      "options": ["Meciul este diseară.", "Meciul este mâine.", "Meciul a fost ieri."],
+      "answer": "Meciul este diseară."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Gledamo utakmicu.", "meaning": "Ne uităm la meci.", "note": "utakmica → utakmicu" },
+        { "word": "Srbija igra protiv Rumunije.", "meaning": "Serbia joacă împotriva României.", "note": "„Protiv” înseamnă „împotriva”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Večeras ___ utakmicu.” (Diseară ne uităm la meci.)",
+      "options": ["gledamo", "gledao", "igra"],
+      "answer": "gledamo"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Srbija igra ___ Rumunije.” (Serbia joacă împotriva României.)",
+      "options": ["protiv", "pored", "bez"],
+      "answer": "protiv"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "tim", "meaning": "echipă" },
+        { "word": "igrač", "meaning": "jucător" },
+        { "word": "Gol!", "meaning": "Gol!" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „echipă”?",
+      "options": ["tim", "igrač", "utakmica"],
+      "answer": "tim"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „On je najbolji igrač.”",
+      "words": ["El", "este", "cel", "mai", "bun", "jucător."],
+      "extraWords": ["echipă"],
+      "also": ["Cel mai bun jucător este el."]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["utakmica", "meci"],
+        ["tim", "echipă"],
+        ["igrač", "jucător"],
+        ["večeras", "diseară"],
+        ["protiv", "împotriva"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Za koga navijaš?", "meaning": "Cu cine ții?" },
+        { "word": "Navijam za Srbiju.", "meaning": "Țin cu Serbia.", "note": "navijaš → navijam" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cu cine ții?”",
+      "words": ["Za", "koga", "navijaš?"],
+      "extraWords": ["ko"]
+    },
+    {
+      "type": "choice",
+      "question": "Un prieten te întreabă: „Za koga navijaš?” Ce răspunzi?",
+      "options": ["Navijam za Srbiju.", "Radim u bolnici.", "Volim čaj."],
+      "answer": "Navijam za Srbiju."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Koji je rezultat?", "meaning": "Care este scorul?" },
+        { "word": "dva prema jedan", "meaning": "doi la unu" },
+        { "word": "nerešeno", "meaning": "egal" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Care este scorul?”",
+      "words": ["Koji", "je", "rezultat?"],
+      "extraWords": ["igra"]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Rezultat je tri prema dva za Srbiju.” Care e scorul?",
+      "options": ["3–2", "2–1", "2–2"],
+      "answer": "3–2"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Pobedili smo!", "meaning": "Am câștigat!" },
+        { "word": "Izgubili smo.", "meaning": "Am pierdut.", "note": "izgubio sam → izgubili smo" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Echipa ta a câștigat finala. Ce strigi?",
+      "options": ["Pobedili smo!", "Izgubili smo.", "Nerešeno je."],
+      "answer": "Pobedili smo!"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Izgubili smo utakmicu.”",
+      "words": ["Am", "pierdut", "meciul."],
+      "extraWords": ["câștigat"]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["pobedili smo", "am câștigat"],
+        ["izgubili smo", "am pierdut"],
+        ["nerešeno", "egal"],
+        ["rezultat", "scor"],
+        ["navijam", "țin cu"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Za koga navijaš?",
+      "meaning": "Cu cine ții?"
+    }
+  ]
+}

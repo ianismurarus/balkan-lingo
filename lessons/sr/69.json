@@ -1,0 +1,159 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["telefon", "telefon"],
+        ["punjač", "încărcător"],
+        ["treba mi", "am nevoie de"],
+        ["radi", "lucrează"],
+        ["moj", "meu"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Imate li internet?", "meaning": "Aveți internet?" },
+        { "word": "lozinka", "meaning": "parolă", "note": "Se spune și „šifra”." },
+        { "word": "Koja je lozinka?", "meaning": "Care este parola?" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Care este parola?”",
+      "words": ["Koja", "je", "lozinka?"],
+      "extraWords": ["gde"]
+    },
+    {
+      "type": "choice",
+      "question": "Ești la cafenea și vrei să intri pe internet. Ce îl întrebi pe chelner?",
+      "options": ["Koja je lozinka?", "Koliko imaš godina?", "Kuda putujete?"],
+      "answer": "Koja je lozinka?"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Internet ne radi.", "meaning": "Internetul nu merge.", "note": "„Radi” înseamnă „lucrează”, dar și „funcționează”." }
+      ]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moj telefon ne radi.”",
+      "words": ["Telefonul", "meu", "nu", "merge."],
+      "extraWords": ["încărcătorul"],
+      "also": ["Nu merge telefonul meu."]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Internet ne ___.” (Internetul nu merge.)",
+      "options": ["radi", "radim", "imam"],
+      "answer": "radi"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "baterija", "meaning": "baterie" },
+        { "word": "Baterija mi je prazna.", "meaning": "Mi s-a descărcat bateria.", "note": "Cuvânt cu cuvânt: „bateria îmi este goală”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Telefonul ți s-a stins. Ce spui?",
+      "options": ["Baterija mi je prazna.", "Čaša mi je prazna.", "Veoma sam umoran."],
+      "answer": "Baterija mi je prazna."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Mogu li da napunim telefon?", "meaning": "Pot să îmi încarc telefonul?" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Pot să îmi încarc telefonul?”",
+      "words": ["Mogu", "li", "da", "napunim", "telefon?"],
+      "extraWords": ["punjač"]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["lozinka", "parolă"],
+        ["baterija", "baterie"],
+        ["prazna", "goală"],
+        ["punjač", "încărcător"],
+        ["radi", "lucrează"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "broj", "meaning": "număr" },
+        { "word": "broj telefona", "meaning": "număr de telefon", "note": "telefon → broj telefona" },
+        { "word": "Koji je tvoj broj?", "meaning": "Care este numărul tău?" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „broj telefona”?",
+      "options": ["număr de telefon", "număr de cameră", "telefon nou"],
+      "answer": "număr de telefon"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Care este numărul tău?”",
+      "words": ["Koji", "je", "tvoj", "broj?"],
+      "extraWords": ["koja"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Koji je tvoj broj ___?” (Care este numărul tău de telefon?)",
+      "options": ["telefona", "telefon", "lozinka"],
+      "answer": "telefona"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "SIM kartica", "meaning": "cartelă SIM" },
+        { "word": "Nemam signal.", "meaning": "Nu am semnal." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Nemam signal.”?",
+      "options": ["Nu am semnal.", "Nu am telefon.", "Nu am internet."],
+      "answer": "Nu am semnal."
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Treba mi SIM kartica.”",
+      "words": ["Am", "nevoie", "de", "o", "cartelă", "SIM."],
+      "extraWords": ["baterie"]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Nemam internet. Koja je lozinka?” Ce vrea omul?",
+      "options": ["parola", "un încărcător", "numărul tău"],
+      "answer": "parola"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["broj", "număr"],
+        ["kartica", "card"],
+        ["signal", "semnal"],
+        ["internet", "internet"],
+        ["nemam", "nu am"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Koja je lozinka?",
+      "meaning": "Care este parola?"
+    }
+  ]
+}

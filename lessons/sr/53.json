@@ -1,0 +1,171 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["on", "el"],
+        ["ona", "ea"],
+        ["idemo", "mergem"],
+        ["ovde", "aici"],
+        ["tamo", "acolo"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "mi smo", "meaning": "noi suntem" },
+        { "word": "vi ste", "meaning": "voi sunteți", "note": "Este și forma politicoasă: „dumneavoastră sunteți”." },
+        { "word": "oni su", "meaning": "ei sunt", "note": "Când sunt numai femei, spui „one su”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „oni su”?",
+      "options": ["ei sunt", "noi suntem", "voi sunteți"],
+      "answer": "ei sunt"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Mi smo prijatelji.", "meaning": "Noi suntem prieteni." },
+        { "word": "Gde ste?", "meaning": "Unde sunteți?", "note": "Pe cineva apropiat îl întrebi „Gde si?”." },
+        { "word": "Oni su kod kuće.", "meaning": "Ei sunt acasă." }
+      ]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["mi smo", "noi suntem"],
+        ["vi ste", "voi sunteți"],
+        ["oni su", "ei sunt"],
+        ["ja sam", "eu sunt"],
+        ["on je", "el este"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Moji roditelji ___ u Beogradu.” (Părinții mei sunt la Belgrad.)",
+      "options": ["su", "smo", "je"],
+      "answer": "su"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Noi suntem acasă.”",
+      "words": ["Mi", "smo", "kod", "kuće."],
+      "extraWords": ["su"]
+    },
+    {
+      "type": "learn",
+      "question": "Verbul „a lucra”, la plural",
+      "words": [
+        { "word": "Mi radimo.", "meaning": "Noi lucrăm." },
+        { "word": "Vi radite.", "meaning": "Voi lucrați.", "note": "Politicos sau către mai mulți oameni." },
+        { "word": "Oni rade.", "meaning": "Ei lucrează.", "note": "ja radim, ti radiš, on radi, mi radimo, vi radite, oni rade" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Mi ___ u bolnici.” (Noi lucrăm la spital.)",
+      "options": ["radimo", "rade", "radite"],
+      "answer": "radimo"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Părinții mei lucrează.”",
+      "words": ["Moji", "roditelji", "rade."],
+      "extraWords": ["radi"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Mi živimo ovde.", "meaning": "Noi locuim aici." },
+        { "word": "Gde živite?", "meaning": "Unde locuiți?", "note": "Politicos sau către mai mulți oameni." },
+        { "word": "Oni žive tamo.", "meaning": "Ei locuiesc acolo." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Vorbești politicos cu un domn. Ce îl întrebi?",
+      "options": ["Gde živite?", "Gde živiš?", "Gde žive?"],
+      "answer": "Gde živite?"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moji prijatelji žive ovde.”",
+      "words": ["Prietenii", "mei", "locuiesc", "aici."],
+      "extraWords": ["acolo"],
+      "also": ["Aici locuiesc prietenii mei."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Oni uče.", "meaning": "Ei învață.", "note": "ja učim, oni uče" },
+        { "word": "Deca idu u školu.", "meaning": "Copiii merg la școală.", "note": "ja idem, oni idu" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Moji roditelji ___ na posao.” (Părinții mei merg la serviciu.)",
+      "options": ["idu", "idemo", "idem"],
+      "answer": "idu"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Oni uče srpski.”?",
+      "options": ["Ei învață sârbă.", "Noi învățăm sârbă.", "Ei nu vorbesc sârbă."],
+      "answer": "Ei învață sârbă."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "naš", "meaning": "nostru" },
+        { "word": "Ovo je naš sin.", "meaning": "Acesta este fiul nostru." },
+        { "word": "Naša kuća je mala.", "meaning": "Casa noastră este mică.", "note": "naš → naša" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ovo je ___ ćerka.” (Aceasta este fiica noastră.)",
+      "options": ["naša", "naš", "moj"],
+      "answer": "naša"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Naša kuća je velika.”",
+      "words": ["Casa", "noastră", "este", "mare."],
+      "extraWords": ["mică"]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Acesta este orașul nostru.”",
+      "words": ["Ovo", "je", "naš", "grad."],
+      "extraWords": ["naša"]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Naša deca su u školi.” Unde sunt copiii?",
+      "options": ["la școală", "la bunica", "la serviciu"],
+      "answer": "la școală"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["radimo", "noi lucrăm"],
+        ["rade", "ei lucrează"],
+        ["živimo", "noi locuim"],
+        ["idu", "ei merg"],
+        ["uče", "ei învață"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Mi živimo ovde.",
+      "meaning": "Noi locuim aici."
+    }
+  ]
+}

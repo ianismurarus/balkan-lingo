@@ -1,0 +1,164 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["lep", "frumos"],
+        ["večeras", "diseară"],
+        ["oči", "ochi"],
+        ["ne mogu", "nu pot"],
+        ["zašto da ne", "de ce nu"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Lepo izgledaš.", "meaning": "Arăți bine." },
+        { "word": "Imaš lep osmeh.", "meaning": "Ai un zâmbet frumos." },
+        { "word": "Lepo govoriš srpski!", "meaning": "Vorbești bine sârba!" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Fă un compliment: „Ai un zâmbet frumos.”",
+      "words": ["Imaš", "lep", "osmeh."],
+      "extraWords": ["ima"]
+    },
+    {
+      "type": "choice",
+      "question": "Un sârb îți face un compliment pentru felul în care vorbești. Ce auzi?",
+      "options": ["Lepo govoriš srpski!", "Imaš lep osmeh.", "Lepo izgledaš."],
+      "answer": "Lepo govoriš srpski!"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Lepo ___.” (Arăți bine.)",
+      "options": ["izgledaš", "izgleda", "imaš"],
+      "answer": "izgledaš"
+    },
+    {
+      "type": "choice",
+      "question": "Cineva îți spune: „Imaš lep osmeh.” Ce răspunzi?",
+      "options": ["Hvala, i ti!", "Hitno je!", "Nema na čemu."],
+      "answer": "Hvala, i ti!"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Da li si slobodna večeras?", "meaning": "Ești liberă diseară?", "note": "Așa întrebi o femeie." },
+        { "word": "Da li si slobodan večeras?", "meaning": "Ești liber diseară?", "note": "Așa întrebi un bărbat." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Vrei să o inviți pe Ana în oraș. Ce o întrebi mai întâi?",
+      "options": ["Da li si slobodna večeras?", "Da li si slobodan večeras?", "Da li ujeda?"],
+      "answer": "Da li si slobodna večeras?"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Marko, da li si ___ sutra?” (Marko, ești liber mâine?)",
+      "options": ["slobodan", "slobodna", "umorna"],
+      "answer": "slobodan"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Hoćeš li da izađemo?", "meaning": "Vrei să ieșim?" },
+        { "word": "sa mnom", "meaning": "cu mine" },
+        { "word": "sa tobom", "meaning": "cu tine" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Vrei să ieșim?”",
+      "words": ["Hoćeš", "li", "da", "izađemo?"],
+      "extraWords": ["idem"]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „sa mnom”?",
+      "options": ["cu mine", "cu tine", "fără mine"],
+      "answer": "cu mine"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Hoćeš li na kafu sa ___?” (Vrei la o cafea cu mine?)",
+      "options": ["mnom", "tobom", "mene"],
+      "answer": "mnom"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Rado!", "meaning": "Cu drag!" },
+        { "word": "Nažalost, ne mogu.", "meaning": "Din păcate, nu pot." },
+        { "word": "drugi put", "meaning": "altă dată" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te invită la film, dar lucrezi. Cum refuzi politicos?",
+      "options": ["Nažalost, ne mogu. Drugi put!", "Rado! Vidimo se.", "Ne volim te."],
+      "answer": "Nažalost, ne mogu. Drugi put!"
+    },
+    {
+      "type": "choice",
+      "question": "Ana te întreabă: „Hoćeš li da izađemo?” Vrei foarte mult. Ce răspunzi?",
+      "options": ["Rado!", "Šteta!", "Drugi put."],
+      "answer": "Rado!"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["sa mnom", "cu mine"],
+        ["sa tobom", "cu tine"],
+        ["rado", "cu drag"],
+        ["nažalost", "din păcate"],
+        ["osmeh", "zâmbet"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Bilo mi je lepo sa tobom.", "meaning": "M-am simțit bine cu tine." },
+        { "word": "Nedostaješ mi.", "meaning": "Mi-e dor de tine." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Mi-e dor de tine.”",
+      "words": ["Nedostaješ", "mi."],
+      "extraWords": ["me"]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Bilo mi je lepo sa tobom.”?",
+      "options": ["M-am simțit bine cu tine.", "Mi-e dor de tine.", "Arăți bine."],
+      "answer": "M-am simțit bine cu tine."
+    },
+    {
+      "type": "choice",
+      "question": "Primești mesajul: „Bilo mi je lepo. Kada se vidimo?” Ce vrea persoana?",
+      "options": ["să vă vedeți din nou", "să nu mai vorbiți", "să plătească nota"],
+      "answer": "să vă vedeți din nou"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["slobodan", "liber"],
+        ["slobodna", "liberă"],
+        ["izađemo", "să ieșim"],
+        ["drugi put", "altă dată"],
+        ["nedostaješ mi", "mi-e dor de tine"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Hoćeš li da izađemo?",
+      "meaning": "Vrei să ieșim?"
+    }
+  ]
+}

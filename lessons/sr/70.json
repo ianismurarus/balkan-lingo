@@ -1,0 +1,156 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["pomoć", "ajutor"],
+        ["policija", "poliție"],
+        ["novčanik", "portofel"],
+        ["auto", "mașină"],
+        ["ne radi", "nu merge"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Izgubio sam pasoš.", "meaning": "Mi-am pierdut pașaportul.", "note": "Așa spune un bărbat." },
+        { "word": "Izgubila sam pasoš.", "meaning": "Mi-am pierdut pașaportul.", "note": "Așa spune o femeie." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ana și-a pierdut pașaportul. Ce spune la poliție?",
+      "options": ["Izgubila sam pasoš.", "Izgubio sam pasoš.", "Nosim pasoš."],
+      "answer": "Izgubila sam pasoš."
+    },
+    {
+      "type": "order",
+      "question": "Ești Marko. Spune în sârbă: „Mi-am pierdut cheia.”",
+      "words": ["Izgubio", "sam", "ključ."],
+      "extraWords": ["izgubila"],
+      "also": ["Ključ sam izgubio."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Možete li da mi pomognete?", "meaning": "Mă puteți ajuta?", "note": "„Pomognete” este forma lui „pomoći” (a ajuta)." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă politicos: „Mă puteți ajuta?”",
+      "words": ["Možete", "li", "da", "mi", "pomognete?"],
+      "extraWords": ["pomoć"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Možete li da ___ pomognete?” (Mă puteți ajuta?)",
+      "options": ["mi", "me", "ja"],
+      "answer": "mi"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Pokvario mi se auto.", "meaning": "Mi s-a stricat mașina." },
+        { "word": "Klima ne radi.", "meaning": "Aerul condiționat nu merge." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Pokvario mi se auto.”?",
+      "options": ["Mi s-a stricat mașina.", "Mi-au furat mașina.", "Mașina mea este nouă."],
+      "answer": "Mi s-a stricat mașina."
+    },
+    {
+      "type": "choice",
+      "question": "În camera de hotel este foarte cald. Ce spui la recepție?",
+      "options": ["Klima ne radi.", "Pokvario mi se auto.", "Hladno mi je."],
+      "answer": "Klima ne radi."
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Pokvario mi se ___.” (Mi s-a stricat telefonul.)",
+      "options": ["telefon", "lozinka", "klima"],
+      "answer": "telefon"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Kasnim.", "meaning": "Întârzii." },
+        { "word": "Voz kasni.", "meaning": "Trenul întârzie.", "note": "kasnim → kasni" }
+      ]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Autobus kasni deset minuta.”",
+      "words": ["Autobuzul", "întârzie", "zece", "minute."],
+      "extraWords": ["trenul"]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Trenul întârzie.”",
+      "words": ["Voz", "kasni."],
+      "extraWords": ["kasnim"],
+      "also": ["Kasni voz."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Šta se desilo?", "meaning": "Ce s-a întâmplat?" },
+        { "word": "Ukrali su mi novčanik.", "meaning": "Mi-au furat portofelul." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Un polițist te întreabă: „Šta se desilo?” Ce răspunzi?",
+      "options": ["Ukrali su mi novčanik.", "Danas je utorak.", "Idem u teretanu."],
+      "answer": "Ukrali su mi novčanik."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Mi-au furat telefonul.”",
+      "words": ["Ukrali", "su", "mi", "telefon."],
+      "extraWords": ["me"],
+      "also": ["Telefon su mi ukrali."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "policijska stanica", "meaning": "secție de poliție", "note": "„Stanica” înseamnă „stație”." },
+        { "word": "ambasada", "meaning": "ambasadă" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „policijska stanica”?",
+      "options": ["secție de poliție", "ambasadă", "farmacie"],
+      "answer": "secție de poliție"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Gde je policijska stanica?”",
+      "words": ["Unde", "este", "secția", "de", "poliție?"],
+      "extraWords": ["ambasada?"],
+      "also": ["Secția de poliție unde este?"]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["kasnim", "întârzii"],
+        ["klima", "aer condiționat"],
+        ["ukrali su", "au furat"],
+        ["ambasada", "ambasadă"],
+        ["policijska stanica", "secție de poliție"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Možete li da mi pomognete?",
+      "meaning": "Mă puteți ajuta?"
+    }
+  ]
+}

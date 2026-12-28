@@ -1,5 +1,5 @@
 {
-  "names": ["Ana", "Rumunije", "Engleske", "Beograd", "Beogradu", "Marko", "Srbija", "Srbiji", "Srbiju", "Serbia"],
+  "names": ["Ana", "Rumunije", "Engleske", "Beograd", "Beogradu", "Marko", "Srbija", "Srbiji", "Srbiju", "Serbia", "Bobi", "Belgrad", "Belgradul", "SIM", "Anu", "România", "României"],
   "chapters": [
     {
       "title": "Capitolul 1: Primii pași",
@@ -77,6 +77,58 @@
         { "id": "46", "title": "În vizită" },
         { "id": "47", "title": "Sărbători" },
         { "id": "48", "title": "Recapitulare generală" }
+      ]
+    },
+    {
+      "title": "Capitolul 7: Oameni",
+      "lessons": [
+        { "id": "49", "title": "Familia mare" },
+        { "id": "50", "title": "Cum arată?" },
+        { "id": "51", "title": "Cum e ca om?" },
+        { "id": "52", "title": "Ce lucrezi?" },
+        { "id": "53", "title": "Noi și ei" },
+        { "id": "54", "title": "Animale de companie" },
+        { "id": "55", "title": "Facem cunoștință" },
+        { "id": "56", "title": "Recapitulare generală" }
+      ]
+    },
+    {
+      "title": "Capitolul 8: Corp și emoții",
+      "lessons": [
+        { "id": "57", "title": "Corpul" },
+        { "id": "58", "title": "Ce te doare?" },
+        { "id": "59", "title": "La doctor" },
+        { "id": "60", "title": "La farmacie" },
+        { "id": "61", "title": "Cum te simți?" },
+        { "id": "62", "title": "Sport și mișcare" },
+        { "id": "63", "title": "Sfaturi" },
+        { "id": "64", "title": "Recapitulare generală" }
+      ]
+    },
+    {
+      "title": "Capitolul 9: La drum",
+      "lessons": [
+        { "id": "65", "title": "Cum ajung acolo?" },
+        { "id": "66", "title": "La graniță" },
+        { "id": "67", "title": "Cu mașina" },
+        { "id": "68", "title": "La plajă" },
+        { "id": "69", "title": "Internet și telefon" },
+        { "id": "70", "title": "Ceva nu merge" },
+        { "id": "71", "title": "Care e mai bun?" },
+        { "id": "72", "title": "Recapitulare generală" }
+      ]
+    },
+    {
+      "title": "Capitolul 10: Ca localnicii",
+      "lessons": [
+        { "id": "73", "title": "Ce părere ai?" },
+        { "id": "74", "title": "De ce?" },
+        { "id": "75", "title": "Mesaje și apeluri" },
+        { "id": "76", "title": "Vorbe de zi cu zi" },
+        { "id": "77", "title": "La kafană" },
+        { "id": "78", "title": "Fotbal cu prietenii" },
+        { "id": "79", "title": "Compliment și invitație" },
+        { "id": "80", "title": "Recapitulare generală" }
       ]
     }
   ]

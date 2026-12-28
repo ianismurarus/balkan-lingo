@@ -1,0 +1,160 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["glava", "cap"],
+        ["zub", "dinte"],
+        ["stomak", "burtă"],
+        ["leđa", "spate"],
+        ["noga", "picior"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Šta te boli?", "meaning": "Ce te doare?", "note": "Politicos: „Šta vas boli?”." },
+        { "word": "Boli me glava.", "meaning": "Mă doare capul.", "note": "„Boli me” înseamnă „mă doare”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Ce te doare?”",
+      "words": ["Šta", "te", "boli?"],
+      "extraWords": ["si"]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Boli me glava.”?",
+      "options": ["Mă doare capul.", "Mă doare burta.", "Mă spăl pe dinți."],
+      "answer": "Mă doare capul."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Boli me zub.", "meaning": "Mă doare un dinte." },
+        { "word": "grlo", "meaning": "gât" },
+        { "word": "Boli me grlo.", "meaning": "Mă doare gâtul." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „___ me stomak.” (Mă doare burta.)",
+      "options": ["Boli", "Imam", "Volim"],
+      "answer": "Boli"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Mă doare gâtul.”",
+      "words": ["Boli", "me", "grlo."],
+      "extraWords": ["zub"],
+      "also": ["Grlo me boli."]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Boli me zub.” Ce îl doare pe om?",
+      "options": ["un dinte", "gâtul", "capul"],
+      "answer": "un dinte"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Bole me leđa.", "meaning": "Mă doare spatele.", "note": "La plural, „boli” devine „bole”." },
+        { "word": "Bole me noge.", "meaning": "Mă dor picioarele.", "note": "noga → noge" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „___ me noge.” (Mă dor picioarele.)",
+      "options": ["Bole", "Boli", "Perem"],
+      "answer": "Bole"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Bole me leđa.”",
+      "words": ["Mă", "doare", "spatele."],
+      "extraWords": ["burta"],
+      "also": ["Spatele mă doare."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Da li te boli glava?", "meaning": "Te doare capul?" },
+        { "word": "Ovde me boli.", "meaning": "Aici mă doare." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Medicul te întreabă: „Šta vas boli?” Arăți cu degetul. Ce spui?",
+      "options": ["Ovde me boli.", "Šta te boli?", "Dobro sam, hvala."],
+      "answer": "Ovde me boli."
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Te doare gâtul?”",
+      "words": ["Da", "li", "te", "boli", "grlo?"],
+      "extraWords": ["me"],
+      "also": ["Da li te grlo boli?"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Jako me boli.", "meaning": "Mă doare tare.", "note": "„Jako” înseamnă aici „tare”." },
+        { "word": "Malo me boli.", "meaning": "Mă doare puțin." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Jako me boli.”?",
+      "options": ["Mă doare tare.", "Mă doare puțin.", "Nu mă doare."],
+      "answer": "Mă doare tare."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Od kada te boli?", "meaning": "De când te doare?" },
+        { "word": "Od juče.", "meaning": "De ieri." },
+        { "word": "Već tri dana.", "meaning": "De trei zile.", "note": "„Već” înseamnă „deja”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Medicul te întreabă: „Od kada vas boli?” Ce răspunzi?",
+      "options": ["Od juče.", "Jako me boli.", "Ostajem tri dana."],
+      "answer": "Od juče."
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Već dva dana me boli stomak.”",
+      "words": ["De", "două", "zile", "mă", "doare", "burta."],
+      "extraWords": ["trei"],
+      "also": ["Mă doare burta de două zile.", "Burta mă doare de două zile.", "Mă doare de două zile burta."]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „De când te doare capul?”",
+      "words": ["Od", "kada", "te", "boli", "glava?"],
+      "extraWords": ["gde"],
+      "also": ["Od kada te glava boli?"]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["boli me", "mă doare"],
+        ["grlo", "gât"],
+        ["jako", "tare"],
+        ["od juče", "de ieri"],
+        ["već", "deja"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Boli me glava.",
+      "meaning": "Mă doare capul."
+    }
+  ]
+}

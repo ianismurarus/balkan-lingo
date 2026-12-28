@@ -1,0 +1,160 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["fudbal", "fotbal"],
+        ["igram", "joc"],
+        ["šetam", "plimb"],
+        ["umoran", "obosit"],
+        ["voda", "apă"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "trčim", "meaning": "alerg" },
+        { "word": "plivam", "meaning": "înot" },
+        { "word": "treniram", "meaning": "mă antrenez" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „plivam”?",
+      "options": ["înot", "alerg", "mă antrenez"],
+      "answer": "înot"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „alerg”?",
+      "options": ["trčim", "plivam", "treniram"],
+      "answer": "trčim"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "park", "meaning": "parc" },
+        { "word": "Trčim u parku.", "meaning": "Alerg în parc.", "note": "park → u parku" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Alerg în parc.”",
+      "words": ["Trčim", "u", "parku."],
+      "extraWords": ["park"]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Ujutru trčim u parku.”",
+      "words": ["Dimineața", "alerg", "în", "parc."],
+      "extraWords": ["oraș"],
+      "also": ["Alerg în parc dimineața.", "Alerg dimineața în parc."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "bicikl", "meaning": "bicicletă" },
+        { "word": "Vozim bicikl.", "meaning": "Merg cu bicicleta.", "note": "„Vozim” înseamnă „conduc”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Leti ___ bicikl.” (Vara merg cu bicicleta.)",
+      "options": ["vozim", "idem", "trčim"],
+      "answer": "vozim"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "teretana", "meaning": "sală de forță" },
+        { "word": "Idem u teretanu.", "meaning": "Merg la sală.", "note": "teretana → u teretanu" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Uveče idem u ___.” (Seara merg la sală.)",
+      "options": ["teretanu", "teretana", "park"],
+      "answer": "teretanu"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["trčim", "alerg"],
+        ["plivam", "înot"],
+        ["park", "parc"],
+        ["bicikl", "bicicletă"],
+        ["teretana", "sală de forță"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "košarka", "meaning": "baschet" },
+        { "word": "Igram košarku.", "meaning": "Joc baschet.", "note": "košarka → košarku" },
+        { "word": "Koji sport voliš?", "meaning": "Ce sport îți place?" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Koji sport voliš?” Ce răspunzi?",
+      "options": ["Volim košarku.", "Volim burek.", "Volim te."],
+      "answer": "Volim košarku."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Fratele meu a jucat baschet.”",
+      "words": ["Moj", "brat", "je", "igrao", "košarku."],
+      "extraWords": ["igram"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Treniram tri puta nedeljno.", "meaning": "Mă antrenez de trei ori pe săptămână.", "note": "dan → dnevno, nedelja → nedeljno" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Plivam dva puta ___.” (Înot de două ori pe săptămână.)",
+      "options": ["nedeljno", "dnevno", "nedelja"],
+      "answer": "nedeljno"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Znaš li da plivaš?", "meaning": "Știi să înoți?" },
+        { "word": "Ne znam da plivam.", "meaning": "Nu știu să înot." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Știi să înoți?”",
+      "words": ["Znaš", "li", "da", "plivaš?"],
+      "extraWords": ["plivam"]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Volim more. Ne znam da plivam.” Ce nu știe să facă omul?",
+      "options": ["să înoate", "să alerge", "să meargă cu bicicleta"],
+      "answer": "să înoate"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["košarka", "baschet"],
+        ["treniram", "mă antrenez"],
+        ["u parku", "în parc"],
+        ["tri puta", "de trei ori"],
+        ["vozim", "conduc"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Trčim u parku.",
+      "meaning": "Alerg în parc."
+    }
+  ]
+}

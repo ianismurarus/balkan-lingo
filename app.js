@@ -441,8 +441,9 @@ tiles.forEach(w=>{const b=el('button',w,g);b.onclick=()=>{b.disabled=true;const 
 action(t('check'),()=>{
 const got=[...line.children].map(e=>e.textContent).join(' '),want=c.words.join(' ');
 if(!got){say('',t('tapWords'));return}
-const ok=got===right.join(' ');
-done(ok,t(ok?'correct':'wrong'),ok?want:t('answer',{answer:want}));
+// „also”: alte ordini la fel de corecte ale acelorași cuvinte.
+const hit=[want,...(c.also||[])].find(s=>s.split(' ').map(w=>tile(w,c)).join(' ')===got);
+done(!!hit,t(hit?'correct':'wrong'),hit||t('answer',{answer:want}));
 });
 },
 // Nu se pune niciodată ca greșeală: poți sări peste el, iar recunoașterea vocii se poate înșela.
@@ -780,6 +781,7 @@ question:T(x.question),
 // „reverse”: traduci din sârbă, deci cuvintele de așezat sunt în limba ta
 words:x.reverse?T(x.words.join(' ')).split(' '):x.words?.map(w=>x.type==='learn'?{...w,word:W(w.word),meaning:T(w.meaning),note:T(w.note)}:W(w)),
 extraWords:x.extraWords?.map(x.reverse?T:W),
+also:x.also?.map(x.reverse?T:W),
 pairs:x.pairs?.map(([a,b])=>[W(a),T(b)]),
 options:x.options?.map(O),
 answer:x.answer&&O(x.answer),

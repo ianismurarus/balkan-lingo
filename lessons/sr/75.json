@@ -1,0 +1,155 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["broj", "număr"],
+        ["telefon", "telefon"],
+        ["sada", "acum"],
+        ["sutra", "mâine"],
+        ["zašto", "de ce"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "poruka", "meaning": "mesaj" },
+        { "word": "Pošalji mi poruku!", "meaning": "Trimite-mi un mesaj!", "note": "poruka → poruku" },
+        { "word": "Poslaću ti poruku.", "meaning": "O să îți trimit un mesaj.", "note": "Ca „ja ću”, dar „ću” se lipește de verb: poslati → poslaću." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Pošalji ___ poruku!” (Trimite-mi un mesaj!)",
+      "options": ["mi", "me", "ja"],
+      "answer": "mi"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „O să îți trimit un mesaj.”",
+      "words": ["Poslaću", "ti", "poruku."],
+      "extraWords": ["poruka"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Pozovi me!", "meaning": "Sună-mă!" },
+        { "word": "Čujemo se!", "meaning": "Ne auzim!", "note": "Așa închei un apel sau îți iei rămas-bun." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Termini de vorbit la telefon cu un prieten. Ce spui?",
+      "options": ["Čujemo se!", "Dobro došli!", "Ko je to?"],
+      "answer": "Čujemo se!"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Pozovi me!”",
+      "options": ["Sună-mă!", "Trimite-mi un mesaj!", "Ne auzim!"],
+      "answer": "Sună-mă!"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Halo?", "meaning": "Alo?" },
+        { "word": "Ovde Marko.", "meaning": "Sunt Marko.", "note": "Așa te prezinți la telefon." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Prezintă-te la telefon: „Sunt Ana.”",
+      "words": ["Ovde", "Ana."],
+      "extraWords": ["tamo"],
+      "also": ["Ana ovde."]
+    },
+    {
+      "type": "choice",
+      "question": "La telefon auzi: „Halo? Ko je to?” Ce răspunzi?",
+      "options": ["Dobar dan, ovde Ana.", "Ovde me boli.", "Ana je u školi."],
+      "answer": "Dobar dan, ovde Ana."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ne čujem te.", "meaning": "Nu te aud." },
+        { "word": "Čekaj malo!", "meaning": "Așteaptă puțin!" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Semnalul e slab și vocea se întrerupe. Ce spui?",
+      "options": ["Ne čujem te.", "Ne volim te.", "Ne slažem se."],
+      "answer": "Ne čujem te."
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Čekaj malo!”",
+      "options": ["Așteaptă puțin!", "Vorbește încet!", "Mănâncă puțin!"],
+      "answer": "Așteaptă puțin!"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ne mogu sada da pričam.", "meaning": "Nu pot vorbi acum.", "note": "„Pričam” înseamnă „vorbesc”." },
+        { "word": "Zvaću te sutra.", "meaning": "Te sun mâine.", "note": "zvati → zvaću" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Te sun mâine.”",
+      "words": ["Zvaću", "te", "sutra."],
+      "extraWords": ["juče"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ne ___ sada da pričam.” (Nu pot vorbi acum.)",
+      "options": ["mogu", "moram", "volim"],
+      "answer": "mogu"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Ne mogu sada da pričam.”",
+      "words": ["Nu", "pot", "vorbi", "acum."],
+      "extraWords": ["mâine"],
+      "also": ["Acum nu pot vorbi."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Stižem!", "meaning": "Ajung imediat!" },
+        { "word": "Stižem za pet minuta.", "meaning": "Ajung în cinci minute." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Un prieten te așteaptă și îți scrie: „Gde si?” Ești aproape. Ce răspunzi?",
+      "options": ["Stižem za pet minuta!", "Kasnim dva sata.", "Dobro sam."],
+      "answer": "Stižem za pet minuta!"
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Ne mogu sada da pričam, poslaću ti poruku.” Ce o să facă omul?",
+      "options": ["o să trimită un mesaj", "o să sune mâine", "o să vină acum"],
+      "answer": "o să trimită un mesaj"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["poruka", "mesaj"],
+        ["pozovi me", "sună-mă"],
+        ["čujemo se", "ne auzim"],
+        ["čekaj", "așteaptă"],
+        ["stižem", "ajung imediat"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Poslaću ti poruku.",
+      "meaning": "O să îți trimit un mesaj."
+    }
+  ]
+}

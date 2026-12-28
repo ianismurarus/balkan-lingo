@@ -1,0 +1,147 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["umoran", "obosit"],
+        ["bolestan", "bolnav"],
+        ["voće", "fructe"],
+        ["voda", "apă"],
+        ["brzo", "repede"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Pij vodu!", "meaning": "Bea apă!", "note": "pijem → pij" },
+        { "word": "Jedi voće!", "meaning": "Mănâncă fructe!", "note": "jedem → jedi" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Jedi voće!”",
+      "options": ["Mănâncă fructe!", "Bea apă!", "Cumpără fructe!"],
+      "answer": "Mănâncă fructe!"
+    },
+    {
+      "type": "order",
+      "question": "Dă un sfat: „Bea ceai!”",
+      "words": ["Pij", "čaj!"],
+      "extraWords": ["pijem"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Odmori se!", "meaning": "Odihnește-te!" },
+        { "word": "Spavaj!", "meaning": "Dormi!", "note": "Politicos sau către mai mulți: „Spavajte!”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Un prieten îți spune: „Veoma sam umoran.” Ce îl sfătuiești?",
+      "options": ["Odmori se!", "Srećan rođendan!", "Hajdemo na koncert!"],
+      "answer": "Odmori se!"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Moram da radim.", "meaning": "Trebuie să lucrez." },
+        { "word": "Moraš da spavaš.", "meaning": "Trebuie să dormi.", "note": "moram → moraš" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „___ da učim.” (Trebuie să învăț.)",
+      "options": ["Moram", "Moraš", "Mogu"],
+      "answer": "Moram"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Trebuie să bei apă.”",
+      "words": ["Moraš", "da", "piješ", "vodu."],
+      "extraWords": ["moram"]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Ne mogu, moram da radim.”",
+      "words": ["Nu", "pot,", "trebuie", "să", "lucrez."],
+      "extraWords": ["azi"],
+      "also": ["Trebuie să lucrez, nu pot."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Nemoj da radiš danas!", "meaning": "Nu lucra azi!", "note": "Așa sfătuiești pe cineva să nu facă ceva." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „___ da piješ vino!” (Nu bea vin!)",
+      "options": ["Nemoj", "Moraš", "Nemam"],
+      "answer": "Nemoj"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Idi kod lekara!", "meaning": "Mergi la medic!", "note": "idem → idi" },
+        { "word": "Ne brini!", "meaning": "Nu-ți face griji!" },
+        { "word": "Sve će biti u redu.", "meaning": "Totul o să fie bine." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Prietena ta are emoții înainte de un examen. Cum o liniștești?",
+      "options": ["Ne brini, sve će biti u redu.", "Nemoj da spavaš!", "Zovite hitnu pomoć!"],
+      "answer": "Ne brini, sve će biti u redu."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Totul o să fie bine.”",
+      "words": ["Sve", "će", "biti", "u", "redu."],
+      "extraWords": ["ću"]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Idi kod lekara!”",
+      "options": ["Mergi la medic!", "Mergi acasă!", "Chemați un medic!"],
+      "answer": "Mergi la medic!"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Čuvaj se!", "meaning": "Ai grijă de tine!" },
+        { "word": "Nazdravlje!", "meaning": "Sănătate!", "note": "Se spune când cineva strănută." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva strănută lângă tine. Ce spui?",
+      "options": ["Nazdravlje!", "Živeli!", "Dobro došli!"],
+      "answer": "Nazdravlje!"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Čuvaj se!”",
+      "options": ["Ai grijă de tine!", "Odihnește-te!", "Nu-ți face griji!"],
+      "answer": "Ai grijă de tine!"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["pij", "bea"],
+        ["jedi", "mănâncă"],
+        ["spavaj", "dormi"],
+        ["moraš", "tu trebuie să"],
+        ["idi", "mergi"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Sve će biti u redu.",
+      "meaning": "Totul o să fie bine."
+    }
+  ]
+}

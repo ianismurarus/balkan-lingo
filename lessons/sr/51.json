@@ -1,0 +1,160 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["visok", "înalt"],
+        ["mlad", "tânăr"],
+        ["porodica", "familie"],
+        ["ujak", "unchi"],
+        ["svaki dan", "în fiecare zi"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "čovek", "meaning": "om", "note": "Înseamnă și „bărbat”." },
+        { "word": "dobar čovek", "meaning": "un om bun" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Bunicul meu este un om bun.”",
+      "words": ["Moj", "deda", "je", "dobar", "čovek."],
+      "extraWords": ["moja"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "pametan", "meaning": "deștept" },
+        { "word": "pametna", "meaning": "deșteaptă", "note": "La feminin, „-a-” dispare: pametan → pametna." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Moja ćerka je ___.” (Fiica mea este deșteaptă.)",
+      "options": ["pametna", "pametan", "visok"],
+      "answer": "pametna"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Fiul meu este deștept.”",
+      "words": ["Moj", "sin", "je", "pametan."],
+      "extraWords": ["pametna"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "vredan", "meaning": "harnic" },
+        { "word": "vredna", "meaning": "harnică", "note": "vredan → vredna" }
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "lenj", "meaning": "leneș" },
+        { "word": "lenja", "meaning": "leneșă" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „lenj”?",
+      "options": ["leneș", "harnic", "deștept"],
+      "answer": "leneș"
+    },
+    {
+      "type": "choice",
+      "question": "Ana lucrează mult în fiecare zi. Cum este ea?",
+      "options": ["Ona je vredna.", "Ona je lenja.", "On je vredan."],
+      "answer": "Ona je vredna."
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moj brat je malo lenj.”",
+      "words": ["Fratele", "meu", "este", "puțin", "leneș."],
+      "extraWords": ["bun"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Kakav je tvoj brat?", "meaning": "Cum este fratele tău?", "note": "Întrebi cum e ca om, nu cum arată." },
+        { "word": "Kakva je tvoja sestra?", "meaning": "Cum este sora ta?", "note": "„Kakav” pentru „el”, „kakva” pentru „ea”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „___ je tvoj otac?” (Cum este tatăl tău?)",
+      "options": ["Kakav", "Kakva", "Koliko"],
+      "answer": "Kakav"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cum este sora ta?”",
+      "words": ["Kakva", "je", "tvoja", "sestra?"],
+      "extraWords": ["kakav"]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Kakva je tvoja sestra?” Ce răspunzi?",
+      "options": ["Ona je pametna i vredna.", "Ona je u kuhinji.", "On je dobar čovek."],
+      "answer": "Ona je pametna i vredna."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "ljubazan", "meaning": "amabil" },
+        { "word": "ljubazna", "meaning": "amabilă", "note": "ljubazan → ljubazna" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Konobar je ___.” (Chelnerul este amabil.)",
+      "options": ["ljubazan", "ljubazna", "vredna"],
+      "answer": "ljubazan"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "smešan", "meaning": "amuzant", "note": "Despre un om poate însemna și „ridicol”." },
+        { "word": "smešna", "meaning": "amuzantă", "note": "smešan → smešna" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „smešan”?",
+      "options": ["amuzant", "amabil", "leneș"],
+      "answer": "amuzant"
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Moja tetka je smešna i ljubazna.” Cum este mătușa?",
+      "options": ["amuzantă și amabilă", "deșteaptă și amabilă", "amuzantă și leneșă"],
+      "answer": "amuzantă și amabilă"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moj ujak je dobar čovek.”",
+      "words": ["Unchiul", "meu", "este", "un", "om", "bun."],
+      "extraWords": ["medic"]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["pametan", "deștept"],
+        ["vredan", "harnic"],
+        ["lenj", "leneș"],
+        ["ljubazan", "amabil"],
+        ["smešan", "amuzant"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Kakav je tvoj brat?",
+      "meaning": "Cum este fratele tău?"
+    }
+  ]
+}

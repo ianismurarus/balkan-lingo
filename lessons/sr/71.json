@@ -1,0 +1,159 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["dobar", "bun"],
+        ["jeftino", "ieftin"],
+        ["skupo", "scump"],
+        ["veliki", "mare"],
+        ["mali", "mic"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "bolji", "meaning": "mai bun" },
+        { "word": "Ovaj hotel je bolji.", "meaning": "Acest hotel este mai bun.", "note": "„Ovaj” înseamnă „acest”." },
+        { "word": "Ova soba je bolja.", "meaning": "Această cameră este mai bună.", "note": "La feminin: bolji → bolja." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ovaj restoran je ___.” (Acest restaurant este mai bun.)",
+      "options": ["bolji", "bolja", "dobar"],
+      "answer": "bolji"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Această cafea este mai bună.”",
+      "words": ["Ova", "kafa", "je", "bolja."],
+      "extraWords": ["bolji"],
+      "also": ["Bolja je ova kafa.", "Ova je kafa bolja."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "jeftiniji", "meaning": "mai ieftin" },
+        { "word": "skuplji", "meaning": "mai scump" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „skuplji”?",
+      "options": ["mai scump", "mai ieftin", "mai bun"],
+      "answer": "mai scump"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Koji hotel je jeftiniji?", "meaning": "Care hotel este mai ieftin?" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Care hotel este mai bun?”",
+      "words": ["Koji", "hotel", "je", "bolji?"],
+      "extraWords": ["koja"],
+      "also": ["Koji je hotel bolji?", "Koji je bolji hotel?"]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Koji hotel je jeftiniji?” Ce răspunzi?",
+      "options": ["Ovaj je jeftiniji.", "Jeftino je voće.", "Hotel je na moru."],
+      "answer": "Ovaj je jeftiniji."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "veći", "meaning": "mai mare" },
+        { "word": "manji", "meaning": "mai mic" }
+      ]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["bolji", "mai bun"],
+        ["jeftiniji", "mai ieftin"],
+        ["skuplji", "mai scump"],
+        ["veći", "mai mare"],
+        ["manji", "mai mic"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ovaj stan je mali. Želim ___ stan.” (Acest apartament este mic. Vreau un apartament mai mare.)",
+      "options": ["veći", "manji", "skuplji"],
+      "answer": "veći"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Voz je brži od autobusa.", "meaning": "Trenul este mai rapid decât autobuzul.", "note": "Aici „od” înseamnă „decât”. autobus → od autobusa" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Auto je brži ___ autobusa.” (Mașina este mai rapidă decât autobuzul.)",
+      "options": ["od", "sa", "do"],
+      "answer": "od"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Voz je brži od autobusa.”",
+      "words": ["Trenul", "este", "mai", "rapid", "decât", "autobuzul."],
+      "extraWords": ["scump"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "najbolji", "meaning": "cel mai bun", "note": "bolji → najbolji" },
+        { "word": "Ovo je najbolji burek u gradu!", "meaning": "Acesta este cel mai bun burek din oraș!" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „najbolji”?",
+      "options": ["cel mai bun", "mai bun", "bun"],
+      "answer": "cel mai bun"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Acesta este cel mai bun hotel din oraș.”",
+      "words": ["Ovo", "je", "najbolji", "hotel", "u", "gradu."],
+      "extraWords": ["bolji"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Više volim more.", "meaning": "Îmi place mai mult marea.", "note": "„Više” înseamnă „mai mult”." },
+        { "word": "Šta više voliš, čaj ili kafu?", "meaning": "Ce îți place mai mult, ceaiul sau cafeaua?" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Šta više voliš, čaj ili kafu?” Ce răspunzi?",
+      "options": ["Više volim kafu.", "Više volim more.", "Nemam čašu."],
+      "answer": "Više volim kafu."
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["najbolji", "cel mai bun"],
+        ["više", "mai mult"],
+        ["brži", "mai rapid"],
+        ["ovaj", "acest"],
+        ["koji", "care"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Koji hotel je jeftiniji?",
+      "meaning": "Care hotel este mai ieftin?"
+    }
+  ]
+}

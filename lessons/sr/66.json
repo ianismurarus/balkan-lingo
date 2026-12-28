@@ -1,0 +1,155 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["pasoš", "pașaport"],
+        ["Srbija", "Serbia"],
+        ["kuda", "încotro"],
+        ["odmor", "vacanță"],
+        ["nešto", "ceva"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "granica", "meaning": "graniță" },
+        { "word": "carina", "meaning": "vamă" },
+        { "word": "lična karta", "meaning": "buletin" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „carina”?",
+      "options": ["vamă", "graniță", "buletin"],
+      "answer": "vamă"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Vaš pasoš, molim.", "meaning": "Pașaportul dumneavoastră, vă rog.", "note": "„Vaš” înseamnă „al vostru” sau „al dumneavoastră”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "La graniță auzi: „Vaš pasoš, molim.” Ce spui când îl dai?",
+      "options": ["Izvolite.", "Živeli!", "Nazdravlje!"],
+      "answer": "Izvolite."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Kuda putujete?", "meaning": "Unde călătoriți?" },
+        { "word": "Putujem u Srbiju.", "meaning": "Călătoresc în Serbia." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Călătoresc în Serbia.”",
+      "words": ["Putujem", "u", "Srbiju."],
+      "extraWords": ["Srbiji"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Kuda ___?” (Unde călătoriți?)",
+      "options": ["putujete", "putujem", "živite"],
+      "answer": "putujete"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Idem na odmor.", "meaning": "Merg în vacanță.", "note": "Mergi „na odmor”, dar ești „na odmoru”." },
+        { "word": "Koliko ostajete?", "meaning": "Cât timp stați?" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Vameșul te întreabă: „Koliko ostajete?” Ce răspunzi?",
+      "options": ["Nedelju dana.", "Prvi put.", "Sto dinara."],
+      "answer": "Nedelju dana."
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Idemo na odmor.”",
+      "words": ["Mergem", "în", "vacanță."],
+      "extraWords": ["munte"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Imate li nešto da prijavite?", "meaning": "Aveți ceva de declarat?" },
+        { "word": "ništa", "meaning": "nimic" },
+        { "word": "Nemam ništa da prijavim.", "meaning": "Nu am nimic de declarat." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Vameșul te întreabă: „Imate li nešto da prijavite?” Ce răspunzi?",
+      "options": ["Nemam ništa da prijavim.", "Imam dvoje dece.", "Nemam olovku."],
+      "answer": "Nemam ništa da prijavim."
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „ništa”?",
+      "options": ["nimic", "ceva", "totul"],
+      "answer": "nimic"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Nemam ___ da prijavim.” (Nu am nimic de declarat.)",
+      "options": ["ništa", "nešto", "svaki"],
+      "answer": "ništa"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "kofer", "meaning": "valiză" },
+        { "word": "prtljažnik", "meaning": "portbagaj", "note": "În vorbirea de zi cu zi se spune și „gepek”." },
+        { "word": "Otvorite prtljažnik, molim vas.", "meaning": "Deschideți portbagajul, vă rog." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Vameșul îți spune: „Otvorite kofer, molim vas.” Ce vrea?",
+      "options": ["să deschizi valiza", "să închizi valiza", "să deschizi portbagajul"],
+      "answer": "să deschizi valiza"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Ovo je moj kofer.”",
+      "words": ["Aceasta", "este", "valiza", "mea."],
+      "extraWords": ["geanta"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Srećan put!", "meaning": "Drum bun!", "note": "„Put” înseamnă și „drum”, și „dată”: prvi put." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Un prieten pleacă la drum. Ce îi spui?",
+      "options": ["Srećan put!", "Srećan rođendan!", "Dobro došli!"],
+      "answer": "Srećan put!"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["granica", "graniță"],
+        ["lična karta", "buletin"],
+        ["kofer", "valiză"],
+        ["prtljažnik", "portbagaj"],
+        ["ništa", "nimic"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Nemam ništa da prijavim.",
+      "meaning": "Nu am nimic de declarat."
+    }
+  ]
+}

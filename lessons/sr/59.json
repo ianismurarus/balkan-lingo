@@ -1,0 +1,154 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["lekar", "medic"],
+        ["bolnica", "spital"],
+        ["boli me", "mă doare"],
+        ["pomoć", "ajutor"],
+        ["od juče", "de ieri"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Bolestan sam.", "meaning": "Sunt bolnav.", "note": "Așa spune un bărbat." },
+        { "word": "Bolesna sam.", "meaning": "Sunt bolnavă.", "note": "Așa spune o femeie." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ana este bolnavă. Ce spune?",
+      "options": ["Bolesna sam.", "Bolestan sam.", "Dobro sam."],
+      "answer": "Bolesna sam."
+    },
+    {
+      "type": "order",
+      "question": "Ești Marko. Spune în sârbă: „Sunt bolnav.”",
+      "words": ["Bolestan", "sam."],
+      "extraWords": ["bolesna"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Idem kod lekara.", "meaning": "Merg la medic.", "note": "Când mergi la o persoană, spui „kod”: lekar → kod lekara." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Idemo ___ lekara.” (Mergem la medic.)",
+      "options": ["kod", "na", "iz"],
+      "answer": "kod"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Sutra idem kod lekara.”",
+      "words": ["Mâine", "merg", "la", "medic."],
+      "extraWords": ["azi"],
+      "also": ["Merg la medic mâine.", "Merg mâine la medic."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "U čemu je problem?", "meaning": "Care este problema?", "note": "Așa te poate întreba medicul." },
+        { "word": "Imam temperaturu.", "meaning": "Am febră." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Medicul te întreabă: „U čemu je problem?” Ce răspunzi?",
+      "options": ["Imam temperaturu.", "Imam rezervaciju.", "Ja sam lekar."],
+      "answer": "Imam temperaturu."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Fiul meu are febră.”",
+      "words": ["Moj", "sin", "ima", "temperaturu."],
+      "extraWords": ["imam"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Kašljem.", "meaning": "Tușesc." },
+        { "word": "Prehlađen sam.", "meaning": "Sunt răcit.", "note": "Așa spune un bărbat." },
+        { "word": "Prehlađena sam.", "meaning": "Sunt răcită.", "note": "Așa spune o femeie." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Kašljem.”?",
+      "options": ["Tușesc.", "Am febră.", "Sunt bolnav."],
+      "answer": "Tușesc."
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ana je ___.” (Ana este răcită.)",
+      "options": ["prehlađena", "prehlađen", "vredna"],
+      "answer": "prehlađena"
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Kašljem i boli me grlo.” Ce are omul?",
+      "options": ["tușește și îl doare gâtul", "are febră și îl doare gâtul", "tușește și îl doare capul"],
+      "answer": "tușește și îl doare gâtul"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Zovite lekara!", "meaning": "Chemați un medic!" },
+        { "word": "hitna pomoć", "meaning": "ambulanță" },
+        { "word": "Zovite hitnu pomoć!", "meaning": "Chemați ambulanța!", "note": "În Serbia, numărul ambulanței este 194." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva a leșinat pe stradă. Ce strigi?",
+      "options": ["Zovite hitnu pomoć!", "Laku noć!", "Srećan rođendan!"],
+      "answer": "Zovite hitnu pomoć!"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Chemați un medic!”",
+      "words": ["Zovite", "lekara!"],
+      "extraWords": ["lekar"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Brzo ozdravi!", "meaning": "Însănătoșire grabnică!" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Un prieten îți spune: „Bolestan sam.” Ce îi spui?",
+      "options": ["Brzo ozdravi!", "Čestitam!", "Prijatno!"],
+      "answer": "Brzo ozdravi!"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moja ćerka je bolesna.”",
+      "words": ["Fiica", "mea", "este", "bolnavă."],
+      "extraWords": ["mică"]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["bolestan", "bolnav"],
+        ["imam temperaturu", "am febră"],
+        ["kašljem", "tușesc"],
+        ["prehlađen", "răcit"],
+        ["hitna pomoć", "ambulanță"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Imam temperaturu.",
+      "meaning": "Am febră."
+    }
+  ]
+}

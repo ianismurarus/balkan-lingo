@@ -1,0 +1,164 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["zovem se", "mă numesc"],
+        ["drago mi je", "îmi pare bine"],
+        ["ovde", "aici"],
+        ["grad", "oraș"],
+        ["mi smo", "noi suntem"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Odakle si?", "meaning": "De unde ești?" },
+        { "word": "Odakle ste?", "meaning": "De unde sunteți?", "note": "Politicos sau către mai mulți oameni." },
+        { "word": "I meni.", "meaning": "Și mie.", "note": "Este răspunsul la „Drago mi je”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Odakle si?” Ce răspunzi?",
+      "options": ["Ja sam iz Rumunije.", "Ja sam kod kuće.", "Idem u Beograd."],
+      "answer": "Ja sam iz Rumunije."
+    },
+    {
+      "type": "choice",
+      "question": "Vorbești politicos cu o doamnă. Completează: „Odakle ___?”",
+      "options": ["ste", "si", "su"],
+      "answer": "ste"
+    },
+    {
+      "type": "choice",
+      "question": "Cineva îți spune: „Drago mi je.” Ce răspunzi?",
+      "options": ["I meni.", "Laku noć!", "Ne razumem."],
+      "answer": "I meni."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "prvi put", "meaning": "prima dată" },
+        { "word": "Jesi li ovde prvi put?", "meaning": "Ești aici pentru prima dată?" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Jesi li ovde prvi ___?” (Ești aici pentru prima dată?)",
+      "options": ["put", "dan", "sat"],
+      "answer": "put"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Ja sam ovde prvi put.”",
+      "words": ["Eu", "sunt", "aici", "pentru", "prima", "dată."],
+      "extraWords": ["acolo"],
+      "also": ["Eu sunt pentru prima dată aici."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "odmor", "meaning": "vacanță" },
+        { "word": "Ovde sam na odmoru.", "meaning": "Sunt aici în vacanță.", "note": "odmor → na odmoru" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Mi smo ovde na ___.” (Suntem aici în vacanță.)",
+      "options": ["odmoru", "odmor", "posao"],
+      "answer": "odmoru"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Koliko ostaješ?", "meaning": "Cât timp stai?" },
+        { "word": "Ostajem nedelju dana.", "meaning": "Stau o săptămână.", "note": "„Nedelju dana” înseamnă „o săptămână”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Koliko ostaješ?” Ce răspunzi?",
+      "options": ["Ostajem tri dana.", "Imam trideset godina.", "Košta sto dinara."],
+      "answer": "Ostajem tri dana."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Stau o săptămână.”",
+      "words": ["Ostajem", "nedelju", "dana."],
+      "extraWords": ["nedelja"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Sviđa mi se Beograd.", "meaning": "Îmi place Belgradul.", "note": "Spui „sviđa mi se” despre ceva nou pentru tine. Despre o persoană, sună romantic." },
+        { "word": "Da li ti se sviđa Beograd?", "meaning": "Îți place Belgradul?", "note": "„Mi” înseamnă „mie”, iar „ti” înseamnă „ție”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Sviđa ___ se Beograd.” (Îmi place Belgradul.)",
+      "options": ["mi", "ja", "moj"],
+      "answer": "mi"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Da li ti se sviđa ova jakna?”",
+      "words": ["Îți", "place", "această", "jachetă?"],
+      "extraWords": ["rochie?"],
+      "also": ["Această jachetă îți place?"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "devojka", "meaning": "iubită", "note": "Înseamnă și „fată”." },
+        { "word": "dečko", "meaning": "iubit", "note": "Înseamnă și „băiat”." },
+        { "word": "Imam devojku.", "meaning": "Am o iubită.", "note": "devojka → devojku" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Marko are o iubită.”",
+      "words": ["Marko", "ima", "devojku."],
+      "extraWords": ["devojka"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Oženjen sam.", "meaning": "Sunt căsătorit.", "note": "Așa spune un bărbat." },
+        { "word": "Udata sam.", "meaning": "Sunt căsătorită.", "note": "Așa spune o femeie." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ana are soț. Ce spune?",
+      "options": ["Udata sam.", "Oženjen sam.", "Imam devojku."],
+      "answer": "Udata sam."
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Ovo je Marko, moj dečko.” Cine este Marko?",
+      "options": ["iubitul ei", "fratele ei", "soțul ei"],
+      "answer": "iubitul ei"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["odakle", "de unde"],
+        ["prvi put", "prima dată"],
+        ["odmor", "vacanță"],
+        ["devojka", "iubită"],
+        ["dečko", "iubit"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Sviđa mi se Beograd.",
+      "meaning": "Îmi place Belgradul."
+    }
+  ]
+}

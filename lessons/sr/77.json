@@ -1,0 +1,169 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["muzika", "muzică"],
+        ["rakija", "rachiu"],
+        ["živeli", "noroc"],
+        ["račun", "nota de plată"],
+        ["omiljena", "preferată"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "kafana", "meaning": "restaurant tradițional", "note": "Un local cu mâncare, băutură și muzică." },
+        { "word": "Hajdemo u kafanu!", "meaning": "Hai la kafană!", "note": "kafana → u kafanu" },
+        { "word": "roštilj", "meaning": "grătar" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „roštilj”?",
+      "options": ["grătar", "supă", "restaurant tradițional"],
+      "answer": "grătar"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Hajdemo u ___!” (Hai la kafană!)",
+      "options": ["kafanu", "kafana", "kafu"],
+      "answer": "kafanu"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Sto za četvoro, molim.", "meaning": "O masă pentru patru persoane, vă rog.", "note": "Când ceri o masă, spui „za dvoje”, „za četvoro”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „O masă pentru patru persoane, vă rog.”",
+      "words": ["Sto", "za", "četvoro,", "molim."],
+      "extraWords": ["sa"],
+      "also": ["Molim sto za četvoro."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Još jednu rakiju, molim.", "meaning": "Încă un rachiu, vă rog.", "note": "jedno pivo, dar jednu rakiju" },
+        { "word": "Ja častim!", "meaning": "Fac eu cinste!" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "La kafană, comandă: „Încă un rachiu, vă rog.”",
+      "words": ["Još", "jednu", "rakiju,", "molim."],
+      "extraWords": ["rakija"],
+      "also": ["Molim još jednu rakiju."]
+    },
+    {
+      "type": "choice",
+      "question": "Vrei să plătești tu pentru toți prietenii. Ce spui?",
+      "options": ["Ja častim!", "Živeli!", "Skupo je!"],
+      "answer": "Ja častim!"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "pesma", "meaning": "cântec" },
+        { "word": "Ovo je moja omiljena pesma.", "meaning": "Acesta este cântecul meu preferat." },
+        { "word": "muzika uživo", "meaning": "muzică live" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „muzika uživo”?",
+      "options": ["muzică live", "cântecul meu preferat", "muzică tristă"],
+      "answer": "muzică live"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Ovo je moja omiljena pesma.”",
+      "words": ["Acesta", "este", "cântecul", "meu", "preferat."],
+      "extraWords": ["restaurantul"],
+      "also": ["Cântecul meu preferat este acesta."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "pevam", "meaning": "cânt" },
+        { "word": "Svi pevaju.", "meaning": "Toți cântă.", "note": "„Svi” înseamnă „toți”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Svi ___.” (Toți cântă.)",
+      "options": ["pevaju", "pevam", "pesma"],
+      "answer": "pevaju"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Cânt și beau vin.”",
+      "words": ["Pevam", "i", "pijem", "vino."],
+      "extraWords": ["pesma"],
+      "also": ["Pijem vino i pevam."]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["kafana", "restaurant tradițional"],
+        ["roštilj", "grătar"],
+        ["pesma", "cântec"],
+        ["pevam", "cânt"],
+        ["svi", "toți"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "kolo", "meaning": "horă" },
+        { "word": "Hajdemo da igramo!", "meaning": "Hai să dansăm!", "note": "„Igram” înseamnă și „joc”, și „dansez”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Fă o propunere: „Hai să dansăm!”",
+      "words": ["Hajdemo", "da", "igramo!"],
+      "extraWords": ["igram"]
+    },
+    {
+      "type": "choice",
+      "question": "Toată lumea se prinde în horă. Ce îi spui prietenei tale?",
+      "options": ["Hajdemo da igramo kolo!", "Vidimo se prekosutra!", "Hajdemo na plažu!"],
+      "answer": "Hajdemo da igramo kolo!"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Hajdemo da igramo kolo!”",
+      "options": ["Hai să jucăm hora!", "Hai să jucăm fotbal!", "Hai să cântăm!"],
+      "answer": "Hai să jucăm hora!"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Sve je veoma ukusno.”",
+      "words": ["Totul", "este", "foarte", "gustos."],
+      "extraWords": ["sărat"]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["ja častim", "fac eu cinste"],
+        ["kolo", "horă"],
+        ["muzika uživo", "muzică live"],
+        ["živeli", "noroc"],
+        ["četvoro", "patru persoane"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Još jednu rakiju, molim.",
+      "meaning": "Încă un rachiu, vă rog."
+    }
+  ]
+}

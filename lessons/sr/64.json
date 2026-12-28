@@ -1,0 +1,168 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Corpul",
+      "pairs": [
+        ["glava", "cap"],
+        ["ruka", "mână"],
+        ["noga", "picior"],
+        ["zub", "dinte"],
+        ["srce", "inimă"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Mă spăl pe mâini.”",
+      "words": ["Perem", "ruke."],
+      "extraWords": ["ruka"]
+    },
+    {
+      "type": "match",
+      "question": "Ce te doare?",
+      "pairs": [
+        ["grlo", "gât"],
+        ["leđa", "spate"],
+        ["jako", "tare"],
+        ["već", "deja"],
+        ["od juče", "de ieri"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „___ me noge.” (Mă dor picioarele.)",
+      "options": ["Bole", "Boli", "Moram"],
+      "answer": "Bole"
+    },
+    {
+      "type": "choice",
+      "question": "Medicul te întreabă: „Šta vas boli?” Ce răspunzi?",
+      "options": ["Boli me grlo.", "Imam psa.", "Idem na posao."],
+      "answer": "Boli me grlo."
+    },
+    {
+      "type": "match",
+      "question": "La doctor",
+      "pairs": [
+        ["bolestan", "bolnav"],
+        ["bolesna", "bolnavă"],
+        ["imam temperaturu", "am febră"],
+        ["kašljem", "tușesc"],
+        ["hitna pomoć", "ambulanță"]
+      ]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Danas idem kod lekara.”",
+      "words": ["Azi", "merg", "la", "medic."],
+      "extraWords": ["mâine"],
+      "also": ["Merg la medic azi.", "Merg azi la medic."]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Chemați ambulanța!”",
+      "words": ["Zovite", "hitnu", "pomoć!"],
+      "extraWords": ["hitna"]
+    },
+    {
+      "type": "match",
+      "question": "La farmacie",
+      "pairs": [
+        ["lek", "medicament"],
+        ["tableta", "pastilă"],
+        ["flaster", "plasture"],
+        ["recept", "rețetă"],
+        ["nešto", "ceva"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Farmacista îți spune: „Jednom dnevno, posle jela.” Când iei medicamentul?",
+      "options": ["o dată pe zi, după masă", "o dată pe zi, înainte de masă", "de trei ori pe zi, după masă"],
+      "answer": "o dată pe zi, după masă"
+    },
+    {
+      "type": "match",
+      "question": "Cum te simți?",
+      "pairs": [
+        ["umorna", "obosită"],
+        ["srećna", "fericită"],
+        ["tužna", "tristă"],
+        ["ljuta", "supărată"],
+        ["veoma", "foarte"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "E miezul nopții și abia mai ții ochii deschiși. Ce spui?",
+      "options": ["Spava mi se.", "Dosadno mi je.", "Toplo mi je."],
+      "answer": "Spava mi se."
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Kako se ___?” (Cum te simți?)",
+      "options": ["osećaš", "osećam", "zoveš"],
+      "answer": "osećaš"
+    },
+    {
+      "type": "match",
+      "question": "Sport și mișcare",
+      "pairs": [
+        ["trčim", "alerg"],
+        ["plivam", "înot"],
+        ["bicikl", "bicicletă"],
+        ["košarka", "baschet"],
+        ["teretana", "sală de forță"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Nu știu să înot.”",
+      "words": ["Ne", "znam", "da", "plivam."],
+      "extraWords": ["plivaš"]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Treniram dva puta nedeljno.”",
+      "words": ["Mă", "antrenez", "de", "două", "ori", "pe", "săptămână."],
+      "extraWords": ["zi"],
+      "also": ["De două ori pe săptămână mă antrenez."]
+    },
+    {
+      "type": "match",
+      "question": "Sfaturi",
+      "pairs": [
+        ["pij", "bea"],
+        ["spavaj", "dormi"],
+        ["ne brini", "nu-ți face griji"],
+        ["čuvaj se", "ai grijă de tine"],
+        ["odmori se", "odihnește-te"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Un prieten îți spune: „Imam temperaturu.” Ce îl sfătuiești?",
+      "options": ["Idi kod lekara!", "Idi u bioskop!", "Čestitam!"],
+      "answer": "Idi kod lekara!"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ne mogu, ___ da radim.” (Nu pot, trebuie să lucrez.)",
+      "options": ["moram", "moraš", "nemoj"],
+      "answer": "moram"
+    },
+    {
+      "type": "order",
+      "question": "Liniștește un prieten: „Totul o să fie bine.”",
+      "words": ["Sve", "će", "biti", "u", "redu."],
+      "extraWords": ["ću"]
+    },
+    {
+      "type": "speak",
+      "text": "Ne brini, sve će biti u redu!",
+      "meaning": "Nu-ți face griji, totul o să fie bine!"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["važi", "s-a făcut"],
+        ["može", "se poate"],
+        ["ništa", "nimic"],
+        ["naravno", "desigur"],
+        ["polako", "încet"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ćao!", "meaning": "Ciao!", "note": "Între prieteni, și la venire, și la plecare." },
+        { "word": "Šta ima?", "meaning": "Ce mai e nou?" },
+        { "word": "Ništa novo.", "meaning": "Nimic nou." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Un prieten te întreabă: „Šta ima?” Ce răspunzi?",
+      "options": ["Ništa novo.", "Imam trideset godina.", "Košta sto dinara."],
+      "answer": "Ništa novo."
+    },
+    {
+      "type": "order",
+      "question": "Salută un prieten: „Ciao, ce mai e nou?”",
+      "words": ["Ćao,", "šta", "ima?"],
+      "extraWords": ["gde"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Nema na čemu.", "meaning": "Cu plăcere.", "note": "Este răspunsul la „Hvala”." },
+        { "word": "Nema problema!", "meaning": "Nicio problemă!" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva îți spune: „Hvala na svemu!” Ce răspunzi?",
+      "options": ["Nema na čemu.", "Živeli!", "Ne razumem."],
+      "answer": "Nema na čemu."
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Nema problema!”",
+      "options": ["Nicio problemă!", "Cu plăcere.", "Nimic nou."],
+      "answer": "Nicio problemă!"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Nema na ___.” (Cu plăcere.)",
+      "options": ["čemu", "čime", "svemu"],
+      "answer": "čemu"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Hajde!", "meaning": "Hai!", "note": "Vei auzi și „Ajde!”." },
+        { "word": "Polako!", "meaning": "Ușurel!", "note": "Se spune când cineva se grăbește sau se enervează." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Prietenul tău se grăbește și se agită, dar aveți timp. Ce îi spui?",
+      "options": ["Polako!", "Hajde!", "Zovite lekara!"],
+      "answer": "Polako!"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Stvarno?", "meaning": "Serios?" },
+        { "word": "Ma daj!", "meaning": "Ei, haide!", "note": "Când nu îți vine să crezi." },
+        { "word": "Šteta!", "meaning": "Păcat!" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Un prieten îți spune: „Ne mogu da idem na koncert.” Îți pare rău. Ce spui?",
+      "options": ["Šteta!", "Čestitam!", "Nazdravlje!"],
+      "answer": "Šteta!"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Stvarno?”",
+      "options": ["Serios?", "Păcat!", "Hai!"],
+      "answer": "Serios?"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["stvarno", "serios"],
+        ["šteta", "păcat"],
+        ["hajde", "hai, haide"],
+        ["nema problema", "nicio problemă"],
+        ["ništa novo", "nimic nou"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Kako da ne!", "meaning": "Cum să nu!", "note": "Spus ironic, înseamnă exact invers." },
+        { "word": "Nije važno.", "meaning": "Nu contează." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Un prieten te întreabă: „Hoćeš li kafu?” Vrei foarte mult. Ce răspunzi?",
+      "options": ["Kako da ne!", "Nije važno.", "Šteta!"],
+      "answer": "Kako da ne!"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Nije važno, nema problema.”",
+      "words": ["Nu", "contează,", "nicio", "problemă."],
+      "extraWords": ["nimic"],
+      "also": ["Nicio problemă, nu contează."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Evo!", "meaning": "Uite!" },
+        { "word": "Gde si, brate?", "meaning": "Ce faci, frate?", "note": "Așa se salută prietenii. Cuvânt cu cuvânt: „unde ești, frate?”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Un prieten te vede pe stradă și strigă: „Gde si, brate?” Ce vrea să spună?",
+      "options": ["te salută", "își caută fratele", "vrea adresa ta"],
+      "answer": "te salută"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „___, izvoli!” (Uite, poftim!)",
+      "options": ["Evo", "Šta ima", "Šteta"],
+      "answer": "Evo"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["evo", "uite"],
+        ["polako", "ușurel"],
+        ["kako da ne", "cum să nu"],
+        ["nije važno", "nu contează"],
+        ["nema na čemu", "cu plăcere"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Nema problema!",
+      "meaning": "Nicio problemă!"
+    }
+  ]
+}

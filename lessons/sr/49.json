@@ -1,0 +1,167 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["majka", "mamă"],
+        ["otac", "tată"],
+        ["brat", "frate"],
+        ["sestra", "soră"],
+        ["kuća", "casă"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "porodica", "meaning": "familie" },
+        { "word": "baka", "meaning": "bunică" },
+        { "word": "deda", "meaning": "bunic", "note": "Se termină în „-a”, dar spui „moj deda”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „baka”?",
+      "options": ["bunică", "bunic", "mamă"],
+      "answer": "bunică"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ovo je ___ deda.” (Acesta este bunicul meu.)",
+      "options": ["moj", "moja", "moje"],
+      "answer": "moj"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Moja baka živi u Beogradu.", "meaning": "Bunica mea locuiește în Belgrad." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Bunicul meu locuiește în Belgrad.”",
+      "words": ["Moj", "deda", "živi", "u", "Beogradu."],
+      "extraWords": ["moja"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "tetka", "meaning": "mătușă", "note": "Sora mamei sau a tatălui." },
+        { "word": "ujak", "meaning": "unchi", "note": "Fratele mamei. Fratele tatălui se numește „stric”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „ujak”?",
+      "options": ["unchi", "mătușă", "bunic"],
+      "answer": "unchi"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moja tetka radi u Beogradu.”",
+      "words": ["Mătușa", "mea", "lucrează", "la", "Belgrad."],
+      "extraWords": ["unchiul"]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["baka", "bunică"],
+        ["deda", "bunic"],
+        ["tetka", "mătușă"],
+        ["ujak", "unchi"],
+        ["porodica", "familie"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "dete", "meaning": "copil" },
+        { "word": "deca", "meaning": "copii" },
+        { "word": "moji roditelji", "meaning": "părinții mei", "note": "„Roditelji” înseamnă „părinți”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „copii”?",
+      "options": ["deca", "dete", "roditelji"],
+      "answer": "deca"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Imaš li decu?", "meaning": "Ai copii?", "note": "deca → decu" },
+        { "word": "Imam dvoje dece.", "meaning": "Am doi copii.", "note": "Când numeri „dece”, spui „dvoje”, nu „dva”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Ai copii?”",
+      "words": ["Imaš", "li", "decu?"],
+      "extraWords": ["deca"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ana ima dvoje ___.” (Ana are doi copii.)",
+      "options": ["dece", "deca", "dete"],
+      "answer": "dece"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "sin", "meaning": "fiu" },
+        { "word": "ćerka", "meaning": "fiică" },
+        { "word": "Imam sina i ćerku.", "meaning": "Am un fiu și o fiică.", "note": "sin → sina, ćerka → ćerku" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Imaš li decu?” Ce răspunzi?",
+      "options": ["Imam sina i ćerku.", "Imam brata i sestru.", "Moja baka živi u Beogradu."],
+      "answer": "Imam sina i ćerku."
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Imam ___.” (Am o fiică.)",
+      "options": ["ćerku", "ćerka", "sina"],
+      "answer": "ćerku"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "muž", "meaning": "soț" },
+        { "word": "žena", "meaning": "soție", "note": "„Žena” înseamnă și „femeie”." }
+      ]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moj muž je lekar.”",
+      "words": ["Soțul", "meu", "este", "medic."],
+      "extraWords": ["fiul"]
+    },
+    {
+      "type": "choice",
+      "question": "Un bărbat îți spune: „Ovo je moja žena. Ovo je moj sin.” Pe cine îți prezintă?",
+      "options": ["soția și fiul", "soția și fiica", "mama și fratele"],
+      "answer": "soția și fiul"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["sin", "fiu"],
+        ["ćerka", "fiică"],
+        ["muž", "soț"],
+        ["žena", "soție"],
+        ["deca", "copii"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Moja baka živi u Beogradu.",
+      "meaning": "Bunica mea locuiește în Belgrad."
+    }
+  ]
+}

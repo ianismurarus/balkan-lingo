@@ -1,0 +1,176 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["more", "marea"],
+        ["plivam", "înot"],
+        ["leti", "vara"],
+        ["kišobran", "umbrelă"],
+        ["odmor", "vacanță"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "plaža", "meaning": "plajă" },
+        { "word": "sunce", "meaning": "soare" },
+        { "word": "Hajdemo na plažu!", "meaning": "Hai la plajă!", "note": "plaža → na plažu" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „sunce”?",
+      "options": ["soare", "plajă", "ploaie"],
+      "answer": "soare"
+    },
+    {
+      "type": "order",
+      "question": "Fă o propunere: „Hai la plajă!”",
+      "words": ["Hajdemo", "na", "plažu!"],
+      "extraWords": ["plaža"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Voda je topla.", "meaning": "Apa este caldă." },
+        { "word": "Voda je hladna.", "meaning": "Apa este rece." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Voda je ___.” (Apa este rece.)",
+      "options": ["hladna", "topla", "hladno"],
+      "answer": "hladna"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Voda je topla i čista.”",
+      "words": ["Apa", "este", "caldă", "și", "curată."],
+      "extraWords": ["rece"],
+      "also": ["Apa este curată și caldă."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "peškir", "meaning": "prosop" },
+        { "word": "kupaći kostim", "meaning": "costum de baie" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „prosop”?",
+      "options": ["peškir", "kupaći kostim", "sunce"],
+      "answer": "peškir"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Imaš li ___?” (Ai un prosop?)",
+      "options": ["peškir", "plaža", "sunce"],
+      "answer": "peškir"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "krema za sunčanje", "meaning": "cremă de plajă" },
+        { "word": "suncobran", "meaning": "umbrelă de soare", "note": "kiša → kišobran, sunce → suncobran" },
+        { "word": "ležaljka", "meaning": "șezlong" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „suncobran”?",
+      "options": ["umbrelă de soare", "umbrelă de ploaie", "șezlong"],
+      "answer": "umbrelă de soare"
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cât costă un șezlong?”",
+      "words": ["Koliko", "košta", "ležaljka?"],
+      "extraWords": ["kako"],
+      "also": ["Koliko ležaljka košta?"]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["peškir", "prosop"],
+        ["kupaći kostim", "costum de baie"],
+        ["suncobran", "umbrelă de soare"],
+        ["ležaljka", "șezlong"],
+        ["plaža", "plajă"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Soarele arde tare. Ce îi spui prietenului tău?",
+      "options": ["Treba mi krema za sunčanje.", "Treba mi viljuška.", "Hladno mi je."],
+      "answer": "Treba mi krema za sunčanje."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "sladoled", "meaning": "înghețată" },
+        { "word": "jezero", "meaning": "lac" },
+        { "word": "reka", "meaning": "râu" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „jezero”?",
+      "options": ["lac", "râu", "plajă"],
+      "answer": "lac"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Želim sladoled, molim.”",
+      "words": ["Doresc", "o", "înghețată,", "vă", "rog."],
+      "extraWords": ["cafea"],
+      "also": ["Vă rog, doresc o înghețată."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ležim na plaži.", "meaning": "Stau la plajă.", "note": "„Ležim” înseamnă „stau întins” sau „stau întinsă”. plaža → na plaži" },
+        { "word": "Hajdemo da plivamo!", "meaning": "Hai să înotăm!", "note": "plivam → plivamo" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ležim na ___.” (Stau la plajă.)",
+      "options": ["plaži", "plaža", "plažu"],
+      "answer": "plaži"
+    },
+    {
+      "type": "order",
+      "question": "Fă o propunere: „Hai să înotăm!”",
+      "words": ["Hajdemo", "da", "plivamo!"],
+      "extraWords": ["plivam"]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Ležim na plaži i jedem sladoled.” Ce face omul?",
+      "options": ["mănâncă înghețată pe plajă", "înoată în lac", "bea o bere pe plajă"],
+      "answer": "mănâncă înghețată pe plajă"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["sunce", "soare"],
+        ["sladoled", "înghețată"],
+        ["jezero", "lac"],
+        ["reka", "râu"],
+        ["topla", "caldă"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Hajdemo na plažu!",
+      "meaning": "Hai la plajă!"
+    }
+  ]
+}

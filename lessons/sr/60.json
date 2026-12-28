@@ -1,0 +1,167 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["apoteka", "farmacie"],
+        ["kašljem", "tușesc"],
+        ["grlo", "gât"],
+        ["glava", "cap"],
+        ["treba mi", "am nevoie de"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "lek", "meaning": "medicament" },
+        { "word": "Treba mi lek.", "meaning": "Am nevoie de un medicament." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Treba ___ lek.” (Am nevoie de un medicament.)",
+      "options": ["mi", "ja", "me"],
+      "answer": "mi"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "nešto", "meaning": "ceva" },
+        { "word": "kašalj", "meaning": "tuse" },
+        { "word": "Imate li nešto za kašalj?", "meaning": "Aveți ceva pentru tuse?" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă-l pe farmacist: „Aveți ceva pentru gât?”",
+      "words": ["Imate", "li", "nešto", "za", "grlo?"],
+      "extraWords": ["imaš"]
+    },
+    {
+      "type": "choice",
+      "question": "Tușești și mergi la farmacie. Ce întrebi?",
+      "options": ["Imate li nešto za kašalj?", "Imate li jogurt?", "Gde je bioskop?"],
+      "answer": "Imate li nešto za kašalj?"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "tableta", "meaning": "pastilă" },
+        { "word": "flaster", "meaning": "plasture" },
+        { "word": "recept", "meaning": "rețetă" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „recept”?",
+      "options": ["rețetă", "pastilă", "plasture"],
+      "answer": "rețetă"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „plasture”?",
+      "options": ["flaster", "tableta", "recept"],
+      "answer": "flaster"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["lek", "medicament"],
+        ["tableta", "pastilă"],
+        ["flaster", "plasture"],
+        ["recept", "rețetă"],
+        ["kašalj", "tuse"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Da li mi treba recept?", "meaning": "Am nevoie de rețetă?" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Am nevoie de rețetă?”",
+      "words": ["Da", "li", "mi", "treba", "recept?"],
+      "extraWords": ["imam"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "jednom dnevno", "meaning": "o dată pe zi" },
+        { "word": "tri puta dnevno", "meaning": "de trei ori pe zi" },
+        { "word": "Uzimam lek dva puta dnevno.", "meaning": "Iau medicamentul de două ori pe zi.", "note": "Se spune și „pijem lek”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „tri puta dnevno”?",
+      "options": ["de trei ori pe zi", "de două ori pe zi", "de trei zile"],
+      "answer": "de trei ori pe zi"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "pre jela", "meaning": "înainte de masă", "note": "jelo → pre jela" },
+        { "word": "posle jela", "meaning": "după masă" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „posle jela”?",
+      "options": ["după masă", "înainte de masă", "în timpul mesei"],
+      "answer": "după masă"
+    },
+    {
+      "type": "choice",
+      "question": "Farmacista îți spune: „Dva puta dnevno, pre jela.” Când iei medicamentul?",
+      "options": ["de două ori pe zi, înainte de masă", "de două ori pe zi, după masă", "de trei ori pe zi, înainte de masă"],
+      "answer": "de două ori pe zi, înainte de masă"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Uzimam lek ___ jela.” (Iau medicamentul înainte de masă.)",
+      "options": ["pre", "posle", "sa"],
+      "answer": "pre"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Alergičan sam na jaja.", "meaning": "Sunt alergic la ouă.", "note": "Așa spune un bărbat." },
+        { "word": "Alergična sam na jaja.", "meaning": "Sunt alergică la ouă.", "note": "Așa spune o femeie." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Ești Ana. Spune în sârbă: „Sunt alergică la ouă.”",
+      "words": ["Alergična", "sam", "na", "jaja."],
+      "extraWords": ["alergičan"]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Uzimam lek posle jela.”",
+      "words": ["Iau", "medicamentul", "după", "masă."],
+      "extraWords": ["înainte"],
+      "also": ["După masă iau medicamentul."]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["nešto", "ceva"],
+        ["pre jela", "înainte de masă"],
+        ["posle jela", "după masă"],
+        ["jednom", "o dată"],
+        ["uzimam", "iau"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Imate li nešto za kašalj?",
+      "meaning": "Aveți ceva pentru tuse?"
+    }
+  ]
+}

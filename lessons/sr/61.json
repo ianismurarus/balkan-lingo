@@ -1,0 +1,171 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["kako si", "ce mai faci"],
+        ["bolestan", "bolnav"],
+        ["hladno", "frig"],
+        ["toplo", "cald"],
+        ["malo", "puțin"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Kako se osećaš?", "meaning": "Cum te simți?" },
+        { "word": "Osećam se dobro.", "meaning": "Mă simt bine." },
+        { "word": "Osećam se loše.", "meaning": "Mă simt rău." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cum te simți?”",
+      "words": ["Kako", "se", "osećaš?"],
+      "extraWords": ["zoveš"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Osećam se ___.” (Mă simt rău.)",
+      "options": ["loše", "dobro", "toplo"],
+      "answer": "loše"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Umoran sam.", "meaning": "Sunt obosit.", "note": "Așa spune un bărbat." },
+        { "word": "Umorna sam.", "meaning": "Sunt obosită.", "note": "Așa spune o femeie." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ana a lucrat toată ziua și vrea să doarmă. Ce spune?",
+      "options": ["Umorna sam.", "Umoran sam.", "Osećam se dobro."],
+      "answer": "Umorna sam."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Srećan sam.", "meaning": "Sunt fericit.", "note": "Așa spune un bărbat." },
+        { "word": "Srećna sam.", "meaning": "Sunt fericită.", "note": "Așa spune o femeie." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Ești Marko. Spune în sârbă: „Sunt fericit.”",
+      "words": ["Srećan", "sam."],
+      "extraWords": ["srećna"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "tužan", "meaning": "trist" },
+        { "word": "tužna", "meaning": "tristă", "note": "tužan → tužna" }
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "ljut", "meaning": "supărat", "note": "Supărat pe cineva, nu trist. La mâncare, „ljuto” înseamnă „iute”." },
+        { "word": "ljuta", "meaning": "supărată" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „ljut”?",
+      "options": ["supărat", "trist", "obosit"],
+      "answer": "supărat"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["umoran", "obosit"],
+        ["srećan", "fericit"],
+        ["tužan", "trist"],
+        ["ljut", "supărat"],
+        ["bolestan", "bolnav"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Moja sestra je ___.” (Sora mea este tristă.)",
+      "options": ["tužna", "tužan", "ljuta"],
+      "answer": "tužna"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Hladno mi je.", "meaning": "Mi-e frig." },
+        { "word": "Toplo mi je.", "meaning": "Mi-e cald.", "note": "Ca în română: „mi” înseamnă „mie”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ninge și ai uitat jacheta acasă. Ce spui?",
+      "options": ["Hladno mi je.", "Toplo mi je.", "Srećan sam."],
+      "answer": "Hladno mi je."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Mi-e frig.”",
+      "words": ["Hladno", "mi", "je."],
+      "extraWords": ["me"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Spava mi se.", "meaning": "Mi-e somn." },
+        { "word": "Dosadno mi je.", "meaning": "Mă plictisesc." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „Dosadno mi je.”?",
+      "options": ["Mă plictisesc.", "Mi-e somn.", "Mi-e frig."],
+      "answer": "Mă plictisesc."
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Spava ___ se.” (Mi-e somn.)",
+      "options": ["mi", "me", "ja"],
+      "answer": "mi"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ana je veoma umorna.", "meaning": "Ana este foarte obosită.", "note": "„Veoma” înseamnă „foarte”." }
+      ]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moj otac je veoma ljut.”",
+      "words": ["Tatăl", "meu", "este", "foarte", "supărat."],
+      "extraWords": ["puțin"]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Veoma sam srećna!” Cine vorbește?",
+      "options": ["o femeie fericită", "un bărbat fericit", "o femeie tristă"],
+      "answer": "o femeie fericită"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["loše", "rău"],
+        ["veoma", "foarte"],
+        ["spava mi se", "mi-e somn"],
+        ["dosadno mi je", "mă plictisesc"],
+        ["hladno mi je", "mi-e frig"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Osećam se dobro.",
+      "meaning": "Mă simt bine."
+    }
+  ]
+}

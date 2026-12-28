@@ -1,0 +1,149 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["učim", "învăț"],
+        ["volim", "îmi place"],
+        ["kasnim", "întârzii"],
+        ["gužva", "aglomerație"],
+        ["mislim", "cred"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Zašto učiš srpski?", "meaning": "De ce înveți sârbă?", "note": "„Zašto” înseamnă „de ce”." },
+        { "word": "Zato što volim Srbiju.", "meaning": "Pentru că îmi place Serbia.", "note": "„Zato što” înseamnă „pentru că”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „De ce înveți sârbă?”",
+      "words": ["Zašto", "učiš", "srpski?"],
+      "extraWords": ["učim"]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Zašto učiš srpski?” Ce răspunzi?",
+      "options": ["Zato što volim Srbiju.", "Zato što je hladno.", "Zato što imam psa."],
+      "answer": "Zato što volim Srbiju."
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Pijem čaj ___ me boli grlo.” (Beau ceai pentru că mă doare gâtul.)",
+      "options": ["zato što", "zašto", "ili"],
+      "answer": "zato što"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Zašto kasniš?", "meaning": "De ce întârzii?", "note": "kasnim → kasniš" },
+        { "word": "Zato što je gužva.", "meaning": "Pentru că este aglomerat." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ai stat mult în trafic. Prietenul te întreabă: „Zašto kasniš?” Ce răspunzi?",
+      "options": ["Zato što je gužva.", "Zato što volim more.", "Zato što volim muziku."],
+      "answer": "Zato što je gužva."
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Kasnim zato što je gužva.”",
+      "words": ["Întârzii", "pentru", "că", "este", "aglomerat."],
+      "extraWords": ["dar"],
+      "also": ["Pentru că este aglomerat, întârzii."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Zašto da ne?", "meaning": "De ce nu?", "note": "Așa accepți o propunere." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Prietenii te întreabă: „Hoćeš li da idemo na koncert?” Îți place ideea. Ce răspunzi?",
+      "options": ["Zašto da ne? Važi!", "Zašto kasniš?", "Ne mogu, radim."],
+      "answer": "Zašto da ne? Važi!"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "ali", "meaning": "dar" },
+        { "word": "Umoran sam, ali srećan.", "meaning": "Sunt obosit, dar fericit.", "note": "Așa spune un bărbat." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Jabuka je mala, ___ slatka.” (Mărul este mic, dar dulce.)",
+      "options": ["ali", "ili", "zašto"],
+      "answer": "ali"
+    },
+    {
+      "type": "order",
+      "question": "Ești Ana. Spune în sârbă: „Sunt obosită, dar fericită.”",
+      "words": ["Umorna", "sam,", "ali", "srećna."],
+      "extraWords": ["umoran"]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["zašto", "de ce"],
+        ["zato što", "pentru că"],
+        ["ali", "dar"],
+        ["ili", "sau"],
+        ["i", "și"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Bolestan sam, zato ne radim.", "meaning": "Sunt bolnav, de aceea nu lucrez.", "note": "„Zato” singur înseamnă „de aceea”. O femeie spune „bolesna”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Pada kiša, ___ nosim kišobran.” (Plouă, de aceea am umbrela la mine.)",
+      "options": ["zato", "zašto", "ali"],
+      "answer": "zato"
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Ne idem u bioskop zato što sam umorna.” De ce nu merge femeia la film?",
+      "options": ["este obosită", "este bolnavă", "este departe"],
+      "answer": "este obosită"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ovde sam zbog posla.", "meaning": "Sunt aici cu serviciul.", "note": "„Zbog” înseamnă „din cauza”. posao → zbog posla" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ești la Belgrad în delegație. Cineva te întreabă de ce ai venit. Ce răspunzi?",
+      "options": ["Ovde sam zbog posla.", "Ovde sam na odmoru.", "Ovde me boli."],
+      "answer": "Ovde sam zbog posla."
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["zato", "de aceea"],
+        ["zbog posla", "cu serviciul"],
+        ["zašto da ne", "de ce nu"],
+        ["kasniš", "întârzii (tu)"],
+        ["srećan", "fericit"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Zato što volim Srbiju.",
+      "meaning": "Pentru că îmi place Serbia."
+    }
+  ]
+}

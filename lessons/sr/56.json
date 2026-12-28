@@ -1,0 +1,174 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Familia mare",
+      "pairs": [
+        ["baka", "bunică"],
+        ["ujak", "unchi"],
+        ["deca", "copii"],
+        ["sin", "fiu"],
+        ["žena", "soție"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Am un fiu și o fiică.”",
+      "words": ["Imam", "sina", "i", "ćerku."],
+      "extraWords": ["ćerka"],
+      "also": ["Imam ćerku i sina."]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Moja sestra ima ___ dece.” (Sora mea are doi copii.)",
+      "options": ["dvoje", "dve", "dva"],
+      "answer": "dvoje"
+    },
+    {
+      "type": "match",
+      "question": "Cum arată?",
+      "pairs": [
+        ["visok", "înalt"],
+        ["mlada", "tânără"],
+        ["kosa", "păr"],
+        ["oči", "ochi"],
+        ["brada", "barbă"]
+      ]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moja majka ima dugu kosu.”",
+      "words": ["Mama", "mea", "are", "părul", "lung."],
+      "extraWords": ["scurt"]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Moj deda je visok i ima plave oči.” Cum arată bunicul?",
+      "options": ["înalt, cu ochi albaștri", "scund, cu ochi albaștri", "înalt, cu barbă"],
+      "answer": "înalt, cu ochi albaștri"
+    },
+    {
+      "type": "match",
+      "question": "Cum e ca om?",
+      "pairs": [
+        ["pametna", "deșteaptă"],
+        ["vredna", "harnică"],
+        ["lenja", "leneșă"],
+        ["ljubazna", "amabilă"],
+        ["smešna", "amuzantă"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cum este soțul tău?”",
+      "words": ["Kakav", "je", "tvoj", "muž?"],
+      "extraWords": ["kakva"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Moj otac je vredan ___.” (Tatăl meu este un om harnic.)",
+      "options": ["čovek", "dete", "žena"],
+      "answer": "čovek"
+    },
+    {
+      "type": "match",
+      "question": "Ce lucrezi?",
+      "pairs": [
+        ["kuvar", "bucătar"],
+        ["vozač", "șofer"],
+        ["učiteljica", "învățătoare"],
+        ["bolnica", "spital"],
+        ["kancelarija", "birou"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Čime se baviš?” Ce răspunzi?",
+      "options": ["Radim kao vozač.", "Ostajem tri dana.", "Imam mačku."],
+      "answer": "Radim kao vozač."
+    },
+    {
+      "type": "match",
+      "question": "Noi și ei",
+      "pairs": [
+        ["mi smo", "noi suntem"],
+        ["oni su", "ei sunt"],
+        ["radimo", "noi lucrăm"],
+        ["idu", "ei merg"],
+        ["naš", "nostru"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Moji roditelji ___ u Srbiji.” (Părinții mei locuiesc în Serbia.)",
+      "options": ["žive", "živimo", "živiš"],
+      "answer": "žive"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Noi lucrăm la spital.”",
+      "words": ["Mi", "radimo", "u", "bolnici."],
+      "extraWords": ["rade"]
+    },
+    {
+      "type": "match",
+      "question": "Animale de companie",
+      "pairs": [
+        ["pas", "câine"],
+        ["mačka", "pisică"],
+        ["ptica", "pasăre"],
+        ["veliki", "mare"],
+        ["mali", "mic"]
+      ]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Naš pas spava ispod kreveta.”",
+      "words": ["Câinele", "nostru", "doarme", "sub", "pat."],
+      "extraWords": ["pisica"],
+      "also": ["Sub pat doarme câinele nostru."]
+    },
+    {
+      "type": "choice",
+      "question": "Ai un câine blând, dar un copil se teme de el. Ce îi spui copilului?",
+      "options": ["Ne ujeda.", "Šetam psa.", "Hitno je!"],
+      "answer": "Ne ujeda."
+    },
+    {
+      "type": "match",
+      "question": "Facem cunoștință",
+      "pairs": [
+        ["odakle", "de unde"],
+        ["prvi put", "prima dată"],
+        ["odmor", "vacanță"],
+        ["devojka", "iubită"],
+        ["i meni", "și mie"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Vrei să știi din ce țară e cineva de vârsta ta. Ce întrebi?",
+      "options": ["Odakle si?", "Gde si?", "Kako si?"],
+      "answer": "Odakle si?"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Stau o săptămână.”",
+      "words": ["Ostajem", "nedelju", "dana."],
+      "extraWords": ["nedelja"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Da li ti ___ sviđa Beograd?” (Îți place Belgradul?)",
+      "options": ["se", "je", "si"],
+      "answer": "se"
+    },
+    {
+      "type": "speak",
+      "text": "Moja porodica živi u Beogradu.",
+      "meaning": "Familia mea locuiește în Belgrad."
+    }
+  ]
+}

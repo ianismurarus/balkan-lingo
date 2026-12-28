@@ -1,0 +1,147 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["dobro", "bine"],
+        ["skupo", "scump"],
+        ["film", "film"],
+        ["nisam", "nu sunt"],
+        ["bolji", "mai bun"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Šta misliš?", "meaning": "Ce crezi?" },
+        { "word": "Mislim da je dobro.", "meaning": "Cred că este bine.", "note": "„Mislim da” înseamnă „cred că”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Cred că este scump.”",
+      "words": ["Mislim", "da", "je", "skupo."],
+      "extraWords": ["misliš"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „___ da je Ana kod kuće.” (Cred că Ana este acasă.)",
+      "options": ["Mislim", "Volim", "Nemoj"],
+      "answer": "Mislim"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Šta misliš o Beogradu?", "meaning": "Ce părere ai despre Belgrad?", "note": "„O” înseamnă „despre”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Šta misliš o Beogradu?” Ce răspunzi?",
+      "options": ["Mislim da je lep grad.", "Živim u kući.", "Idem kod lekara."],
+      "answer": "Mislim da je lep grad."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Slažem se.", "meaning": "Sunt de acord." },
+        { "word": "Ne slažem se.", "meaning": "Nu sunt de acord." },
+        { "word": "U pravu si.", "meaning": "Ai dreptate." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „U pravu si.”?",
+      "options": ["Ai dreptate.", "Nu sunt de acord.", "Mergi drept înainte."],
+      "answer": "Ai dreptate."
+    },
+    {
+      "type": "choice",
+      "question": "Un prieten spune că burekul e cea mai bună mâncare. Ești de aceeași părere. Ce spui?",
+      "options": ["Slažem se.", "Ne slažem se.", "Ne znam gde je."],
+      "answer": "Slažem se."
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Nu sunt de acord.”",
+      "words": ["Ne", "slažem", "se."],
+      "extraWords": ["si"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Nisam siguran.", "meaning": "Nu sunt sigur.", "note": "Așa spune un bărbat." },
+        { "word": "Nisam sigurna.", "meaning": "Nu sunt sigură.", "note": "Așa spune o femeie." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ana nu știe sigur răspunsul. Ce spune?",
+      "options": ["Nisam sigurna.", "Nisam siguran.", "U pravu si."],
+      "answer": "Nisam sigurna."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "naravno", "meaning": "desigur" },
+        { "word": "odlično", "meaning": "excelent" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „naravno”?",
+      "options": ["desigur", "excelent", "poate"],
+      "answer": "desigur"
+    },
+    {
+      "type": "choice",
+      "question": "Un coleg te întreabă: „Mogu li da dobijem olovku?” Ai mai multe. Ce răspunzi?",
+      "options": ["Naravno, izvoli.", "Nisam siguran.", "Nemam olovku."],
+      "answer": "Naravno, izvoli."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "zanimljiv film", "meaning": "un film interesant" },
+        { "word": "dosadan film", "meaning": "un film plictisitor" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Film je ___.” (Filmul este interesant.)",
+      "options": ["zanimljiv", "dosadan", "umoran"],
+      "answer": "zanimljiv"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Mislim da je film dosadan.”",
+      "words": ["Cred", "că", "filmul", "este", "plictisitor."],
+      "extraWords": ["interesant"],
+      "also": ["Cred că este plictisitor filmul.", "Filmul cred că este plictisitor."]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Mislim da je film zanimljiv.” Ce crede omul despre film?",
+      "options": ["este interesant", "este plictisitor", "este prea scump"],
+      "answer": "este interesant"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["mislim", "cred"],
+        ["slažem se", "sunt de acord"],
+        ["naravno", "desigur"],
+        ["odlično", "excelent"],
+        ["u pravu si", "ai dreptate"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Mislim da je dobro.",
+      "meaning": "Cred că este bine."
+    }
+  ]
+}

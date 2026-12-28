@@ -1,0 +1,167 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Cum ajung acolo?",
+      "pairs": [
+        ["blizu", "aproape"],
+        ["daleko", "departe"],
+        ["most", "pod"],
+        ["prva", "prima"],
+        ["preko puta", "vizavi"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cum ajung la stație?”",
+      "words": ["Kako", "da", "dođem", "do", "stanice?"],
+      "extraWords": ["kada"]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Idite pravo i na semaforu skrenite desno.” Unde faci la dreapta?",
+      "options": ["la semafor", "la pod", "la hotel"],
+      "answer": "la semafor"
+    },
+    {
+      "type": "match",
+      "question": "La graniță",
+      "pairs": [
+        ["granica", "graniță"],
+        ["carina", "vamă"],
+        ["kofer", "valiză"],
+        ["ništa", "nimic"],
+        ["lična karta", "buletin"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Imate li nešto da ___?” (Aveți ceva de declarat?)",
+      "options": ["prijavite", "putujete", "pomognete"],
+      "answer": "prijavite"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Călătoresc în Serbia.”",
+      "words": ["Putujem", "u", "Srbiju."],
+      "extraWords": ["putujete"]
+    },
+    {
+      "type": "match",
+      "question": "Cu mașina",
+      "pairs": [
+        ["auto", "mașină"],
+        ["kolima", "cu mașina"],
+        ["gužva", "aglomerație"],
+        ["auto-put", "autostradă"],
+        ["polako", "încet"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Vrei să lași mașina în fața hotelului. Ce întrebi?",
+      "options": ["Mogu li ovde da parkiram?", "Mogu li da probam?", "Koja je lozinka?"],
+      "answer": "Mogu li ovde da parkiram?"
+    },
+    {
+      "type": "match",
+      "question": "La plajă",
+      "pairs": [
+        ["plaža", "plajă"],
+        ["sunce", "soare"],
+        ["peškir", "prosop"],
+        ["sladoled", "înghețată"],
+        ["jezero", "lac"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Hajdemo na ___!” (Hai la plajă!)",
+      "options": ["plažu", "plaži", "plaža"],
+      "answer": "plažu"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Danas je voda topla.”",
+      "words": ["Azi", "apa", "este", "caldă."],
+      "extraWords": ["rece"],
+      "also": ["Apa este caldă azi.", "Apa este azi caldă.", "Azi este caldă apa."]
+    },
+    {
+      "type": "match",
+      "question": "Internet și telefon",
+      "pairs": [
+        ["lozinka", "parolă"],
+        ["baterija", "baterie"],
+        ["broj", "număr"],
+        ["signal", "semnal"],
+        ["punjač", "încărcător"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Care este numărul tău?”",
+      "words": ["Koji", "je", "tvoj", "broj?"],
+      "extraWords": ["koja"]
+    },
+    {
+      "type": "choice",
+      "question": "Telefonul tău mai are puțină baterie. Ce întrebi la cafenea?",
+      "options": ["Mogu li da napunim telefon?", "Mogu li da dobijem salvetu?", "Da li je daleko?"],
+      "answer": "Mogu li da napunim telefon?"
+    },
+    {
+      "type": "match",
+      "question": "Ceva nu merge",
+      "pairs": [
+        ["kasnim", "întârzii"],
+        ["klima", "aer condiționat"],
+        ["ne radi", "nu merge"],
+        ["policijska stanica", "secție de poliție"],
+        ["ambasada", "ambasadă"]
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Ești Ana. Spune în sârbă: „Mi-am pierdut telefonul.”",
+      "words": ["Izgubila", "sam", "telefon."],
+      "extraWords": ["izgubio"],
+      "also": ["Telefon sam izgubila."]
+    },
+    {
+      "type": "choice",
+      "question": "Ți s-a stricat mașina și oprești un trecător. Ce îl întrebi?",
+      "options": ["Možete li da mi pomognete?", "Koliko ostajete?", "Šta više voliš?"],
+      "answer": "Možete li da mi pomognete?"
+    },
+    {
+      "type": "match",
+      "question": "Care e mai bun?",
+      "pairs": [
+        ["bolji", "mai bun"],
+        ["veći", "mai mare"],
+        ["manji", "mai mic"],
+        ["jeftiniji", "mai ieftin"],
+        ["najbolji", "cel mai bun"]
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Voz je ___ od autobusa.” (Trenul este mai scump decât autobuzul.)",
+      "options": ["skuplji", "jeftiniji", "brži"],
+      "answer": "skuplji"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Acesta este cel mai bun restaurant din oraș.”",
+      "words": ["Ovo", "je", "najbolji", "restoran", "u", "gradu."],
+      "extraWords": ["bolji"]
+    },
+    {
+      "type": "speak",
+      "text": "Putujem u Srbiju na odmor.",
+      "meaning": "Călătoresc în Serbia, în vacanță."
+    }
+  ]
+}

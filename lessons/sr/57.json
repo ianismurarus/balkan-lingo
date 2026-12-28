@@ -1,0 +1,162 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["kosa", "păr"],
+        ["oči", "ochi"],
+        ["brada", "barbă"],
+        ["levo", "la stânga"],
+        ["desno", "la dreapta"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "glava", "meaning": "cap" },
+        { "word": "nos", "meaning": "nas" },
+        { "word": "usta", "meaning": "gură", "note": "În sârbă este mereu la plural: „usta su”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „glava”?",
+      "options": ["cap", "nas", "gură"],
+      "answer": "cap"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „nas”?",
+      "options": ["nos", "usta", "glava"],
+      "answer": "nos"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "oko", "meaning": "un ochi", "note": "oko → oči" },
+        { "word": "uvo", "meaning": "ureche" },
+        { "word": "zub", "meaning": "dinte" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „uvo”?",
+      "options": ["ureche", "dinte", "un ochi"],
+      "answer": "ureche"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["glava", "cap"],
+        ["nos", "nas"],
+        ["usta", "gură"],
+        ["uvo", "ureche"],
+        ["zub", "dinte"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "ruka", "meaning": "mână", "note": "Înseamnă și „braț”." },
+        { "word": "noga", "meaning": "picior", "note": "Ca „picior” în română: și piciorul întreg, și laba." },
+        { "word": "prst", "meaning": "deget" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „picior”?",
+      "options": ["noga", "ruka", "prst"],
+      "answer": "noga"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "leva ruka", "meaning": "mâna stângă" },
+        { "word": "desna ruka", "meaning": "mâna dreaptă" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „desna noga”?",
+      "options": ["piciorul drept", "piciorul stâng", "mâna dreaptă"],
+      "answer": "piciorul drept"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ovo je moja ___ ruka.” (Aceasta este mâna mea stângă.)",
+      "options": ["leva", "levo", "desna"],
+      "answer": "leva"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "stomak", "meaning": "burtă" },
+        { "word": "leđa", "meaning": "spate", "note": "Și acesta este mereu la plural: „leđa su”." },
+        { "word": "srce", "meaning": "inimă" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „leđa”?",
+      "options": ["spate", "inimă", "burtă"],
+      "answer": "spate"
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Ana ima mali nos i plave oči.” Cum arată Ana?",
+      "options": ["nas mic și ochi albaștri", "nas mare și ochi albaștri", "nas mic și ochi verzi"],
+      "answer": "nas mic și ochi albaștri"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Perem ruke.", "meaning": "Mă spăl pe mâini.", "note": "Cuvânt cu cuvânt: „spăl mâinile”. ruka → ruke" },
+        { "word": "Perem zube.", "meaning": "Mă spăl pe dinți.", "note": "zub → zube" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ujutru perem ___.” (Dimineața mă spăl pe dinți.)",
+      "options": ["zube", "zub", "ruke"],
+      "answer": "zube"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Svaki dan perem kosu.”",
+      "words": ["În", "fiecare", "zi", "mă", "spăl", "pe", "păr."],
+      "extraWords": ["dinți"],
+      "also": ["Mă spăl pe păr în fiecare zi.", "Mă spăl în fiecare zi pe păr."]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Mă spăl pe mâini.”",
+      "words": ["Perem", "ruke."],
+      "extraWords": ["ruka"]
+    },
+    {
+      "type": "choice",
+      "question": "Vii de afară și vrei să mănânci. Ce faci mai întâi?",
+      "options": ["Perem ruke.", "Spavam osam sati.", "Šetam psa."],
+      "answer": "Perem ruke."
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["ruka", "mână"],
+        ["noga", "picior"],
+        ["prst", "deget"],
+        ["stomak", "burtă"],
+        ["srce", "inimă"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Ujutru perem zube.",
+      "meaning": "Dimineața mă spăl pe dinți."
+    }
+  ]
+}

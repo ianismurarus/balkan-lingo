@@ -1,0 +1,162 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["naš", "nostru"],
+        ["spavam", "dorm"],
+        ["jedem", "mănânc"],
+        ["velika", "mare"],
+        ["mala", "mică"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "pas", "meaning": "câine" },
+        { "word": "mačka", "meaning": "pisică" },
+        { "word": "ptica", "meaning": "pasăre" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „mačka”?",
+      "options": ["pisică", "câine", "pasăre"],
+      "answer": "pisică"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „câine”?",
+      "options": ["pas", "ptica", "mačka"],
+      "answer": "pas"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Imam psa.", "meaning": "Am un câine.", "note": "pas → psa" },
+        { "word": "Imam mačku.", "meaning": "Am o pisică.", "note": "mačka → mačku" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Fratele meu are un câine.”",
+      "words": ["Moj", "brat", "ima", "psa."],
+      "extraWords": ["pas"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Moja baka ima ___.” (Bunica mea are o pisică.)",
+      "options": ["mačku", "mačka", "psa"],
+      "answer": "mačku"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Imaš li psa ili mačku?", "meaning": "Ai câine sau pisică?", "note": "„Ili” înseamnă „sau”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Želiš li čaj ___ kafu?” (Vrei ceai sau cafea?)",
+      "options": ["ili", "sa", "bez"],
+      "answer": "ili"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "mali pas", "meaning": "un câine mic", "note": "mala mačka, dar mali pas" },
+        { "word": "veliki pas", "meaning": "un câine mare", "note": "velika kuća, dar veliki pas" }
+      ]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Naš pas je mali.”",
+      "words": ["Câinele", "nostru", "este", "mic."],
+      "extraWords": ["mare"]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Acesta este un câine mare.”",
+      "words": ["Ovo", "je", "veliki", "pas."],
+      "extraWords": ["velika"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Kako se zove tvoj pas?", "meaning": "Cum îl cheamă pe câinele tău?" },
+        { "word": "Zove se Bobi.", "meaning": "Îl cheamă Bobi." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Kako se zove tvoj pas?” Ce răspunzi?",
+      "options": ["Zove se Bobi.", "Zovem se Bobi.", "Imam mačku."],
+      "answer": "Zove se Bobi."
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cum îl cheamă pe fratele tău?”",
+      "words": ["Kako", "se", "zove", "tvoj", "brat?"],
+      "extraWords": ["zoveš"],
+      "also": ["Kako se tvoj brat zove?"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Mačka spava.", "meaning": "Pisica doarme.", "note": "spavam → spava" },
+        { "word": "Šetam psa.", "meaning": "Plimb câinele." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Pas spava ispod stola.” Unde doarme câinele?",
+      "options": ["sub masă", "sub pat", "lângă fereastră"],
+      "answer": "sub masă"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Svaki dan ___ psa.” (În fiecare zi plimb câinele.)",
+      "options": ["šetam", "spavam", "čitam"],
+      "answer": "šetam"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Ptica je mala i žuta.”",
+      "words": ["Pasărea", "este", "mică", "și", "galbenă."],
+      "extraWords": ["verde"],
+      "also": ["Pasărea este galbenă și mică."]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Da li ujeda?", "meaning": "Mușcă?" },
+        { "word": "Ne ujeda.", "meaning": "Nu mușcă." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Vezi un câine mare și vrei să știi dacă e periculos. Ce îl întrebi pe stăpân?",
+      "options": ["Da li ujeda?", "Da li spava?", "Kako se zove?"],
+      "answer": "Da li ujeda?"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["pas", "câine"],
+        ["mačka", "pisică"],
+        ["ptica", "pasăre"],
+        ["ili", "sau"],
+        ["šetam", "plimb"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Imaš li psa ili mačku?",
+      "meaning": "Ai câine sau pisică?"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["vozač", "șofer"],
+        ["vozim", "conduc"],
+        ["brzo", "repede"],
+        ["put", "drum"],
+        ["blizu", "aproape"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "auto", "meaning": "mașină", "note": "Este masculin: moj auto." },
+        { "word": "Idem kolima.", "meaning": "Merg cu mașina.", "note": "„Kola” înseamnă tot „mașină”. kola → kolima" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Idemo u Beograd ___.” (Mergem la Belgrad cu mașina.)",
+      "options": ["kolima", "auto", "vozač"],
+      "answer": "kolima"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Aceasta este mașina mea.”",
+      "words": ["Ovo", "je", "moj", "auto."],
+      "extraWords": ["moja"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "benzin", "meaning": "benzină" },
+        { "word": "benzinska pumpa", "meaning": "benzinărie" },
+        { "word": "Pun rezervoar, molim.", "meaning": "Plinul, vă rog." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ai oprit la benzinărie și vrei să faci plinul. Ce spui?",
+      "options": ["Pun rezervoar, molim.", "Račun, molim.", "Vaš pasoš, molim."],
+      "answer": "Pun rezervoar, molim."
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Unde este benzinăria?”",
+      "words": ["Gde", "je", "benzinska", "pumpa?"],
+      "extraWords": ["benzin"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "parking", "meaning": "parcare" },
+        { "word": "Mogu li ovde da parkiram?", "meaning": "Pot să parchez aici?" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Mogu li ovde da ___?” (Pot să parchez aici?)",
+      "options": ["parkiram", "plivam", "probam"],
+      "answer": "parkiram"
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Parking je preko puta hotela.” Unde este parcarea?",
+      "options": ["vizavi de hotel", "în spatele hotelului", "departe de hotel"],
+      "answer": "vizavi de hotel"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "auto-put", "meaning": "autostradă", "note": "auto + put. Vei vedea scris și „autoput”." },
+        { "word": "gužva", "meaning": "aglomerație", "note": "Se spune și despre o mulțime de oameni." },
+        { "word": "Velika je gužva.", "meaning": "Este foarte aglomerat." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „gužva”?",
+      "options": ["aglomerație", "autostradă", "parcare"],
+      "answer": "aglomerație"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Este foarte aglomerat.”",
+      "words": ["Velika", "je", "gužva."],
+      "extraWords": ["mala"],
+      "also": ["Gužva je velika."]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["auto", "mașină"],
+        ["benzin", "benzină"],
+        ["parking", "parcare"],
+        ["auto-put", "autostradă"],
+        ["gužva", "aglomerație"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Vozi polako!", "meaning": "Condu încet!", "note": "„Polako” înseamnă „încet”." },
+        { "word": "Ne vozi brzo!", "meaning": "Nu conduce repede!" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Prietenul tău conduce prea repede. Ce îi spui?",
+      "options": ["Vozi polako!", "Pun rezervoar, molim.", "Srećan put!"],
+      "answer": "Vozi polako!"
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „polako”?",
+      "options": ["încet", "repede", "departe"],
+      "answer": "încet"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "vozačka dozvola", "meaning": "permis de conducere" },
+        { "word": "Vozačku dozvolu, molim.", "meaning": "Permisul, vă rog." },
+        { "word": "Želim da iznajmim auto.", "meaning": "Vreau să închiriez o mașină." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Vreau să închiriez o mașină.”",
+      "words": ["Želim", "da", "iznajmim", "auto."],
+      "extraWords": ["vozim"]
+    },
+    {
+      "type": "choice",
+      "question": "Polițistul te oprește și îți cere permisul. Ce auzi?",
+      "options": ["Vozačku dozvolu, molim.", "Još jedno pivo, molim.", "Sto za dvoje, molim."],
+      "answer": "Vozačku dozvolu, molim."
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["kolima", "cu mașina"],
+        ["polako", "încet"],
+        ["brzo", "repede"],
+        ["benzinska pumpa", "benzinărie"],
+        ["vozačka dozvola", "permis de conducere"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Mogu li ovde da parkiram?",
+      "meaning": "Pot să parchez aici?"
+    }
+  ]
+}

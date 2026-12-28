@@ -1,0 +1,170 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["posao", "serviciu"],
+        ["radim", "lucrez"],
+        ["konobar", "chelner"],
+        ["lekar", "medic"],
+        ["vredan", "harnic"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Čime se baviš?", "meaning": "Cu ce te ocupi?" }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cu ce te ocupi?”",
+      "words": ["Čime", "se", "baviš?"],
+      "extraWords": ["šta"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Ja sam student.", "meaning": "Eu sunt student.", "note": "Așa spune un bărbat." },
+        { "word": "Ja sam studentkinja.", "meaning": "Eu sunt studentă.", "note": "Așa spune o femeie." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ana este studentă. Ce spune?",
+      "options": ["Ja sam studentkinja.", "Ja sam konobar.", "Ja sam lekar."],
+      "answer": "Ja sam studentkinja."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "kuvar", "meaning": "bucătar" },
+        { "word": "vozač", "meaning": "șofer" },
+        { "word": "inženjer", "meaning": "inginer" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „vozač”?",
+      "options": ["șofer", "bucătar", "inginer"],
+      "answer": "șofer"
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „bucătar”?",
+      "options": ["kuvar", "konobar", "vozač"],
+      "answer": "kuvar"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Radim kao konobar.", "meaning": "Lucrez ca chelner.", "note": "„Kao” înseamnă „ca”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Lucrez ca șofer.”",
+      "words": ["Radim", "kao", "vozač."],
+      "extraWords": ["kod"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Moj brat radi ___ kuvar.” (Fratele meu lucrează ca bucătar.)",
+      "options": ["kao", "sa", "iz"],
+      "answer": "kao"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "bolnica", "meaning": "spital" },
+        { "word": "Radim u bolnici.", "meaning": "Lucrez la spital.", "note": "bolnica → u bolnici" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ești medic. Cineva te întreabă: „Gde radiš?” Ce răspunzi?",
+      "options": ["Radim u bolnici.", "Radim u školi.", "Radim kao kuvar."],
+      "answer": "Radim u bolnici."
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "učiteljica", "meaning": "învățătoare" },
+        { "word": "kancelarija", "meaning": "birou" },
+        { "word": "Radim u kancelariji.", "meaning": "Lucrez la birou.", "note": "kancelarija → u kancelariji" }
+      ]
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moja majka je učiteljica.”",
+      "words": ["Mama", "mea", "este", "învățătoare."],
+      "extraWords": ["studentă"]
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Moja žena radi u kancelariji.” Unde lucrează soția lui?",
+      "options": ["la birou", "la spital", "la școală"],
+      "answer": "la birou"
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["kuvar", "bucătar"],
+        ["vozač", "șofer"],
+        ["inženjer", "inginer"],
+        ["bolnica", "spital"],
+        ["kancelarija", "birou"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Tražim posao.", "meaning": "Caut de lucru." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Nu ai serviciu și vrei unul. Ce spui?",
+      "options": ["Tražim posao.", "Idem na posao.", "Tražim ključ."],
+      "answer": "Tražim posao."
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moj ujak radi kao inženjer.”",
+      "words": ["Unchiul", "meu", "lucrează", "ca", "inginer."],
+      "extraWords": ["șofer"]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Fiica mea este învățătoare.”",
+      "words": ["Moja", "ćerka", "je", "učiteljica."],
+      "extraWords": ["moj"]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Ana radi u ___.” (Ana lucrează la spital.)",
+      "options": ["bolnici", "bolnica", "kuhinji"],
+      "answer": "bolnici"
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["kao", "ca"],
+        ["posao", "serviciu"],
+        ["tražim", "caut"],
+        ["učiteljica", "învățătoare"],
+        ["u bolnici", "la spital"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Radim kao konobar.",
+      "meaning": "Lucrez ca chelner."
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "exercises": [
+    {
+      "type": "match",
+      "question": "Îți mai amintești? Potrivește cuvintele",
+      "pairs": [
+        ["nov", "nou"],
+        ["lep", "frumos"],
+        ["crn", "negru"],
+        ["plav", "albastru"],
+        ["naočare", "ochelari"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "visok", "meaning": "înalt" },
+        { "word": "nizak", "meaning": "scund" },
+        { "word": "Moj brat je visok.", "meaning": "Fratele meu este înalt." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „nizak”?",
+      "options": ["scund", "înalt", "nou"],
+      "answer": "scund"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Moja sestra je visoka.", "meaning": "Sora mea este înaltă.", "note": "visok → visoka" },
+        { "word": "niska", "meaning": "scundă", "note": "nizak → niska" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Moja baka je ___.” (Bunica mea este scundă.)",
+      "options": ["niska", "nizak", "visok"],
+      "answer": "niska"
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Soțul meu este înalt.”",
+      "words": ["Moj", "muž", "je", "visok."],
+      "extraWords": ["visoka"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "mlad", "meaning": "tânăr" },
+        { "word": "mlada", "meaning": "tânără" },
+        { "word": "Moj deda je star.", "meaning": "Bunicul meu este bătrân.", "note": "„Star” înseamnă „vechi” la obiecte și „bătrân” la oameni." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cum spui „tânăr”?",
+      "options": ["mlad", "star", "visok"],
+      "answer": "mlad"
+    },
+    {
+      "type": "order",
+      "reverse": true,
+      "question": "Tradu: „Moja tetka je mlada.”",
+      "words": ["Mătușa", "mea", "este", "tânără."],
+      "extraWords": ["bătrână"]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "kosa", "meaning": "păr" },
+        { "word": "oči", "meaning": "ochi" },
+        { "word": "brada", "meaning": "barbă" }
+      ]
+    },
+    {
+      "type": "match",
+      "question": "Potrivește cuvintele",
+      "pairs": [
+        ["kosa", "păr"],
+        ["oči", "ochi"],
+        ["brada", "barbă"],
+        ["mlada", "tânără"],
+        ["visoka", "înaltă"]
+      ]
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "duga kosa", "meaning": "păr lung" },
+        { "word": "kratka kosa", "meaning": "păr scurt" },
+        { "word": "Ana ima dugu kosu.", "meaning": "Ana are părul lung.", "note": "duga kosa → dugu kosu" }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „kratka kosa”?",
+      "options": ["păr scurt", "păr lung", "barbă"],
+      "answer": "păr scurt"
+    },
+    {
+      "type": "choice",
+      "question": "Completează: „Moja majka ima ___ kosu.” (Mama mea are părul lung.)",
+      "options": ["dugu", "duga", "visoka"],
+      "answer": "dugu"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Marko ima bradu.", "meaning": "Marko are barbă.", "note": "brada → bradu" },
+        { "word": "Ana ima plave oči.", "meaning": "Ana are ochi albaștri." },
+        { "word": "plava kosa", "meaning": "păr blond", "note": "La păr, „plava” înseamnă „blond”, nu „albastru”." }
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Spune în sârbă: „Marko are ochi albaștri.”",
+      "words": ["Marko", "ima", "plave", "oči."],
+      "extraWords": ["plava"]
+    },
+    {
+      "type": "choice",
+      "question": "Ce înseamnă „plava kosa”?",
+      "options": ["păr blond", "păr albastru", "păr negru"],
+      "answer": "păr blond"
+    },
+    {
+      "type": "choice",
+      "question": "Auzi: „Ona ima dugu kosu i nosi naočare.” Cum arată femeia?",
+      "options": ["păr lung și ochelari", "păr scurt și ochelari", "păr lung, fără ochelari"],
+      "answer": "păr lung și ochelari"
+    },
+    {
+      "type": "learn",
+      "words": [
+        { "word": "Kako izgleda tvoj brat?", "meaning": "Cum arată fratele tău?", "note": "„Izgleda” înseamnă „arată”." }
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Cineva te întreabă: „Kako izgleda tvoj brat?” Ce răspunzi?",
+      "options": ["Visok je i ima bradu.", "Živi u Beogradu.", "Dobro sam, hvala."],
+      "answer": "Visok je i ima bradu."
+    },
+    {
+      "type": "order",
+      "question": "Întreabă: „Cum arată sora ta?”",
+      "words": ["Kako", "izgleda", "tvoja", "sestra?"],
+      "extraWords": ["tvoj"],
+      "also": ["Kako tvoja sestra izgleda?"]
+    },
+    {
+      "type": "match",
+      "question": "Recapitulare: potrivește cuvintele",
+      "pairs": [
+        ["visok", "înalt"],
+        ["niska", "scundă"],
+        ["mlad", "tânăr"],
+        ["duga", "lungă"],
+        ["kratka", "scurtă"]
+      ]
+    },
+    {
+      "type": "speak",
+      "text": "Ana ima dugu kosu.",
+      "meaning": "Ana are părul lung."
+    }
+  ]
+}
